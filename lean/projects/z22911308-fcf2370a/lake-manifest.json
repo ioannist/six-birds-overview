@@ -1,0 +1,17 @@
+{
+  "version": "1.1.0",
+  "packagesDir": ".lake/packages",
+  "packages": [
+    {
+      "type": "path",
+      "scope": "",
+      "name": "vendor_fcf2370a",
+      "manifestFile": "lake-manifest.json",
+      "inherited": false,
+      "dir": "../../vendor/z22911308-fcf2370a",
+      "configFile": "lakefile.toml"
+    }
+  ],
+  "name": "l4_fcf2370a",
+  "lakeDir": ".lake"
+}

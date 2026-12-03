@@ -1,0 +1,5 @@
+name = "vendor_classify"
+
+[[lean_lib]]
+name = "ClosureLean"
+roots = ["ClosureLean.Core", "ClosureLean.Retraction"]

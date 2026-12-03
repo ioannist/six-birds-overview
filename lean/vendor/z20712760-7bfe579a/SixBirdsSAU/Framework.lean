@@ -1,0 +1,76 @@
+import SixBirdsSAU.Framework.TraceRestriction
+import SixBirdsSAU.Framework.AuditTraceReplay
+import SixBirdsSAU.Framework.AcceptedTrace
+import SixBirdsSAU.Framework.TraceBoundary
+import SixBirdsSAU.Framework.TypedTraceReplay
+import SixBirdsSAU.Framework.ExactSixResiduals
+import SixBirdsSAU.Framework.ExactSixUpgrade
+import SixBirdsSAU.Framework.InitialAuditIso
+import SixBirdsSAU.Framework.ImageFactorization
+import SixBirdsSAU.Framework.BasicAuditReplay
+import SixBirdsSAU.Framework.BasicAuditReduction
+import SixBirdsSAU.Framework.BasicAuditGrammar
+import SixBirdsSAU.Framework.ProductProfile
+import SixBirdsSAU.Framework.ExplanatoryCompression
+import SixBirdsSAU.Framework.CardinalMinimality
+import SixBirdsSAU.Framework.CoefficientProfile
+import SixBirdsSAU.Framework.ObstructionProfile
+import SixBirdsSAU.Framework.InvariantProfile
+import SixBirdsSAU.Framework.QuotientLedger
+import SixBirdsSAU.Framework.RootProfile
+import SixBirdsSAU.Framework.RootSaturation
+import SixBirdsSAU.Framework.RootSupportTrace
+import SixBirdsSAU.Framework.RootCompilerTrace
+import SixBirdsSAU.Framework.RootProgramSkeleton
+import SixBirdsSAU.Framework.SignatureLogicalRelation
+import SixBirdsSAU.Framework.SupportRestriction
+import SixBirdsSAU.Framework.SourcePolicyExtension
+import SixBirdsSAU.Framework.SourceUseIdentity
+import SixBirdsSAU.Framework.SummaryScope
+import SixBirdsSAU.Framework.Core
+import SixBirdsSAU.Framework.Profile
+import SixBirdsSAU.Framework.Descent
+import SixBirdsSAU.Framework.TraceCut
+import SixBirdsSAU.Framework.TraceReplay
+import SixBirdsSAU.Framework.Certificate
+import SixBirdsSAU.Framework.RepresentationCertificate
+import SixBirdsSAU.Framework.RepresentationLogic
+import SixBirdsSAU.Framework.SubmittedCertificate
+import SixBirdsSAU.Framework.VisibilityAudit
+import SixBirdsSAU.Framework.ProfileTransfer
+import SixBirdsSAU.Framework.ProfileSyntax
+import SixBirdsSAU.Framework.MechanismSyntax
+import SixBirdsSAU.Framework.ProfileInstantiation
+import SixBirdsSAU.Framework.ObstructionInstantiation
+import SixBirdsSAU.Framework.ProfilePresentation
+import SixBirdsSAU.Framework.SignatureSyntax
+import SixBirdsSAU.Framework.SignaturePresentation
+import SixBirdsSAU.Framework.SignatureRelabelling
+import SixBirdsSAU.Framework.AuditedErasure
+import SixBirdsSAU.Framework.LensDistinctions
+import SixBirdsSAU.Framework.NativeTheoryJudgment
+import SixBirdsSAU.Framework.LowerInstrumentJudgment
+import SixBirdsSAU.Framework.NativeLowerProfile
+import SixBirdsSAU.Framework.NativePromotionBridge
+import SixBirdsSAU.Framework.CounterfeitPatterns
+import SixBirdsSAU.Framework.FailureClassification
+import SixBirdsSAU.Framework.AuditResiduals
+import SixBirdsSAU.Framework.ResidualDiagnostics
+import SixBirdsSAU.Framework.ScopeEvidence
+
+/-!
+SAU framework extension layer.
+
+Sourced from:
+- `paper/notation_and_terminology.md`
+- `research_assets/SAU_Definition_Bank_v0_1.tex`
+- `formalization/dependency_strategy/strategy.md`
+-/
+
+namespace SixBirdsSAU
+
+namespace Framework
+
+end Framework
+
+end SixBirdsSAU

@@ -1,0 +1,50 @@
+\begin{figure}[t]
+\centering
+\captionsetup{font=small}
+\usetikzlibrary{patterns}
+\pgfplotsset{compat=1.18}
+\begin{tikzpicture}
+  \begin{axis}[
+      width=\dimexpr\linewidth-10pt\relax,height=5.35cm,
+      axis lines=left,xmin=0,xmax=8,ymin=0,ymax=1,
+      enlargelimits=false,clip=false,
+      xlabel={$t/t_0$},ylabel={$\|S_t\|$},
+      xtick={0,1,2,3,4,5,6,7,8},
+      ytick={0,0.1,0.4,0.7,1},
+      yticklabels={$0$,$0.1$,$0.4$,$1-a$,$1$},
+      tick align=outside,minor tick num=0,
+      tick label style={font=\footnotesize},
+      label style={font=\footnotesize},
+      every axis plot/.append style={black},
+    ]
+    \begin{scope}
+      \clip (axis cs:0,0) rectangle (axis cs:8,1);
+      \addplot[draw=none,pattern=north east lines,pattern color=black!20,
+        domain=0:8,samples=121,forget plot] {0.7^x} \closedcycle;
+      \draw[black!65,densely dotted,line width=.7pt] (axis cs:1,0) -- (axis cs:1,.7);
+      \draw[black!50,dash pattern=on 4pt off 3pt,line width=.6pt] (axis cs:0,.1) -- (axis cs:8,.1);
+      \draw[black!75,dashed,line width=.7pt] (axis cs:6.455696235813,0) --
+        (axis cs:6.455696235813,.60);
+      \addplot[solid,line width=.9pt,domain=0:8,samples=121] {0.7^x};
+    \end{scope}
+    \addplot[only marks,mark=*,mark size=1.7pt,
+      mark options={draw=black,fill=white,line width=.7pt}] coordinates {
+      (0,1) (1,.7) (2,.49) (3,.343) (4,.2401)
+      (5,.16807) (6,.117649) (7,.0823543) (8,.05764801)
+    };
+    \node[anchor=west,font=\scriptsize,fill=white,inner sep=1pt] at (axis cs:1.08,.46)
+      {$t=t_0$};
+    \node[anchor=west,font=\scriptsize,fill=white,align=left,inner sep=1.5pt]
+      at (axis cs:.18,.30) {excluded when retention\\at $t_0$ is within $a$};
+    \node[anchor=south east,font=\scriptsize,align=left,inner sep=2pt]
+      at (axis cs:6.455696235813,.60)
+      {earliest erasure to $\rho$\\$t^*/t_0\approx6.46$};
+    \node[anchor=south east,font=\scriptsize,fill=white,inner sep=1pt] at (axis cs:7.94,.104)
+      {$\rho$};
+  \end{axis}
+\end{tikzpicture}
+\caption[Memory costs time]{Memory costs time.
+For a semigroup with a positive self-adjoint generator and a lens with nonzero retained range, retention within $a$ at time $t_0>0$, with $0\le a<1$, keeps the norm at or above $(1-a)^{t/t_0}$ (solid), so for $0<a<1$ and $0<\rho<1$ erasing to size $\rho$ takes at least $t_0\log\rho/\log(1-a)$.\Lf{}
+Two independent spins with flip rates tuned to $a$, on the centred space, meet the bound exactly (markers). Here $a=0.3$, $t_0=1$, and $\rho=0.1$~\cite{Z23589069}.\Lf{}}
+\label{fig:erasure}
+\end{figure}

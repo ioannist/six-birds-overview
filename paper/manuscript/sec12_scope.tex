@@ -1,0 +1,55 @@
+\section{Scope, non-claims, open problems}
+\label{sec:scope}
+
+\subsection{What is not claimed}
+\label{sec:nonclaims}
+
+This paper introduces no new results, theorems or examples: every result summarized here is established in the cited work, and is stated with the strength proved there.
+Nor is it a complete catalog; the supplement lists every work of the program and every law by name.
+Rather than repeat caveats after each result, the paper gathers its limits here.
+
+No result moves from the setting in which it is proved to another setting, or to nature, without a bridge proved for that move.
+The bridges proved so far are narrow: the two-stage compilation of Section~\ref{sec:compilation} applies to finite Markov sources with supplied exact packages and returns observed histories, not hidden ones, and a realization certificate relates one finite specification to its runtime on one task.
+In that compilation the packages are supplied as data, with no algorithm claimed for finding them~\cite{Z23131874}.
+
+Nothing here reduces all of mathematics, or every theory, to the six roles.
+Outside the scoped theorem of Section~\ref{sec:exact-six} the roles are a vocabulary of contrasts, neither mutually exclusive nor exhaustive.
+Nor does that theorem make six complete: it gives no algebra of the six, no proof that they are independent in general, and no claim to cover all of emergence.\footnote{More precisely, there is no full algebra of the six primitives, no global theorem that they are independent (removing one is tested only within one declared language of edits), no empirical realization, no coverage of all emergence and no uniqueness of the presentation~\cite{Z19672277}.}
+
+The core is finite, structural and diagnostic.
+The founding framework offers no theory of continuous-time stochastic thermodynamics, no guarantees for empirical estimation and no particular applications, and it does not claim that ladders of closure arise automatically in arbitrary dynamics or that any lens or timescale is preferred~\cite{Z18365948}.
+The typed calculus of coarse-graining likewise works with finite carriers, total maps, rational kernels and fixed event languages, and its exhaustive searches cover only the carriers searched~\cite{Z23097904}.
+The no-go theorems of Section~\ref{sec:no-go} apply to the observed process with its full law over paths, not to models fitted to it: a fitted first-order Markov chain, a thresholded transition graph or a clustering of nearly stationary laws can differ from the audited process in the very feature at issue, and the theorems say nothing about them~\cite{Z19187776}.
+
+\subsection{Open problems}
+\label{sec:open}
+
+The questions that the results reviewed here leave open lie where the finite, exact theory meets broader classes of descriptions, dynamics, data and the continuum.
+
+\paragraph{Exhaustion beyond the scoped class.}
+Under the current definitions, the six roles do not exhaust all finite audited descriptions: how a description is presented matters, and a normalization stated as an extra assertion, rather than built into a transition law, stays unresolved by any of them.\footnote{One finite audited description consists of state weights, a separate assertion that they are nonnegative and sum to one, and its claim and audit annotations; the assertion stays unresolved in every well-formed record of Section~\ref{sec:exact-six}, while presenting the same weights as a row of a transition law satisfies recognition.}
+What is open is on which broader classes, or under which altered presentations, the count can be established~\cite{Z19672277}.
+One family is settled: suitable stochastic encodings of conservative networks satisfy the recognition hypothesis.\footnote{The result concerns a constructed encoding for the declared capacity-bounded signed networks with conservative weights.}
+
+\paragraph{Packages generated, not supplied.}
+In the compilation setting the packages are taken as given; generating them from the dynamics itself, which would show coarse objects arising without being supplied, is open.
+
+\paragraph{One theory of cost.}
+Within one kind of cost, the calculus is complete enough to compare and budget designs (Section~\ref{sec:purchases}), and three kinds of cost profile can each be encoded exactly as ordinary coordinatewise comparison.\footnote{The quote gives the Pareto front of a finite catalog, budget regions are the upward closures of the front's costs, and efficiency over the catalog agrees with semantic efficiency when the catalog covers the semantics; each of the three encodings is invertible and preserves order, budgets and efficiency within its own profile.}
+What is open, for the profiles reviewed here, is conversion between kinds of cost: no encoding turns one kind of unit into another, and the four-coordinate accounting charge of the enablement model has no exchange rate between its coordinates~\cite{Z23097921,Z23097929}.
+The costs of protocols, oracles and proofs are named in the price record but left uninterpreted.
+
+\paragraph{Estimation.}
+The no-go theorems treat their quantities as exact functions of a known model; in practice the model is estimated from data, and estimating the certificates from finite samples, with guarantees, is a question those results leave untreated.
+
+\paragraph{Continuum and infinite volume.}
+The quantitative closure certificates of Section~\ref{sec:objectivity} already include exact results on continuous carriers and on infinite lattices, but on the lattice some of them hold only in certified regions of parameters, and no spectral gap in infinite volume is asserted~\cite{Z23589069}.\footnote{On the lattice, an equilibrium exists at every parameter and is unique at zero field; in the presence of a field, uniqueness, translation invariance, mixing and exponential decay of local covariances are proved only in certified regions.}
+Their scope raises the question of extensions to the continuum and to infinite volume, including any bridge from the spectral gap of their sampling dynamics to the gap of a quantum or continuum Hamiltonian.
+
+\paragraph{Strict extension with Cantor-indexed futures.}
+Strict extension is not confined to finite futures: in a controlled system of changing kernels on a twenty-state carrier, whose admissible futures are indexed by a Cantor space, two explicit states of the system agree on the base description but not on what completes it~\cite{Z19189352}.
+
+\paragraph{Decidability.}
+Whether one Markov law can be revised into another by arbitrarily small steps, while keeping declared tests on the probabilities of words in force, has an exact criterion, and is P-complete, when every test compares single words; with exactly one test comparing a word with a pair of words it is PSPACE-hard, and whether it is decidable at all is open~\cite{Z24494013}.\footnote{For feasible rational configurations of explicitly presented chains that share their probes, at a fixed profile: when every word test compares single words, an exact criterion decides reachability and the problem is P-complete; when exactly one word test compares the probability of a word with the sum for two distinct words and every other word test compares single words, the problem is PSPACE-hard, and whether it is in PSPACE, or decidable at all, is open.}
+
+These questions mark where the calculus, finite and exact as it stands, would have to grow; within its stated scope, its tests, repairs and certificates can already be used to design and audit new levels.

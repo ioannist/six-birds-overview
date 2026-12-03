@@ -1,0 +1,51 @@
+name = "vendor_1b9244b3"
+moreLeanArgs = ["-s", "1048576"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "8f9d9cff6bd728b17a24e163c9402775d9e6a365"
+
+[[require]]
+name = "plausible"
+git = "https://github.com/leanprover-community/plausible"
+rev = "55c8532eb21ec9f6d565d51d96b8ca50bd1fbef3"
+
+[[require]]
+name = "LeanSearchClient"
+git = "https://github.com/leanprover-community/LeanSearchClient"
+rev = "c5d5b8fe6e5158def25cd28eb94e4141ad97c843"
+
+[[require]]
+name = "importGraph"
+git = "https://github.com/leanprover-community/import-graph"
+rev = "85b59af46828c029a9168f2f9c35119bd0721e6e"
+
+[[require]]
+name = "proofwidgets"
+git = "https://github.com/leanprover-community/ProofWidgets4"
+rev = "be3b2e63b1bbf496c478cef98b86972a37c1417d"
+
+[[require]]
+name = "aesop"
+git = "https://github.com/leanprover-community/aesop"
+rev = "f642a64c76df8ba9cb53dba3b919425a0c2aeaf1"
+
+[[require]]
+name = "Qq"
+git = "https://github.com/leanprover-community/quote4"
+rev = "b8f98e9087e02c8553945a2c5abf07cec8e798c3"
+
+[[require]]
+name = "batteries"
+git = "https://github.com/leanprover-community/batteries"
+rev = "495c008c3e3f4fb4256ff5582ddb3abf3198026f"
+
+[[require]]
+name = "Cli"
+git = "https://github.com/leanprover/lean4-cli"
+rev = "4f10f47646cb7d5748d6f423f4a07f98f7bbcc9e"
+
+[[lean_lib]]
+name = "Library1b9244b3"
+roots = ["QuantitativeClosures.Completion.Controls.BinaryDiagonal", "QuantitativeClosures.Completion.Controls.BinaryDiagonalAlgebra", "QuantitativeClosures.Completion.Controls.BinaryFamilyCertificates", "QuantitativeClosures.Completion.Controls.BinaryQuantities", "QuantitativeClosures.Completion.FourStateHilbert", "QuantitativeClosures.Completion.FourStateProbability", "QuantitativeClosures.Completion.HilbertEnvelope", "QuantitativeClosures.Completion.ScalarPaths", "QuantitativeClosures.Completion.Unbounded.BinaryCenteredNorm", "QuantitativeClosures.Completion.Unbounded.BinaryPhysicalDynamics", "QuantitativeClosures.Completion.Unbounded.BinaryPhysicalRestriction", "QuantitativeClosures.Completion.Unbounded.BinaryProductKernel", "QuantitativeClosures.Completion.Unbounded.BinaryProductPositive", "QuantitativeClosures.Completion.Unbounded.BinaryProductProbability", "QuantitativeClosures.Completion.Unbounded.BinaryProductSemigroup", "QuantitativeClosures.Completion.Unbounded.BinarySharpClosure", "QuantitativeClosures.Completion.Unbounded.BinarySharpErasure", "QuantitativeClosures.Completion.Unbounded.BinarySharpParameters", "QuantitativeClosures.Completion.Unbounded.CarrierRestriction", "QuantitativeClosures.Completion.Unbounded.ClosedRealCalculus", "QuantitativeClosures.Completion.Unbounded.CompetingRootResolvent", "QuantitativeClosures.Completion.Unbounded.ComplexGraph", "QuantitativeClosures.Completion.Unbounded.Complexification", "QuantitativeClosures.Completion.Unbounded.ContinuousMeasureWeight", "QuantitativeClosures.Completion.Unbounded.ContinuousVectorCalculus", "QuantitativeClosures.Completion.Unbounded.EnergyCorrelation", "QuantitativeClosures.Completion.Unbounded.ErasureReturn", "QuantitativeClosures.Completion.Unbounded.GeneratorFilterLimit", "QuantitativeClosures.Completion.Unbounded.GeneratorMeasure", "QuantitativeClosures.Completion.Unbounded.GeneratorMomentReturn", "QuantitativeClosures.Completion.Unbounded.GeneratorScalarDerivative", "QuantitativeClosures.Completion.Unbounded.GraphResolvent", "QuantitativeClosures.Completion.Unbounded.GraphReturn", "QuantitativeClosures.Completion.Unbounded.GraphSpectrum", "QuantitativeClosures.Completion.Unbounded.HeatContinuity", "QuantitativeClosures.Completion.Unbounded.HeatInjectivity", "QuantitativeClosures.Completion.Unbounded.HeatNormGap", "QuantitativeClosures.Completion.Unbounded.InvariantOriginalDomain", "QuantitativeClosures.Completion.Unbounded.InvariantResolvent", "QuantitativeClosures.Completion.Unbounded.OriginalGeneratorDerivative", "QuantitativeClosures.Completion.Unbounded.OriginalGeneratorDomain", "QuantitativeClosures.Completion.Unbounded.RateProjection", "QuantitativeClosures.Completion.Unbounded.RateProjectionReturn", "QuantitativeClosures.Completion.Unbounded.RealBorelOperator", "QuantitativeClosures.Completion.Unbounded.RealBorelProducts", "QuantitativeClosures.Completion.Unbounded.RealBorelProperties", "QuantitativeClosures.Completion.Unbounded.RealCarrierRestriction", "QuantitativeClosures.Completion.Unbounded.RealGraphSpectrumReturn", "QuantitativeClosures.Completion.Unbounded.RealHilbertCarrier", "QuantitativeClosures.Completion.Unbounded.RealOperatorRestriction", "QuantitativeClosures.Completion.Unbounded.RealRetentionReturn", "QuantitativeClosures.Completion.Unbounded.RealRootFactors", "QuantitativeClosures.Completion.Unbounded.RealRootUniqueness", "QuantitativeClosures.Completion.Unbounded.RealSuppliedDynamics", "QuantitativeClosures.Completion.Unbounded.Resolvent", "QuantitativeClosures.Completion.Unbounded.RetentionCorrelation", "QuantitativeClosures.Completion.Unbounded.RightEnergyUniqueness", "QuantitativeClosures.Completion.Unbounded.RootCalculus", "QuantitativeClosures.Completion.Unbounded.RootGraph", "QuantitativeClosures.Completion.Unbounded.RootNormalization", "QuantitativeClosures.Completion.Unbounded.RootVectorMeasure", "QuantitativeClosures.Completion.Unbounded.ScalarL2Extension", "QuantitativeClosures.Completion.Unbounded.ScalarL2Multiplier", "QuantitativeClosures.Completion.Unbounded.ScalarL2Restriction", "QuantitativeClosures.Completion.Unbounded.ScalarSemigroup", "QuantitativeClosures.Completion.Unbounded.SecondMoment", "QuantitativeClosures.Completion.Unbounded.SemigroupCalculus", "QuantitativeClosures.Completion.Unbounded.SemigroupRightDerivative", "QuantitativeClosures.Completion.Unbounded.StrongLimits", "QuantitativeClosures.Completion.Unbounded.SuppliedDynamicsDerivative", "QuantitativeClosures.Completion.Unbounded.SuppliedDynamicsReturns", "QuantitativeClosures.Completion.Unbounded.SuppliedSemigroup", "QuantitativeClosures.Completion.Unbounded.UnboundedRootUniqueness", "QuantitativeClosures.Completion.Unbounded.VectorMeasure", "QuantitativeClosures.Completion.Unbounded.ZeroAtom", "QuantitativeClosures.FourState", "QuantitativeClosures.Geometry", "QuantitativeClosures.Paths", "QuantitativeClosures.ProjectedPrediction", "QuantitativeClosuresPaper.Enlarged.FourState", "QuantitativeClosuresPaper.Enlarged.FourStateHilbert", "QuantitativeClosuresPaper.Enlarged.FourStateProbability", "QuantitativeClosuresPaper.Enlarged.Geometry", "QuantitativeClosuresPaper.Enlarged.OptimalEnvelope", "QuantitativeClosuresPaper.Enlarged.Optimality", "QuantitativeClosuresPaper.Enlarged.Paths", "QuantitativeClosuresPaper.Enlarged.ProjectedPrediction", "QuantitativeClosuresPaper2.MarkovOptimality", "QuantitativeClosuresPaper2.RealRetention", "QuantitativeClosuresPaper2.Retention", "QuantitativeClosuresPaper2.Sharpness", "QuantitativeClosuresPaper3.Retention"]

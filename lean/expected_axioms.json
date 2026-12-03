@@ -1,0 +1,2700 @@
+{
+  "z22734467-2d0dbc51": {
+    "R44.atlas_44": [
+      "Classical.choice",
+      "Quot.sound",
+      "R44.atlas_44._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "R44.carrierHierarchy_geometric": [
+      "Classical.choice",
+      "Quot.sound",
+      "R44.DischargeCarrierStrata.carrier_coordinate_states_table._native.native_decide.ax_1_1",
+      "R44.DischargeMeshTrace.native_mesh_incidence_trace._native.native_decide.ax_1_1",
+      "R44.DischargeVertexData.carrier_vertex_lookup._native.native_decide.ax_1_1",
+      "R44.DischargeVertexData.feature_index_bounds._native.native_decide.ax_1_1",
+      "R44.DischargeVertexData.feature_vertex_lookup._native.native_decide.ax_1_1",
+      "R44.atlas_44._native.native_decide.ax_1_1",
+      "R44.central_completion._native.native_decide.ax_1_1",
+      "R44.first_shells_33._native.native_decide.ax_1_1",
+      "R44.mate_records_roles_nonempty._native.native_decide.ax_1_1",
+      "R44.mates_census._native.native_decide.ax_1_1",
+      "R44.mesh_angle_audit._native.native_decide.ax_1_1",
+      "R44.orientation_group_24._native.native_decide.ax_1_1",
+      "R44.parent_atlas_eq_fine._native.native_decide.ax_1_1",
+      "R44.parent_conflicts_28._native.native_decide.ax_1_1",
+      "R44.profile_canonical._native.native_decide.ax_1_1",
+      "R44.registered_shell_cell_controls._native.native_decide.ax_1_1",
+      "R44.solid_mesh_exact._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "R44.geometric_hierarchy_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "R44.DischargeCarrierStrata.carrier_coordinate_states_table._native.native_decide.ax_1_1",
+      "R44.DischargeMeshTrace.native_mesh_incidence_trace._native.native_decide.ax_1_1",
+      "R44.DischargeVertexData.carrier_vertex_lookup._native.native_decide.ax_1_1",
+      "R44.DischargeVertexData.feature_index_bounds._native.native_decide.ax_1_1",
+      "R44.DischargeVertexData.feature_vertex_lookup._native.native_decide.ax_1_1",
+      "R44.atlas_44._native.native_decide.ax_1_1",
+      "R44.central_completion._native.native_decide.ax_1_1",
+      "R44.first_shells_33._native.native_decide.ax_1_1",
+      "R44.mate_records_roles_nonempty._native.native_decide.ax_1_1",
+      "R44.mates_census._native.native_decide.ax_1_1",
+      "R44.mesh_angle_audit._native.native_decide.ax_1_1",
+      "R44.orientation_group_24._native.native_decide.ax_1_1",
+      "R44.parent_atlas_eq_fine._native.native_decide.ax_1_1",
+      "R44.parent_conflicts_28._native.native_decide.ax_1_1",
+      "R44.profile_canonical._native.native_decide.ax_1_1",
+      "R44.registered_shell_cell_controls._native.native_decide.ax_1_1",
+      "R44.solid_mesh_exact._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "R44.parent_atlas_eq_fine": [
+      "Classical.choice",
+      "Quot.sound",
+      "R44.parent_atlas_eq_fine._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "R44.r44_einstein": [
+      "Classical.choice",
+      "Quot.sound",
+      "R44.DischargeCarrierStrata.carrier_coordinate_states_table._native.native_decide.ax_1_1",
+      "R44.DischargeMeshTrace.native_mesh_incidence_trace._native.native_decide.ax_1_1",
+      "R44.DischargeVertexData.carrier_vertex_lookup._native.native_decide.ax_1_1",
+      "R44.DischargeVertexData.feature_index_bounds._native.native_decide.ax_1_1",
+      "R44.DischargeVertexData.feature_vertex_lookup._native.native_decide.ax_1_1",
+      "R44.atlas_44._native.native_decide.ax_1_1",
+      "R44.central_completion._native.native_decide.ax_1_1",
+      "R44.contact_closure_30._native.native_decide.ax_1_1",
+      "R44.first_shells_33._native.native_decide.ax_1_1",
+      "R44.hierarchy_cell_controls._native.native_decide.ax_1_1",
+      "R44.mate_records_roles_nonempty._native.native_decide.ax_1_1",
+      "R44.mates_census._native.native_decide.ax_1_1",
+      "R44.mesh_angle_audit._native.native_decide.ax_1_1",
+      "R44.nested_substitution_controls._native.native_decide.ax_1_1",
+      "R44.orientation_group_24._native.native_decide.ax_1_1",
+      "R44.parent_atlas_eq_fine._native.native_decide.ax_1_1",
+      "R44.parent_conflicts_28._native.native_decide.ax_1_1",
+      "R44.profile_canonical._native.native_decide.ax_1_1",
+      "R44.registered_shell_cell_controls._native.native_decide.ax_1_1",
+      "R44.solid_mesh_exact._native.native_decide.ax_1_1",
+      "R44.transported_role_geometry._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "R44.seed_language_closure": [
+      "Quot.sound",
+      "R44.seed_language_closure._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "R44.tiling_homochiral": [
+      "Classical.choice",
+      "Quot.sound",
+      "R44.DischargeCarrierStrata.carrier_coordinate_states_table._native.native_decide.ax_1_1",
+      "R44.DischargeMeshTrace.native_mesh_incidence_trace._native.native_decide.ax_1_1",
+      "R44.DischargeVertexData.carrier_vertex_lookup._native.native_decide.ax_1_1",
+      "R44.DischargeVertexData.feature_index_bounds._native.native_decide.ax_1_1",
+      "R44.DischargeVertexData.feature_vertex_lookup._native.native_decide.ax_1_1",
+      "R44.atlas_44._native.native_decide.ax_1_1",
+      "R44.mate_records_roles_nonempty._native.native_decide.ax_1_1",
+      "R44.mates_census._native.native_decide.ax_1_1",
+      "R44.mesh_angle_audit._native.native_decide.ax_1_1",
+      "R44.orientation_group_24._native.native_decide.ax_1_1",
+      "R44.profile_canonical._native.native_decide.ax_1_1",
+      "R44.registered_shell_cell_controls._native.native_decide.ax_1_1",
+      "R44.solid_mesh_exact._native.native_decide.ax_1_1",
+      "propext"
+    ]
+  },
+  "z23261472-d1690c4b": {
+    "BornCalculus.General.carrier_and_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BornCalculus.General.encoding_normalized_projection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BornCalculus.full_interval_trace_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BornCalculus.Census.census_initial_densities_ne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BornCalculus.Census.census_initial_no_factor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BornCalculus.Census.census_initial_readouts_ne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BornCalculus.Census.census_initial_records_equal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BornCalculus.Census.census_maximizes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BornCalculus.Census.census_maximum_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BornCalculus.Census.census_robust_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z20712822-8055f6f5": {
+    "SetStone.CohenBoundary.adjoining_strict_iff_novel": [],
+    "SetStone.CohenBoundary.duplicate_misses_dense": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SetStone.CohenBoundary.infinite_block_splitting_dense": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SetStone.CohenBoundary.pairMismatch_dense": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SetStone.CohenRecognition.generic_iff_meets_complete_family": [],
+    "SetStone.CohenRecognition.generic_implies_novel": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SetStone.CohenRecognition.meets_iff_avoids_obstruction": [],
+    "SetStone.FiniteCohen.disagreement_not_dense": [
+      "propext"
+    ],
+    "SetStone.FiniteCohen.meet_D_iff_neq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SetStone.FiniteCohen.meet_E_iff_splits": [
+      "propext"
+    ],
+    "SetStone.HFClosure.closed_contains_all": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SetStone.HFClosure.not_inductiveHF": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SetStone.HFSets.ext": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SetStone.HFSets.mem_rank_lt": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SetStone.HFSets.mem_separate": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SetStone.HFSets.no_inductive_set": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SetStone.LiftChoice.finite_section_exists": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SetStone.LiftChoice.section_iff_prototype": [],
+    "SetStone.Packaging.fix_iff_image": [],
+    "SetStone.Packaging.i_r_eq_e": [],
+    "SetStone.Packaging.r_i_id": []
+  },
+  "z22335922-572d6018": {
+    "HolonomyMemory.currentCompatible_iff_transport_exists": [
+      "Quot.sound",
+      "propext"
+    ],
+    "HolonomyMemory.futurePredictiveEquiv_push": [],
+    "HolonomyMemory.loopAsymmetry_exhibits_movedPredictive_fixedCurrent": [
+      "Quot.sound",
+      "propext"
+    ],
+    "HolonomyMemory.loopAsymmetry_implies_predictiveWitness": [
+      "Quot.sound",
+      "propext"
+    ],
+    "HolonomyMemory.loopAsymmetry_implies_strictRefinement": [
+      "Quot.sound",
+      "propext"
+    ],
+    "HolonomyMemory.predictiveToCurrent_commutes_with_loopAction": [
+      "Quot.sound",
+      "propext"
+    ],
+    "HolonomyMemory.predictiveToCurrent_commutes_with_transport": [
+      "Quot.sound",
+      "propext"
+    ],
+    "HolonomyMemory.predictiveTransport_compose": [
+      "Quot.sound",
+      "propext"
+    ],
+    "HolonomyMemory.predictiveTransport_id": [
+      "Quot.sound",
+      "propext"
+    ],
+    "HolonomyMemory.strictRefinement_iff_nonempty_predictiveWitness": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z19672277-d066b532": {
+    "SixBirds.Examples.example_check": [
+      "propext"
+    ],
+    "SixBirds.Examples.example_partition_equivalence": [
+      "propext"
+    ],
+    "SixBirds.Examples.example_replay": [
+      "propext"
+    ],
+    "SixBirds.Examples.example_split": [
+      "propext"
+    ],
+    "SixBirds.Examples.p1Projection": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.Examples.p5Projection": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.Examples.p6Projection": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.Examples.running_statuses": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.p1_witness": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.p2_witness": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.p3_witness": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.p4_witness": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.p5_witness": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.p6_witness": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.scoped_exact_six": []
+  },
+  "z19672277-1c282b2c": {
+    "MovingProjection.Example.every_basis_two_grades": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MovingProjection.Example.minimum_complete_catalogue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MovingProjection.Example.single_edit_requires_all_six": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MovingProjection.Example.six_indispensable_on_one_source": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z19187776-cdf5e225": {
+    "SixBirdsNoGo.FiniteImage.definable_cardinality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNoGo.FiniteImage.no_infinite_distinct_sequence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNoGo.RealGraph.exact_closedWalk_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNoGo.RealGraph.forest_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNoGo.RealProbability.KL_pushforward_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNoGo.RealProbability.closureTheorem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNoGo.RealProbability.closure_variational_minimum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNoGo.RealProbability.conditionalInfo_eq_bestObjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNoGo.RealProbability.conditionalInfo_positive_of_distinct_fiber_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNoGo.RealProbability.contractive_separation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNoGo.RealProbability.contractive_stationary_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNoGo.RealProbability.detailedBalance_pathLaw_reversible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNoGo.RealProbability.dobrushin_contraction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNoGo.RealProbability.finiteObjective_eq_zero_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNoGo.RealProbability.markovArrowDPI": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNoGo.RealProbability.protocolTrap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNoGo.iterate_stabilizes_ext": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z18906901-2bf8c1a5": {
+    "SixBirds.canonical_commutator_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.canonical_commutator_entry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.canonical_driven_path_rate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.canonical_noncommuting": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.canonical_strobe_path_rate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.detailedBalance_canonicalK0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.detailedBalance_canonicalK1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.extendedEPR_lifted_clock_only": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.extendedPathKL_eq_mul_extendedEPR": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.extendedPathKL_eq_ofReal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.extendedPathKL_eq_top_of_nonreciprocal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.extended_clock_path_audit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.finiteEPR_biasedClock": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.finiteEPR_canonical_strobe_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.finiteEPR_canonical_strobe_gt_one_twentieth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.finitePathKL_zero_iff_detailedBalance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.observed_path_null_audit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.protocol_trap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.protocol_trap_entropy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.reciprocalSupport_canonical_strobe": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.reciprocalSupport_of_detailedBalance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.stationary_canonical_strobe": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirds.stationary_reversalKL_rate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z20124594-438aaaf6": {
+    "SixBirdsIII.cm4_same_pair_classifier_countermodel": [],
+    "SixBirdsIII.factorization_defect_equivalence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsIII.finite_graph_nonzero_affinity_equivalence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsIII.finite_rotating_audit": [
+      "propext"
+    ],
+    "SixBirdsIII.finite_rotating_audit_of_higher_level": [],
+    "SixBirdsIII.idempotent_saturation": [],
+    "SixBirdsIII.no_higher_level_for_top_stack": [
+      "propext"
+    ],
+    "SixBirdsIII.no_level_above_structural": [
+      "propext"
+    ],
+    "SixBirdsIII.no_total_algebra": [],
+    "SixBirdsIII.noncommuting_completions": [],
+    "SixBirdsIII.strict_extension_nonfactorization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsIII.structural_downward_influence_not_top_down_channel": [
+      "propext"
+    ]
+  },
+  "z24494013-efc5f7c8": {
+    "MovingProjection.CoreCertificate.nativeCheck_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MovingProjection.CoreCertificate.nativeCheck_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MovingProjection.NativeExperiments.exact_six_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MovingProjection.Protocol.Chain.profile_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MovingProjection.Protocol.factorable_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MovingProjection.finePhysical_iff_signedCore": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z18439736-b706ffb6": {
+    "Agency.viability_iteration_greatest_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z19061344-11a384d9": {
+    "ConfluenceFlat.FiniteARS.confluent_iff_elementaryFlat_of_terminating": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ConfluenceFlat.FiniteARS.confluent_iff_uniqueNormalForms_of_normalizing": [],
+    "ConfluenceFlat.FiniteARS.confluent_of_terminating_localConfluent": [],
+    "ConfluenceFlat.FiniteARS.elementaryFlat_of_localConfluent": [],
+    "ConfluenceFlat.FiniteARS.existsUniqueNormalFormFrom_of_terminating_elementaryFlat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ConfluenceFlat.FiniteARS.localConfluent_of_elementaryFlat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z20713254-1de47970": {
+    "SbtCosmo.Derivation.AllocationPrice.active_offset_kkt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.AllocationPrice.kkt_unique_optimizer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.ConvexClosurePrice.positive_price_certificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.ConvexClosurePrice.strict_sensitivity_forces_activity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.GaugeClosure.absolute_price_not_descend": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.GaugeClosure.full_projected_histories": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.GaugeClosure.no_equivariant_absolute_selector": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.GaugeClosure.realized_admitted_prices_not_descend": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.GaugeClosure.record_eq_iff_shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.GaugeClosure.annihilating_projection_shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.PriorObstruction.weighted_ratio_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.PriorObstruction.base_prior_cannot_collapse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Adequacy.Support.residual_zero_iff_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Adequacy.Support.residual_zero_iff_factor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Adequacy.Support.optimal_residual_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Adequacy.Support.optimal_residual_loewner": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.AccessFork.joint_mediator_iff_full_state": [],
+    "SbtCosmo.Derivation.AccessFork.joint_mediator_iff_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.AccessFork.mediator_range_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.GroundState.exists_selfConsistent_ground": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.WindowEndpointRatio.upper_tight_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.WindowSignedRecord.gate_iff_window": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.WindowSignedRecord.full_window_ratios": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.WindowSignedRecord.ratios_arbitrarily_small": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.MatrixClosurePrice.affine_residual_loewner_convex": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.SchurDifferential.fderiv_residual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.WindowSmoothPrior.actual_all_windows_smooth_small_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.GroundOriginalOffsetSixty.passing_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.GroundOriginalAuditNonidentifiability.all_original_has_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.GroundOriginalAuditNonidentifiability.no_finite_readout_decoder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.GroundOriginalAuditNonidentifiability.no_limit_readout_decoder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SbtCosmo.Derivation.NativeOriginalSampleResults.original_sample_cyclic_return": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z18494479-42825136": {
+    "SixBirds.Examples.descent_with_nonzero_mismatch": [],
+    "SixBirds.Examples.twoPatch_exact_acceleration_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fiberCompatible_iff_packaged_evolution": [],
+    "macroDescends_iff_fiberCompatible": [],
+    "no_macroDescends_of_fiber_witness": []
+  },
+  "z20713516-89195a59": {
+    "SixBirdsDualityConfinement.DualityConfinement.ConcreteHilbert.ledger_master": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsDualityConfinement.DualityConfinement.ConcreteHilbert.ledger_master_fixed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsDualityConfinement.DualityConfinement.ConcreteHilbert.ledger_records_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z22248766-e9ec6abf": {
+    "SixBirdsFoundationsV.Instances.E13Semantic.chain_length_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsFoundationsV.Instances.E13Semantic.chain_obstruction_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsFoundationsV.Instances.E13Semantic.compose_payment": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsFoundationsV.Instances.clockedStrictExtensions": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsFoundationsV.Instances.clockedTrajectory": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsFoundationsV.Instances.clockedUnbounded": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsFoundationsV.Instances.clockedUnitCarried": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsFoundationsV.Instances.eventExecutedReinstatement": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsFoundationsV.Instances.eventHistoryAgrees": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsFoundationsV.Instances.eventRepair": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z22254288-624b7f17": {
+    "SixBirdsFoundationsVI.Instances.Collatz.first_formula": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsFoundationsVI.Instances.Collatz.split_pair": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsFoundationsVI.Instances.Collatz.split_pair_next_exponent": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsFoundationsVI.Instances.Collatz.split_pair_prior_exponent": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z22254856-741e8f35": {
+    "FoundationsVII.AccessStatusVector": [],
+    "FoundationsVII.Semantics.AdmissionRules.confluent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FoundationsVII.Semantics.AdmissionRules.locallyConfluent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FoundationsVII.Semantics.AdmissionRules.terminates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FoundationsVII.Semantics.AdmissionRules.unique_fixed_point": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FoundationsVII.Semantics.disabling_not_local": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FoundationsVII.Semantics.disabling_two_fixed_points": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FoundationsVII.Semantics.factorsOnImage_iff_no_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FoundationsVII.Semantics.strict_iff_split_pairs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z22911308-fcf2370a": {
+    "DeclaredMemory.strictRefinement_iff_nonempty_predictiveWitness": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GlassWitness.EnergyN8.all_horizons_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GlassWitness.EnergyN8.current_law_not_futureSufficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GlassWitness.EnergyN8.energy_descriptor_not_futureSufficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GlassWitness.NumericN10.current_panel_not_futureSufficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GlassWitness.NumericN10.future_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z19201834-d022a572": {
+    "ClosureFrontier.MathReview.canonical_admissibility_is_necessary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ClosureFrontier.TheoremTrack.alternating_budget_sharp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ClosureFrontier.TheoremTrack.conditional_arithmetic_canonicality_lift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ClosureFrontier.TheoremTrack.guarded_consistency_frontier_instance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ClosureFrontier.TheoremTrack.guarded_consistency_strict_on_support": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ClosureFrontier.TheoremTrack.guarded_disagrees_outside_support": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ClosureFrontier.TheoremTrack.package_switch_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ClosureFrontier.TheoremTrack.universal_ledger_canonicality_iff_coverage": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z20713576-29be74ce": {
+    "SixBirdsHiddenness.Hiddenness.CSLCore.cslCore": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsHiddenness.Hiddenness.CSLCore.cslCore_without_dissolution_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsHiddenness.Hiddenness.CSLCore.dissolution_of_visibilityCoupling": [
+      "Quot.sound"
+    ]
+  },
+  "z23118446-a5b79346": {
+    "SPT.T_SPT_00": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SPT.T_SPT_00_band": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SPT.T_SPT_01": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SPT.T_SPT_01_bandwise": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SPT.T_SPT_01_from_artifacts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SPT.T_SPT_02": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SPT.T_SPT_02_band": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SPT.T_SPT_02_bandwise": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z18919369-343cb0b8": {
+    "LogicClosure.boolDefinable_iff_fiberConstant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LogicClosure.cnotUpdate_involutive": [],
+    "LogicClosure.cnotUpdate_target_no_macroMap": [],
+    "LogicClosure.definable_and": [],
+    "LogicClosure.definable_not": [],
+    "LogicClosure.definable_or": [],
+    "LogicClosure.definable_xor": [],
+    "LogicClosure.inducedMap_comp": [
+      "Quot.sound"
+    ],
+    "LogicClosure.inducedMap_unique": [
+      "Quot.sound"
+    ],
+    "LogicClosure.respects_iff_exists_quotientMap": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z20712760-7bfe579a": {
+    "SixBirdsSAU.Domain.GraphCohomology.exact_instance_has_no_strict_certificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsSAU.Domain.GraphCohomology.graph_obstruction_sau": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsSAU.Domain.GraphCohomology.obstructionCertificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsSAU.Domain.ImaginaryDefinitions.imaginary_sau_certificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsSAU.Domain.NativeGaloisOutputCases.certificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsSAU.Domain.PolynomialJets.jet_sau": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsSAU.Domain.PolynomialJets.zero_direction_has_no_certificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsSAU.Domain.PureLowerCopyCases.pure_lower_audit_essentiality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsSAU.Domain.RootSaturationCases.collapsed_control": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsSAU.Domain.RootSaturationCases.one_step_control": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsSAU.Domain.RootSaturationCases.restricted_identity_audited_return": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsSAU.Domain.RootSaturationCases.restricted_profile_has_no_endomap_binding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsSAU.Framework.DeclaredInstrumentJudgment.canonical_license_iff_certificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsSAU.Framework.DeclaredInstrumentJudgment.licensed_soundness": [],
+    "SixBirdsSAU.Framework.RootSaturation.saturation_excludes_zero_degree": [
+      "Quot.sound"
+    ],
+    "SixBirdsSAU.Framework.RootSaturation.saturation_forces_exponent_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsSAU.Framework.RootSaturation.saturation_forces_non_descent": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23184179-7d80f261": {
+    "MetaSBTLean.spectralLocalization_le_traceCapacity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23131874-d3d6b326": {
+    "SPT.finite_markov_composite_compilation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SPT.hiddenDrive_arrow_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SPT.identity_three_phase_observed_arrow_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SPT.identity_three_phase_physical_arrow_infinite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SPT.no_faithful_compilation_after_collision": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SPT.no_full_audit_observed_path_identity_compilation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SPT.nonzero_stationary_arrow_requires_affinity_walk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SPT.periodicProtocol_physical_path_arrow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SPT.periodicProtocol_physical_path_law": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SPT.positive_stationary_all_arrows_zero_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SPT.reflected_empirical_package_family_countable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z20713663-5790d619": {
+    "SixBirdsNeedles.AOR.BudgetOperations.blocked_is_accounted_not_delivered": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.AOR.EvidenceAudit.certificate_iff_seed": [
+      "propext"
+    ],
+    "SixBirdsNeedles.AOR.PolicyCategory.map_comp": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.AOR.PolicyCategory.map_identity": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.AOR.PolicyCategory.reflection_universal": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.AOR.PolicyCategory.triangle_left": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.AOR.PolicyCategory.triangle_right": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.AOR.PolicyCategory.unit_natural": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.AOR.PolicyColimit.accepted_origin": [
+      "propext"
+    ],
+    "SixBirdsNeedles.AOR.PolicyColimit.delivery_in_colimit": [
+      "propext"
+    ],
+    "SixBirdsNeedles.MainCore.greedy_repair_from_dictionary_frame": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.MainCore.greedy_termination_from_dictionary_frame": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.MainCore.greedy_termination_from_dictionary_frame_finrank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.MainCore.greedy_termination_from_dictionary_frame_min": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.MainCore.layer_dissolving_master": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.XiCore.audit_exact_adequacy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.XiCore.audit_extension_contraction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.XiCore.audit_extension_contraction_iff_capture": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.XiCore.audit_residual_capacity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.XiCore.capacity_attained": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.XiCore.capacity_eq_currency": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.XiCore.contraction_ratio_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.XiCore.exists_audit_extension_contraction_iff_kernel_inf_eq_bot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.XiCore.extension_contraction_of_probe_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsNeedles.XiCore.extension_equality_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23161612-9700f800": {
+    "TruncGaussProof.combinedMean_nonpos_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TruncGaussProof.covariance_solve_allocation_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TruncGaussProof.covariance_solve_eq_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TruncGaussProof.gaussianProduct_boundary_max_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TruncGaussProof.gaussianProduct_unique_mode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TruncGaussProof.groupedQuadraticDifference_with_remainder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z18412130-57dccb9e": {
+    "EmergenceCalc.E_dynamics_idempotent_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z18608832-3046d7f5": {
+    "Sbtq.Contextuality.column_commute": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sbtq.Contextuality.column_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sbtq.Contextuality.no_global_assignment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sbtq.Contextuality.observable_hermitian": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sbtq.Contextuality.observable_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sbtq.Contextuality.row_commute": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sbtq.Contextuality.row_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sbtq.amplifiedDephase_posSemidef": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sbtq.mismatch_witness": [
+      "propext"
+    ],
+    "Sbtq.not_commute_E_F": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sbtq.recordPinch_eq_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sbtq.recordPinch_fixed_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sbtq.recordPinch_idem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sbtq.recordPinch_posSemidef": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sbtq.trace_recordPinch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z18926432-f8e67a50": {
+    "RandomnessLedgerLean.finite_probability_klDiv_eq_sum_llr": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RandomnessLedgerLean.finite_weighted_probability_klDiv_eq_zero_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RandomnessLedgerLean.weighted_probability_klDiv_eq_zero_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z18494974-d5089eec": {
+    "GeoSBT.closure_defect_le_macro_escape": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeoSBT.flooredLikelihoodCost_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeoSBT.gasket_limit_quadrilateral_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeoSBT.likelihood_cost_exp_bracket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeoSBT.macro_return_le_fiber_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeoSBT.no_hilbert_uniform_approximation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeoSBT.normalized_angle_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeoSBT.prototype_defect_ge_fiber_escape": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeoSBT.prototype_stability_eq_escape": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeoSBT.quadratic_cost_readout_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeoSBT.triangle_transport_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeoSBT.weightedEdist_reference_bracket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeoSBT.weightedPseudoEMetricSpace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeoSBT.weightedSeparationMetric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23097918-90807fa6": {
+    "ResourceAccessibility.Cost.RGA_T2_finite_cost_recovery_boundary": [],
+    "ResourceAccessibility.Cost.finite_implementation_implies_factor": [],
+    "ResourceAccessibility.Language.AffineBool.no_affine_code_computes_and": [
+      "Quot.sound"
+    ],
+    "ResourceAccessibility.Language.DecisionTree.bool2_functionally_complete": [],
+    "ResourceAccessibility.Toys.typed_failure_reasons_distinct": []
+  },
+  "z23097927-edc2f1d5": {
+    "ReceiptGeneration.Controls.Threats.RG_T3_threats": [
+      "propext"
+    ],
+    "ReceiptGeneration.Controls.Threats.cluster_table_roundtrip": [
+      "propext"
+    ],
+    "ReceiptGeneration.Controls.Threats.distinct_elements": [
+      "propext"
+    ],
+    "ReceiptGeneration.Controls.Threats.element_witness": [
+      "propext"
+    ],
+    "ReceiptGeneration.Controls.Threats.local_two_group": [
+      "propext"
+    ],
+    "ReceiptGeneration.Controls.Threats.word_covered": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ReceiptGeneration.Rank.Instances.RG_T4_minimum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReceiptGeneration.Rank.StructuralMinimum.minimum_two_semantic_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReceiptGeneration.Rank.VerifiedCounts.minimum_one_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReceiptGeneration.Rank.VerifiedCounts.minimum_zero_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReceiptGeneration.Roles.RG_T3_coverage": [
+      "propext"
+    ],
+    "ReceiptGeneration.Roles.RG_T3_normal": [
+      "propext"
+    ],
+    "ReceiptGeneration.Roles.constructor_commutes": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ReceiptGeneration.Roles.realization_iff_rows": [
+      "Classical.choice"
+    ]
+  },
+  "z23097927-169d9d73": {
+    "B2.CertificateAtlas.B2_T8_application_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "B2.CertificateAtlas.B2_T8_validity_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "B2.Examples.Atlas.B2_T8_conjunctive_atlas": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "B2.Induction.B2_T1_failure": [
+      "Quot.sound",
+      "propext"
+    ],
+    "B2.Induction.B2_T1_induce": [
+      "Quot.sound",
+      "propext"
+    ],
+    "B2.Induction.B2_T1_unique": [
+      "Quot.sound"
+    ],
+    "B2.NonIdentifiability.B2_T9_allState": [
+      "Quot.sound",
+      "propext"
+    ],
+    "B2.NonIdentifiability.B2_T9_closure_strict": [
+      "Quot.sound",
+      "propext"
+    ],
+    "B2.NonIdentifiability.B2_T9_nonconjugate": [],
+    "B2.Reciprocity.B2_T5_pipeline": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "B2.NonIdentifiability.B2_T9_language": [
+      "Quot.sound",
+      "propext"
+    ],
+    "B2.NonIdentifiability.B2_T9_words": [
+      "propext"
+    ]
+  },
+  "z23097929-8f7e5537": {
+    "B3.AcquiredPrefixes.B3_T3_all_acquisition_prefixes": [
+      "Quot.sound",
+      "propext"
+    ],
+    "B3.Acquisition.B3_T3_actual": [
+      "Quot.sound",
+      "propext"
+    ],
+    "B3.Capacity.GrowingInstance.B3_T5_actual_endpoint": [
+      "Quot.sound",
+      "propext"
+    ],
+    "B3.Uniform.B3_T5_bounded_impossible": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23097929-f4d54cba": {
+    "B4.Enablement.B4_T2_quotient": [
+      "Quot.sound",
+      "propext"
+    ],
+    "B4.Enablement.classLe_antisymm": [
+      "Quot.sound",
+      "propext"
+    ],
+    "B4.Enablement.classLe_refl": [
+      "propext"
+    ],
+    "B4.Enablement.classLe_trans": [
+      "propext"
+    ],
+    "B4.Enablement.representatives": [],
+    "B4.OrderCosts.B4_T2_cost_not_on_order_quotient": [
+      "Quot.sound",
+      "propext"
+    ],
+    "B4.OrderCosts.B4_T2_cycle": [
+      "propext"
+    ],
+    "B4.OrderCosts.B4_T2_history_not_on_quotient": [
+      "propext"
+    ],
+    "B4.OrderCosts.B4_T2_not_antisymmetric": [
+      "propext"
+    ],
+    "B4.OrderCosts.B4_T2_oneshot_no_return": [
+      "Quot.sound",
+      "propext"
+    ],
+    "B4.OrderCosts.positive_cycle_cost": [
+      "Quot.sound",
+      "propext"
+    ],
+    "B4.Stationary.B4_T2_reach_lift": [
+      "Quot.sound",
+      "propext"
+    ],
+    "B4.Stationary.B4_T2_reach_project": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23097904-f8f0a5ad": {
+    "LessMore.Dynamics.autonomy_of_genuine_merge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LessMore.Toys.AutonomyByForgetting.autonomy_by_forgetting": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LessMore.Toys.AutonomyByForgetting.coarse_lawful": [],
+    "LessMore.Toys.AutonomyByForgetting.coarse_macro_nonconstant": [],
+    "LessMore.Toys.AutonomyByForgetting.fine_not_lawful": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LessMore.Toys.AutonomyByForgetting.genuine_merge": [],
+    "LessMore.Toys.AutonomyByForgetting.stable_closure_shape": [
+      "propext"
+    ],
+    "LessMore.Toys.ExchangeCountermodels.no_gain_only_inverse_rate": [],
+    "LessMore.Toys.ExchangeCountermodels.no_loss_added_exchange_rate": [],
+    "LessMore.Toys.ExchangeCountermodels.no_loss_only_exchange_rate": [],
+    "LessMore.descended_law_unique_on_image": [
+      "Quot.sound"
+    ],
+    "LessMore.lawDescends_iff_noSplitPair": [
+      "Classical.choice"
+    ],
+    "LessMore.source_repair_minimal": [
+      "Classical.choice"
+    ],
+    "LessMore.source_repair_split_iff_hasSplitPair": [],
+    "LessMore.source_repair_strict_of_split": [],
+    "LessMore.target_repair_factor_unique": [
+      "Quot.sound"
+    ],
+    "LessMore.target_repair_minimal": [],
+    "LessMore.target_repair_rel_eq_of_noSplitPair": [],
+    "LessMore.target_repair_strict_of_split": [
+      "Quot.sound"
+    ]
+  },
+  "z23097931-76b54ff6": {
+    "C2.Closure.StoredCertificate.C2_T6_stored_certificate_counts": [
+      "Lean.ofReduceBool",
+      "Lean.trustCompiler",
+      "propext"
+    ],
+    "C2.Closure.StoredCertificate.C2_T6_stored_certificate_native": [
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Lean.trustCompiler",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23097933-cfeeceb0": {
+    "C3.Dynamics.C3_T3_admission_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C3.Dynamics.C3_T3_descent_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C3.Dynamics.C3_T3_finite_word": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C3.Dynamics.C3_T3_law_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C3.Dynamics.C3_T3_push_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C3.Dynamics.C3_T3_push_nonnegative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C3.Dynamics.C3_T3_push_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C3.Dynamics.C3_T3_selected_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23097933-3a332f40": {
+    "C4.Certificate.C4_T7_mutual_ontogenesis": [
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Lean.trustCompiler",
+      "Quot.sound",
+      "propext"
+    ],
+    "C4.Certificate.Concrete.C4_T7_actual_mutual_ontogenesis0": [
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Lean.trustCompiler",
+      "Quot.sound",
+      "propext"
+    ],
+    "C4.Certificate.Concrete.C4_T7_equal_endpoints_do_not_imply_reciprocal_origin": [
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Lean.trustCompiler",
+      "Quot.sound",
+      "propext"
+    ],
+    "C4.Generated.Phase5Data.C4_T7_actual_endpoint_comparison": [
+      "propext"
+    ]
+  },
+  "z23097935-c424f92b": {
+    "SelfCarried.Operational.selfCarried_implies_sstar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SelfCarried.Operational.sstar_implies_selfCarried": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SelfCarried.Rules.mem_reachPlus_iff_meets_realizedSiphons": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SelfCarried.Rules.mem_reach_iff_meets_siphons": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SelfCarried.Rules.minimalSeeds_eq_minimalTransversals": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SelfCarried.Rules.reachPlus_empty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SelfCarried.Rules.realizedSiphon_iff_compl_closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SelfCarried.Rules.siphon_iff_compl_closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SelfCarried.Strengthening2Examples.pinwheel_optimal_density_threshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SelfCarried.W7.selfCarried_univ_iff_pinwheel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23097937-bf88d3b6": {
+    "AccessRank.General.compatibleNonGlobal_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AccessRank.General.connecting_eq_zero_iff_lift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AccessRank.General.globalAmbiguous_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AccessRank.General.globalExact_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AccessRank.General.overlapInconsistent_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AccessRank.General.reconstruction_iso_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AccessRank.General.status_normal_form": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23097941-f794d9c1": {
+    "GeneratorCurrency.T3_2_finite_ledger": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeneratorCurrency.T3_2_midpoint_balance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeneratorCurrency.Witnesses.W_D3_1_constant": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GeneratorCurrency.Witnesses.W_D3_1_nontrivial": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GeneratorCurrency.Witnesses.W_D3_2_conserved": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeneratorCurrency.Witnesses.W_D3_2_no_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeneratorCurrency.Witnesses.W_D3_3_nonexact_via_C2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeneratorCurrency.Witnesses.W_D3_4_not_conserved": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeneratorCurrency.Witnesses.W_D3_5_resonant_dimension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeneratorCurrency.Witnesses.W_D3_6_no_hamiltonian": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeneratorCurrency.cayley_quadraticStorage_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeneratorCurrency.dissipative_midpoint_balance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GeneratorCurrency.dissipative_persistence_floor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23097944-e65b2a3c": {
+    "PublicObjectivity.General.T0_1_identifiable_iff_separators": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicObjectivity.General.T0_1_unique_factor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicObjectivity.General.T4_1_transport_explicit": [
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicObjectivity.General.T4_1_transport_iff_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicObjectivity.General.T4_1_transport_subsingleton": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23097946-3c123283": {
+    "LeverageLayers.Certificate.conclusion": [],
+    "LeverageLayers.Certificate.conjunctive": [],
+    "LeverageLayers.Certificate.sequential": [],
+    "LeverageLayers.Chessboard.kernel_finrank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LeverageLayers.Chessboard.kernel_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LeverageLayers.EnlargedDomainControl.not_applicable": [],
+    "LeverageLayers.Failures.fs2_not_oracleFree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LeverageLayers.ObligationLadder.sound": [],
+    "LeverageLayers.certificate_soundness": [],
+    "LeverageLayers.conjunctive_oracleFree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LeverageLayers.controls_force_distinctions": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LeverageLayers.derivation_preserves": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LeverageLayers.sequential_oracleFree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LeverageLayers.sound_move_preserves": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23097907-2398c847": {
+    "BeforeBirds.BBR_T7_no_purchase_laundering": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BeforeBirds.PurchaseCompilation.BBR_T3_purchase_compilation_capitalization": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BeforeBirds.Toys.PresentationLaundering.BBR_M14_same_current_content_different_history": [
+      "propext"
+    ],
+    "BeforeBirds.Toys.PresentationLaundering.deleted_history_loses_occurrence": [
+      "propext"
+    ],
+    "BeforeBirds.Toys.PresentationLaundering.price_genealogy_changed": [
+      "propext"
+    ],
+    "BeforeBirds.Toys.PresentationLaundering.price_same_current": []
+  },
+  "z23589069-669a7555": {
+    "QuantitativeClosures.Completion.Controls.BinaryDiagonal.actual_escape_with_zero_prediction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosures.Completion.Controls.BinaryDiagonal.identity_coarse_original_quantities": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosures.Completion.Controls.BinaryDiagonal.metastable_original_quantities": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosures.Completion.Unbounded.BinaryProduct.arbitrary_metastability_and_later_erasure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23589069-f1921a35": {
+    "QuantitativeClosuresPaper.Enlarged.Optimality.optimal_envelope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23589069-1b9244b3": {
+    "QuantitativeClosures.Completion.Unbounded.closure_retention_all_time": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosures.Completion.Unbounded.closure_retention_early": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosures.Completion.Unbounded.real_closure_retention_all_time": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosures.Completion.Unbounded.real_closure_retention_early": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosuresPaper2.MarkovOptimality.markov_readout_optimality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosuresPaper2.Retention.correlation_early": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosuresPaper2.Retention.correlation_late": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosuresPaper2.Retention.erasure_time": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosuresPaper2.Retention.norm_all_time": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosuresPaper2.Retention.real_correlation_early": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosuresPaper2.Retention.real_correlation_late": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosuresPaper2.Retention.real_erasure_time": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosuresPaper2.Retention.real_norm_all_time": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosuresPaper2.Sharpness.erasure_equality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosuresPaper2.Sharpness.erasure_threshold_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosuresPaper2.Sharpness.sharp_all_eta": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosuresPaper3.Retention.closure_erasure_time": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosuresPaper3.Retention.closure_norm_all_time": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosuresPaper3.Retention.real_closure_erasure_time": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosuresPaper3.Retention.real_closure_norm_all_time": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosuresPaper3.Retention.real_zero_retention_norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantitativeClosuresPaper3.Retention.zero_retention_norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23097904-392c3828": {
+    "LadderCompose.MultiRungPrefix.DLC_T10_multirung_accumulation_of_rungData": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LadderCompose.MultiRungPrefix.DLC_T10_multirung_telescoping_and_accumulation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LadderCompose.ReachedTower.DLC_T4_sharp_product_law_proved": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LadderCompose.Toys.ProductSharp.LCM_07_sharp_constant_one": [
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Lean.trustCompiler",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23097911-dba75e79": {
+    "MemoryMonoid.MM_T7_diagnostic_insufficiency": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MemoryMonoid.MM_T8_idempotent_generated_emergent_coherence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MemoryMonoid.MM_T9_fiber_preserving_universality": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MemoryMonoid.MM_T9_singleton_current_universality": [
+      "Classical.choice",
+      "propext"
+    ],
+    "MemoryMonoid.Toys.all_three_state_idempotent_pairs_aperiodic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MemoryMonoid.aperiodic_iff_concrete_fiberwise": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MemoryMonoid.derivedMemoryClass_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MemoryMonoid.generated_local_group_unit_is_proper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23097913-252c1810": {
+    "ConditioningClosure.CC_T6_closed_class_preserving_exact_multiplicity_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ConditioningClosure.CC_T6_support_graph_preserving_persistence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ConditioningClosure.CC_T6_unrestricted_collapse_no_exact_multiplicity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z23097921-65f42534": {
+    "InterfacePrice.IP_T0B_calibration_non_inference_of_collision": [],
+    "InterfacePrice.IP_T0_price_calibration_separation_and_non_inference_normal_form": [],
+    "InterfacePrice.IP_T10A_finite_shadow_price_calculus": [
+      "Quot.sound",
+      "propext"
+    ],
+    "InterfacePrice.IP_T10_interface_shadow_price_under_explicit_value_budget_policy": [
+      "Quot.sound",
+      "propext"
+    ],
+    "InterfacePrice.IP_T11A_selected_quote_plus_acquisition_constructs_purchase": [],
+    "InterfacePrice.IP_T11B_interface_purchase_capitalization": [],
+    "InterfacePrice.IP_T1_finite_structural_interface_quote_and_pareto_front": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "InterfacePrice.IP_T1_no_nat_scalar_preserves_and_reflects_structural_order": [
+      "propext"
+    ],
+    "InterfacePrice.IP_T2A_source_history_refinement_lawful_and_minimal": [
+      "Classical.choice"
+    ],
+    "InterfacePrice.IP_T2B_target_coarsening_lawful_and_minimal": [
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "InterfacePrice.IP_T2C_stable_source_coarsening_lawful_and_minimal": [
+      "Quot.sound"
+    ],
+    "InterfacePrice.IP_T2D_global_availability_and_budget_unavailability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "InterfacePrice.Toys.Phase2.IPC_02_incomparable_exact_repair_front": [
+      "propext"
+    ],
+    "InterfacePrice.Toys.Phase2.IPC_04_global_repair_exists_but_not_under_frozen_budget": [
+      "propext"
+    ],
+    "InterfacePrice.Toys.Phase2.phase2_frozen_move_universe_is_complete": [
+      "propext"
+    ],
+    "InterfacePrice.Toys.Phase7.IPC_22_quote_does_not_determine_shadow_price": [],
+    "InterfacePrice.Toys.Phase7.IPC_22_same_structural_quote_different_shadow_policy": [],
+    "InterfacePrice.Toys.Phase7.IPC_22_shadow_price_does_not_determine_structural_quote": [],
+    "InterfacePrice.Toys.Phase7.IPC_24_interface_purchase_holonomy": [
+      "Lean.ofReduceBool",
+      "Lean.trustCompiler",
+      "propext"
+    ],
+    "InterfacePrice.Toys.Phase7.phase7_acquisition_prices_incomparable": [],
+    "InterfacePrice.compiled_purchase_per_use_fee_counterexample": [
+      "propext"
+    ],
+    "InterfacePrice.compiled_purchase_zero_reuse_marginal_and_preserves_receipt": [],
+    "InterfacePrice.discreteSourceLens_lawful": [
+      "Classical.choice"
+    ],
+    "InterfacePrice.not_determinedBy_of_collision": [],
+    "InterfacePrice.structuralQuote_distinct_costs_incomparable": []
+  },
+  "z23097916-da79ff88": {
+    "ToleranceDescent.TDR_T1_common_center_iff": [
+      "propext"
+    ],
+    "ToleranceDescent.TDR_T1_equality_recovery": [
+      "propext"
+    ],
+    "ToleranceDescent.TDR_T1_pairwise_sufficient": [
+      "propext"
+    ],
+    "ToleranceDescent.TDR_T1_squared_necessary": []
+  },
+  "z18365948-76fa333b": {
+    "ClosureLadder.ClosureOperator.toIdempotentEndo": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ClosureLadder.IdempotentEndo.incl_retract": [
+      "propext"
+    ],
+    "ClosureLadder.IdempotentEndo.retract_incl": [
+      "propext"
+    ],
+    "closure_iterate_ge_one": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z18495362-30cc59a8": {
+    "TimeWorld.example_holonomy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TimeWorld.example_no_global_potential": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TimeWorld.no_global_potential_of_nonzero_closed_path": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TimeWorld.no_global_potential_of_nonzero_triangle_holonomy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z18394535-196c69f7": {
+    "LifeReview.clock_has_uniform_marginals": [],
+    "LifeReview.clock_not_reversible": []
+  },
+  "z18402003-c4f9e7ad": {
+    "Closure.stage_operator_respects_vanishing_dist": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.vanishingDistSetoid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Derivations.derivation_eq_derivative_of_X_eq_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Derivations.polynomialDerivationEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Derivations.polynomialDerivationEquiv_symm_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Diff.delta_mul_leibniz": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Diff.leibniz_of_tendsto_delta": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Diff.tendsto_delta_mul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z18926770-p2spend": {
+    "CurrencyMorphism.gibbs_KL_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CurrencyMorphism.gibbs_budget_optimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CurrencyMorphism.gibbs_budget_shadow_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CurrencyMorphism.gibbs_penalized_optimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CurrencyMorphism.maxent_budget_optimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z19038291-p2chart": {
+    "Atlaslab.iterate_descent_compatibility": []
+  },
+  "z23097921-p2pareto": {
+    "ParetoGeometry.Adapters.NativeProfileIso.budget_iff": [
+      "Quot.sound"
+    ],
+    "ParetoGeometry.Adapters.NativeProfileIso.efficient_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ParetoGeometry.Adapters.P11Runs.and_profiles_incomparable": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ParetoGeometry.Adapters.PG_T0_adapters": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ParetoGeometry.Adapters.historical_coordinates_roundtrip": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ParetoGeometry.Adapters.historical_roundtrip": [],
+    "ParetoGeometry.Adapters.operational_coordinates_roundtrip": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ParetoGeometry.Adapters.operational_roundtrip": [],
+    "ParetoGeometry.Adapters.structural_coordinates_roundtrip": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ParetoGeometry.Adapters.structural_roundtrip": [
+      "Quot.sound"
+    ],
+    "ParetoGeometry.Front.PG_T0_budgets": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ParetoGeometry.Front.PG_T0_cofinal": [],
+    "ParetoGeometry.Front.PG_T0_complete": [],
+    "ParetoGeometry.Front.PG_T0_min": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ParetoGeometry.Front.PG_T0_relax": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ParetoGeometry.Front.frontBelow_iff_budget_reverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z20713186-p2fiv": {
+    "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.aor_realisability_unique_fixed_point_predicate": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.aor_saturation_cer_both_fail": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_both_implications_iff_fixed_point_predicate": [],
+    "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_converse_closed_witness": [],
+    "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_converse_failure_iff_closed_not_bare": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_direct_failure_iff_nonidentity_operator": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_direct_no_go_of_nonidentity_operator": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_direct_reduct_witness": [],
+    "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_no_go_iff_nonidentity_extensive_operator": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_no_go_of_nonidentity_closure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_no_go_of_nonidentity_extensive_operator": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.clSB_fixed_iff_structural_defect_zero": [
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.closed_iff_aor": [
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.finite_cer_converse_instance": [
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.finite_cer_direct_instance": [
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.finite_cer_paper_bundle": [
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.duality_fixity_direct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.duality_fixity_direct_without_anti_invariance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.duality_fixity_identity_involution": [],
+    "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.duality_fixity_minus_one_eigen_counterexample": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.duality_fixity_no_minus_one_eigen": [],
+    "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.duality_ladder_exists_iff_readout_vanishes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.finite_duality_fixity_identity_involution": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.rational_psd_duality_fixity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.rational_psd_ledger_nonzero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.rational_trace_weighted_rank_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixBirdsMetaMath.FoundationsIV.Transport.DescentRepair.paper_descent_repair_normal_form_maps": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z19189352-p2cantor": {
+    "CantorAudit.bounded_factor_same_pressure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorAudit.common_input_actual_package_zero_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorAudit.expected_row_history_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorAudit.expected_row_history_same_pressure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorAudit.twenty_state_real_pressure_blind_extension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorAudit.warm_all_history_norms_equal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorAudit.warm_audit_objects_real_distinct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "z19047664-closurelean": {
+    "ClosureLean.idempotent_of_retraction_typed": [],
+    "ClosureLean.q_mul_u_idempotent_of_u_mul_q_eq_one": []
+  }
+}

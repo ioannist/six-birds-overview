@@ -1,0 +1,10 @@
+name = "vendor_p2spend"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "8f9d9cff6bd728b17a24e163c9402775d9e6a365"
+
+[[lean_lib]]
+name = "P2p2spend"
+roots = ["CurrencyMorphism.Duality", "CurrencyMorphism.FiniteKL"]

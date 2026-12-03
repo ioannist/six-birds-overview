@@ -1,0 +1,6 @@
+name = "vendor_8f7e5537"
+moreLeanArgs = ["-s", "1048576"]
+
+[[lean_lib]]
+name = "Library8f7e5537"
+roots = ["B3.AcquiredPrefixes", "B3.Acquisition", "B3.Availability", "B3.Capacity", "B3.Capacity.Codec", "B3.Capacity.FiniteCounting", "B3.Capacity.GrowingInstance", "B3.Causality", "B3.Flattening", "B3.GrowingHost", "B3.GrowingInterface", "B3.GrowingTrace", "B3.HostCost", "B3.OnlineAdequacy", "B3.Packages", "B3.PortFamily", "B3.PredictiveBridge", "B3.ResidualReplay", "B3.Semantics", "B3.UniformObstruction"]

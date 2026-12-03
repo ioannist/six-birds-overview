@@ -1,0 +1,9 @@
+name = "vendor_p2fiv"
+
+[[require]]
+name = "vendor_5790d619"
+path = "../z20713663-5790d619"
+
+[[lean_lib]]
+name = "P2p2fiv"
+roots = ["SixBirdsMetaMath.AOR.ClSB", "SixBirdsMetaMath.AOR.PreSB", "SixBirdsMetaMath.FoundationsICompat", "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary", "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity", "SixBirdsMetaMath.FoundationsIV.Transport.DescentRepair", "SixBirdsMetaMath.ImportedFoundations", "SixBirdsMetaMath.Terminology"]

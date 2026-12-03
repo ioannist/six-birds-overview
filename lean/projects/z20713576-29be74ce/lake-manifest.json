@@ -1,0 +1,17 @@
+{
+  "version": "1.1.0",
+  "packagesDir": ".lake/packages",
+  "packages": [
+    {
+      "type": "path",
+      "scope": "",
+      "name": "vendor_29be74ce",
+      "manifestFile": "lake-manifest.json",
+      "inherited": false,
+      "dir": "../../vendor/z20713576-29be74ce",
+      "configFile": "lakefile.toml"
+    }
+  ],
+  "name": "l4_29be74ce",
+  "lakeDir": ".lake"
+}

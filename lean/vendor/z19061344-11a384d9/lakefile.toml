@@ -1,0 +1,5 @@
+name = "vendor_11a384d9"
+
+[[lean_lib]]
+name = "Library11a384d9"
+roots = ["ConfluenceFlat.Core", "ConfluenceFlat.Termination", "ConfluenceFlat.UniqueNormalForm"]

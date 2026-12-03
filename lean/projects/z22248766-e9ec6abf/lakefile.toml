@@ -1,0 +1,9 @@
+name = "l4_e9ec6abf"
+defaultTargets = ["Targets"]
+
+[[require]]
+name = "vendor_e9ec6abf"
+path = "../../vendor/z22248766-e9ec6abf"
+
+[[lean_lib]]
+name = "Targets"

@@ -1,0 +1,5 @@
+name = "vendor_d066b532"
+
+[[lean_lib]]
+name = "Libraryd066b532"
+roots = ["SixBirds.Admissibility", "SixBirds.Decomposition", "SixBirds.Examples.RunningExample", "SixBirds.FATCD", "SixBirds.IntegratedStress", "SixBirds.LowerBounds", "SixBirds.Roles", "SixBirds.ScopedExactSix", "SixBirds.Semantic.Core", "SixBirds.UpperBound"]

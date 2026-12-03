@@ -1,0 +1,50 @@
+name = "vendor_7bfe579a"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "8f9d9cff6bd728b17a24e163c9402775d9e6a365"
+
+[[require]]
+name = "plausible"
+git = "https://github.com/leanprover-community/plausible"
+rev = "55c8532eb21ec9f6d565d51d96b8ca50bd1fbef3"
+
+[[require]]
+name = "LeanSearchClient"
+git = "https://github.com/leanprover-community/LeanSearchClient"
+rev = "c5d5b8fe6e5158def25cd28eb94e4141ad97c843"
+
+[[require]]
+name = "importGraph"
+git = "https://github.com/leanprover-community/import-graph"
+rev = "85b59af46828c029a9168f2f9c35119bd0721e6e"
+
+[[require]]
+name = "proofwidgets"
+git = "https://github.com/leanprover-community/ProofWidgets4"
+rev = "be3b2e63b1bbf496c478cef98b86972a37c1417d"
+
+[[require]]
+name = "aesop"
+git = "https://github.com/leanprover-community/aesop"
+rev = "f642a64c76df8ba9cb53dba3b919425a0c2aeaf1"
+
+[[require]]
+name = "Qq"
+git = "https://github.com/leanprover-community/quote4"
+rev = "b8f98e9087e02c8553945a2c5abf07cec8e798c3"
+
+[[require]]
+name = "batteries"
+git = "https://github.com/leanprover-community/batteries"
+rev = "495c008c3e3f4fb4256ff5582ddb3abf3198026f"
+
+[[require]]
+name = "Cli"
+git = "https://github.com/leanprover/lean4-cli"
+rev = "4f10f47646cb7d5748d6f423f4a07f98f7bbcc9e"
+
+[[lean_lib]]
+name = "Library7bfe579a"
+roots = ["ClosureLadder", "ClosureLadder.Basic", "ClosureLadder.IdempotentEndo", "ClosureLadder.MetaPackaging", "ClosureLadder.Packaging", "SixBirds", "SixBirds.Admissibility", "SixBirds.Decomposition", "SixBirds.FATCD", "SixBirds.IntegratedStress", "SixBirds.LowerBounds", "SixBirds.Roles", "SixBirds.ScopedExactSix", "SixBirds.SemanticTests", "SixBirds.UpperBound", "SixBirdsIII", "SixBirdsIII.AbstractInterpretation", "SixBirdsIII.Basic", "SixBirdsIII.Completion", "SixBirdsIII.CompletionExamples", "SixBirdsIII.CoreInteraction", "SixBirdsIII.Defects", "SixBirdsIII.Definability", "SixBirdsIII.Domain", "SixBirdsIII.FiniteMaps", "SixBirdsIII.FiniteProbability", "SixBirdsIII.GraphCohomology", "SixBirdsIII.HighStructure", "SixBirdsIII.InstrumentClaims", "SixBirdsIII.Mech0", "SixBirdsIII.MechanizationFeasibility", "SixBirdsIII.ModelRealizations", "SixBirdsIII.Promotion", "SixBirdsIII.Records", "SixBirdsIII.RotatingAudit", "SixBirdsIII.SemanticTests", "SixBirdsIII.Status", "SixBirdsIII.Strictness", "SixBirdsIII.TopDownChannel", "SixBirdsSAU.Cases.Common", "SixBirdsSAU.Cases.Imaginary", "SixBirdsSAU.Cases.ImaginaryCertificate", "SixBirdsSAU.Cases.MinimalityControls", "SixBirdsSAU.Domain.AcceptedTraceCases", "SixBirdsSAU.Domain.AuditEssentialityCases", "SixBirdsSAU.Domain.AuditEssentialityUpdateCases", "SixBirdsSAU.Domain.AuditedErasureCases", "SixBirdsSAU.Domain.ComplexAlgebra", "SixBirdsSAU.Domain.ComplexCompletion", "SixBirdsSAU.Domain.ComplexPhase", "SixBirdsSAU.Domain.CrossCaseCertificates", "SixBirdsSAU.Domain.DeclaredInstrumentCases", "SixBirdsSAU.Domain.ExactSixUpgradeCases", "SixBirdsSAU.Domain.GaloisCertificate", "SixBirdsSAU.Domain.GaloisDescent", "SixBirdsSAU.Domain.GaloisOrbit", "SixBirdsSAU.Domain.GaloisRoots", "SixBirdsSAU.Domain.GaloisSqrtTwo", "SixBirdsSAU.Domain.GaloisSymmetric", "SixBirdsSAU.Domain.GraphCertificate", "SixBirdsSAU.Domain.GraphCohomology", "SixBirdsSAU.Domain.GraphTriangle", "SixBirdsSAU.Domain.ImaginaryDefinitions", "SixBirdsSAU.Domain.JetCertificate", "SixBirdsSAU.Domain.JetDefinitions", "SixBirdsSAU.Domain.LensDistinctionCases", "SixBirdsSAU.Domain.LicensedCases", "SixBirdsSAU.Domain.LowerInstrumentCases", "SixBirdsSAU.Domain.MechanismSyntaxCases", "SixBirdsSAU.Domain.NativeGaloisCases", "SixBirdsSAU.Domain.NativeGaloisOutputCases", "SixBirdsSAU.Domain.NativeGraphCases", "SixBirdsSAU.Domain.NativeJetCases", "SixBirdsSAU.Domain.NativeLowerProfileCases", "SixBirdsSAU.Domain.NativePromotionCases", "SixBirdsSAU.Domain.NativeTheoryCases", "SixBirdsSAU.Domain.PolynomialJets", "SixBirdsSAU.Domain.ProblemDefinitions", "SixBirdsSAU.Domain.ProfileErasure", "SixBirdsSAU.Domain.ProfilePresentationCases", "SixBirdsSAU.Domain.ProfileSyntaxCases", "SixBirdsSAU.Domain.ProfileTransferCases", "SixBirdsSAU.Domain.PureLowerCopyCases", "SixBirdsSAU.Domain.RootSaturationCases", "SixBirdsSAU.Domain.SignatureLawCases", "SixBirdsSAU.Domain.SignatureRelabellingCases", "SixBirdsSAU.Domain.SignatureSyntaxCases", "SixBirdsSAU.Domain.SmoothDivision", "SixBirdsSAU.Domain.SmoothGerms", "SixBirdsSAU.Domain.SquareZeroMinimality", "SixBirdsSAU.Domain.TraceBoundaryCases", "SixBirdsSAU.FoundationsICompat", "SixBirdsSAU.Framework", "SixBirdsSAU.Framework.AcceptedTrace", "SixBirdsSAU.Framework.AuditResiduals", "SixBirdsSAU.Framework.AuditTraceReplay", "SixBirdsSAU.Framework.AuditedErasure", "SixBirdsSAU.Framework.BasicAuditGrammar", "SixBirdsSAU.Framework.BasicAuditReduction", "SixBirdsSAU.Framework.BasicAuditReplay", "SixBirdsSAU.Framework.CardinalMinimality", "SixBirdsSAU.Framework.CaseProjection", "SixBirdsSAU.Framework.Certificate", "SixBirdsSAU.Framework.CoefficientProfile", "SixBirdsSAU.Framework.Core", "SixBirdsSAU.Framework.CounterfeitPatterns", "SixBirdsSAU.Framework.DeclaredInstrumentJudgment", "SixBirdsSAU.Framework.Descent", "SixBirdsSAU.Framework.ExactSixResiduals", "SixBirdsSAU.Framework.ExactSixUpgrade", "SixBirdsSAU.Framework.ExplanatoryCompression", "SixBirdsSAU.Framework.FailureClassification", "SixBirdsSAU.Framework.ImageFactorization", "SixBirdsSAU.Framework.InitialAuditIso", "SixBirdsSAU.Framework.InstrumentLicensing", "SixBirdsSAU.Framework.InvariantProfile", "SixBirdsSAU.Framework.LensDistinctions", "SixBirdsSAU.Framework.LowerInstrumentJudgment", "SixBirdsSAU.Framework.MechanismSyntax", "SixBirdsSAU.Framework.NativeLowerProfile", "SixBirdsSAU.Framework.NativePromotionBridge", "SixBirdsSAU.Framework.NativeTheoryJudgment", "SixBirdsSAU.Framework.ObstructionInstantiation", "SixBirdsSAU.Framework.ObstructionProfile", "SixBirdsSAU.Framework.ProductProfile", "SixBirdsSAU.Framework.Profile", "SixBirdsSAU.Framework.ProfileInstantiation", "SixBirdsSAU.Framework.ProfilePresentation", "SixBirdsSAU.Framework.ProfileSyntax", "SixBirdsSAU.Framework.ProfileTransfer", "SixBirdsSAU.Framework.QuotientLedger", "SixBirdsSAU.Framework.RepresentationCertificate", "SixBirdsSAU.Framework.RepresentationLogic", "SixBirdsSAU.Framework.ResidualDiagnostics", "SixBirdsSAU.Framework.RootCompilerTrace", "SixBirdsSAU.Framework.RootProfile", "SixBirdsSAU.Framework.RootProgramSkeleton", "SixBirdsSAU.Framework.RootSaturation", "SixBirdsSAU.Framework.RootSupport", "SixBirdsSAU.Framework.RootSupportTrace", "SixBirdsSAU.Framework.ScopeEvidence", "SixBirdsSAU.Framework.SignatureLogicalRelation", "SixBirdsSAU.Framework.SignaturePresentation", "SixBirdsSAU.Framework.SignatureRelabelling", "SixBirdsSAU.Framework.SignatureSyntax", "SixBirdsSAU.Framework.SignatureTree", "SixBirdsSAU.Framework.SourcePolicyExtension", "SixBirdsSAU.Framework.SourceUseIdentity", "SixBirdsSAU.Framework.SubmittedCertificate", "SixBirdsSAU.Framework.SummaryScope", "SixBirdsSAU.Framework.SupportRestriction", "SixBirdsSAU.Framework.TraceBoundary", "SixBirdsSAU.Framework.TraceCut", "SixBirdsSAU.Framework.TraceReplay", "SixBirdsSAU.Framework.TraceRestriction", "SixBirdsSAU.Framework.TypedProfile", "SixBirdsSAU.Framework.TypedTraceReplay", "SixBirdsSAU.Framework.VisibilityAudit", "SixBirdsSAU.ImportedFoundations", "SixBirdsSAU.Terminology", "SixBirdsSAU.Theory", "SixBirdsSAU.Theory.CaseStudies", "SixBirdsSAU.Theory.Core", "SixBirdsSAU.Theory.CrossCaseProfile", "SixBirdsSAU.Theory.DefinitionBank", "SixBirdsSAU.Theory.GeneratedStatements", "SixBirdsSAU.Theory.PaperLevel"]

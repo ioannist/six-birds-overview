@@ -1,0 +1,70 @@
+\begin{table}[!t]
+\centering
+\captionsetup{font=small}
+\caption[The six birds]{The six birds.
+The question each role asks, its pass condition and its defect \cite{QQ3B83U.2,Q3IME5S,Q9HA00J,QALO5MQ,QCHDIOH,QPMZLHG,QZE998X}.
+$X_\alpha,X_\beta$ denote patches.
+A defect is empty or zero exactly when the description passes that role's test.}
+\label{tab:birds}
+\footnotesize
+\renewenvironment{quote}{\ignorespaces}{\unskip}
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1}
+\setlength{\unitlength}{\dimexpr(\linewidth-10\tabcolsep)/160\relax}
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{7\unitlength}
+  >{\raggedright\arraybackslash}p{20\unitlength}
+  >{\raggedright\arraybackslash}p{34\unitlength}
+  >{\raggedright\arraybackslash}p{51\unitlength}
+  >{\raggedright\arraybackslash}p{35\unitlength}
+  >{\raggedright\arraybackslash}p{13\unitlength}@{}}
+\toprule
+ & Role & Question & Defect & Passes when & Shown in \\
+\midrule
+P1 & Descent
+ & Is each update determined by the lens description?
+ & split set $\delta_1(q,F)$, $D=\operatorname{dom}F$: \newline
+   $\{(x,x')\in X^2:q(x)=q(x'),$ \newline
+   $\mathbf{1}_D(x)\ne\mathbf{1}_D(x')\}$
+   $\cup\{(x,x')\in D^2:$ \newline
+   $q(x)=q(x'),\ q(Fx)\ne q(Fx')\}$
+ & no lens fibre is split by the update
+ & Fig.~\ref{fig:layer} \\ % C:C-U1.1-01
+\rowsep
+P2 & Representa\-bility
+ & Can membership in a specification be decided from the lens description?
+ & $\delta_2(S;q)=\{(x,x'):q(x)=q(x'),$ \newline
+   $\mathbf{1}_S(x)\ne\mathbf{1}_S(x')\}$
+ & the specification is a union of fibres
+ & Fig.~\ref{fig:layer} \\ % C:C-U4.1-08
+\rowsep
+P3 & Route mismatch
+ & Do two declared routes with the same start and end agree?
+ & for routes evaluated as maps, the mismatch set
+   $\Delta_3(r_1,r_2)=\{a:r_1(a)\ne r_2(a)\}$
+ & the routes agree under the declared comparison
+ & Fig.~\ref{fig:examples}(a) \\ % C:C-U4.1-09
+\rowsep
+P4 & Staging
+ & Do descriptions at different stages or on different patches satisfy their stated laws?
+ & Refinement defect, for stage lenses $q_i,q_j$ and transition map $\rho_{ij}$: $\delta_4^{\mathrm{ref}}=\{x:q_i(x)\ne\rho_{ij}(q_j(x))\}$.
+   Gluing defect $\delta_4^{\mathrm{glue}}$: points of $X_\alpha\cap X_\beta$ where the restricted descriptions disagree.
+   The patches agree on overlaps exactly when every gluing defect is empty
+ & every declared law holds
+ & Fig.~\ref{fig:examples}(b) \\ % C:C-U4.1-10
+\rowsep
+P5 & Packaging
+ & What does the layer treat as one object?
+ & idempotence defect $\delta_5(E)=\{x:E(Ex)\ne Ex\}$
+ & the packaging is idempotent
+ & Fig.~\ref{fig:layer} \\ % C:C-U3.1-06
+\rowsep
+P6 & Audit
+ & What may the layer certify?
+ & Accounting: admissible lens violating monotonicity.
+   Record: missing or failed required check, unmet threshold, a source the declared policy does not allow, or circular justification
+ & each accounting part satisfies its monotonicity law, each record part passes its checks, and any stated link between them holds
+ & Fig.~\ref{fig:layer} \\ % C:C-U3.1-07
+\bottomrule
+\end{tabular}
+\end{table}

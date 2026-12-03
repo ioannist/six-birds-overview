@@ -1,0 +1,14 @@
+name = "l4_p2cantor"
+defaultTargets = ["Targets"]
+
+[[require]]
+name = "vendor_p2cantor"
+path = "../../vendor/z19189352-p2cantor"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "b5eba595428809e96f3ed113bc7ba776c5f801ac"
+
+[[lean_lib]]
+name = "Targets"

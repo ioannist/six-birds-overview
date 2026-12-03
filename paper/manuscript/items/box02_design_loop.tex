@@ -1,0 +1,44 @@
+\par\medskip
+\begingroup
+\setlength{\fboxrule}{.6pt}
+\setlength{\fboxsep}{3mm}
+\refstepcounter{overviewbox}\label{box:design-loop}
+\noindent\fcolorbox{black}{black!4}{%
+\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+\footnotesize
+\textbf{Box \theoverviewbox. The design loop}
+\par\smallskip
+\setlength{\unitlength}{\dimexpr\linewidth/15\relax}
+\begin{tikzpicture}[x=\unitlength,y=\unitlength,font={\scriptsize\linespread{.9}\selectfont},
+  design step/.style={draw=black,line width=.6pt,rounded corners=1.5mm,fill=white,
+    text width=2.3\unitlength,inner xsep=1mm,inner ysep=1mm,align=left,
+    execute at begin node={\hyphenpenalty=5000}},
+  flow/.style={line width=.7pt,-{Stealth[length=1.6mm]}}]
+  \path (0,1.84) -- (15,1.84);
+  \node[design step,text width=2.1\unitlength] (state) at (1.15,1.84)
+    {\textbf{State} the target behaviour and what counts as success.};
+  \node[design step,text width=2.1\unitlength] (choose) at (3.7,1.84)
+    {\textbf{Choose} the carrier, the observations and the available operations.};
+  \node[design step,fill=black!8,text width=3.82\unitlength] (compute) at (7.2,1.84)
+    {\textbf{Compute} the relevant defects. For total-map descent a failure names the two canonical repairs; other failures expose a missing premise or a blocked obligation.
+     The least source refinement adds the target values themselves, which in general cannot be measured; which measurable change suffices is a result of the domain.};
+  \node[design step,text width=2.1\unitlength] (change) at (10.65,1.84)
+    {\textbf{Change} the design and retest.};
+  \node[design step,text width=2.6\unitlength] (certify) at (13.58,1.84)
+    {\textbf{Certify.} A pass establishes the declared target only with a certificate sound and adequate for it.
+     Accounting for a record is not delivering the target; delivery in a second setting needs a proved bridge.};
+  \draw[flow] (state) -- (choose);
+  \draw[flow] (choose) -- (compute);
+  \draw[flow] (compute) -- (change);
+  \node[above,align=center,inner sep=0pt] at (10.42,2.39) {a failure\\is a witness};
+  \draw[flow] (change.south) to[out=-90,in=0]
+    node[pos=.55,right=2mm,inner sep=1pt] {retest} (compute.east |- 9.5,0.45);
+  \draw[flow] (compute.north east) to[out=18,in=145,looseness=.55]
+    node[midway,above,inner sep=1pt] {pass} (certify.north);
+\end{tikzpicture}
+\par\smallskip\scriptsize
+Worked loops: the monotile's contact test (Section~\ref{sec:intro}) and the chiral-molecule and error-correction loops (Section~\ref{sec:design-loop}).
+This box describes practice across the program; it is not a theorem.
+}}
+\endgroup
+\par\medskip

@@ -1,0 +1,14 @@
+name = "l4_p2spend"
+defaultTargets = ["Targets"]
+
+[[require]]
+name = "vendor_p2spend"
+path = "../../vendor/z18926770-p2spend"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "8f9d9cff6bd728b17a24e163c9402775d9e6a365"
+
+[[lean_lib]]
+name = "Targets"

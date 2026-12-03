@@ -1,0 +1,51 @@
+name = "vendor_bf88d3b6"
+moreLeanArgs = ["-s", "1048576"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "8f9d9cff6bd728b17a24e163c9402775d9e6a365"
+
+[[require]]
+name = "plausible"
+git = "https://github.com/leanprover-community/plausible"
+rev = "55c8532eb21ec9f6d565d51d96b8ca50bd1fbef3"
+
+[[require]]
+name = "LeanSearchClient"
+git = "https://github.com/leanprover-community/LeanSearchClient"
+rev = "c5d5b8fe6e5158def25cd28eb94e4141ad97c843"
+
+[[require]]
+name = "importGraph"
+git = "https://github.com/leanprover-community/import-graph"
+rev = "85b59af46828c029a9168f2f9c35119bd0721e6e"
+
+[[require]]
+name = "proofwidgets"
+git = "https://github.com/leanprover-community/ProofWidgets4"
+rev = "be3b2e63b1bbf496c478cef98b86972a37c1417d"
+
+[[require]]
+name = "aesop"
+git = "https://github.com/leanprover-community/aesop"
+rev = "f642a64c76df8ba9cb53dba3b919425a0c2aeaf1"
+
+[[require]]
+name = "Qq"
+git = "https://github.com/leanprover-community/quote4"
+rev = "b8f98e9087e02c8553945a2c5abf07cec8e798c3"
+
+[[require]]
+name = "batteries"
+git = "https://github.com/leanprover-community/batteries"
+rev = "495c008c3e3f4fb4256ff5582ddb3abf3198026f"
+
+[[require]]
+name = "Cli"
+git = "https://github.com/leanprover/lean4-cli"
+rev = "4f10f47646cb7d5748d6f423f4a07f98f7bbcc9e"
+
+[[lean_lib]]
+name = "Librarybf88d3b6"
+roots = ["AccessRank.Core", "AccessRank.Cover", "AccessRank.General.CycleCriterion", "AccessRank.General.Euler", "AccessRank.General.Gluing", "AccessRank.General.Holonomy", "AccessRank.General.Induced", "AccessRank.General.J7", "AccessRank.General.PaperAdditions", "AccessRank.General.PaperAdditions3", "AccessRank.General.PaperAdditions4", "AccessRank.General.PaperAdditions5", "AccessRank.General.Quotient", "AccessRank.General.SignedRank", "AccessRank.General.Stability", "AccessRank.General.Transport", "AccessRank.General.Tree", "AccessRank.Graph", "AccessRank.Imports", "AccessRank.Presheaf", "AccessRank.Reconstruction", "B2.Representation.Vector", "B2.Signature", "BeforeBirds.Basic", "BeforeBirds.Closure", "BeforeBirds.Extension", "BeforeBirds.Package", "BeforeBirds.Prices", "BeforeBirds.Sources", "C1.Access.Gateway", "C1.Access.Initialized", "C1.Access.Law", "C1.Access.Program", "C1.Bridge.Channels", "C1.Bridge.Driver", "C1.Bridge.Loss", "C1.Bridge.Runtime", "C1.Bridge.Span", "C1.Examples.ControllerPlant", "C1.Examples.Mediators", "C1.Execution", "C1.LawExecution", "C1.LocalTrace", "C1.Ported", "C1.Probability", "C1.Protocol.FiniteLaw", "C1.Protocol.Model", "C1.Protocol.Refinement", "C1.Protocol.Runtime", "C1.Table", "C2.Clocks.Forest", "C2.Clocks.Solver", "C2.Clocks.Walk", "C2.Interfaces", "C3.Boundary.Recovery", "ConditioningClosure.Basic", "EffectiveReceipts.Basic", "EffectiveReceipts.Closure", "EffectiveReceipts.Derivation", "EffectiveReceipts.FiniteSupport", "EffectiveReceipts.Rules", "EffectiveReceipts.Stages", "LadderCompose.AllCore", "LadderCompose.Basic", "LadderCompose.BlockBalance", "LadderCompose.ClosureRelation", "LadderCompose.CompositeLift", "LadderCompose.Contracts", "LadderCompose.FiniteSum", "LadderCompose.FiniteTransport", "LadderCompose.Lens", "LadderCompose.Lift", "LadderCompose.LiftCoherence", "LadderCompose.MultiRung", "LadderCompose.PackInstantiation", "LadderCompose.PackageCoherence", "LadderCompose.Packaging", "LadderCompose.Probability", "LadderCompose.ProductBound", "LadderCompose.Projection", "LadderCompose.ProjectionPlacement", "LadderCompose.Refinement", "LadderCompose.RelativeLumpability", "LadderCompose.RouteMismatch", "LadderCompose.SignedRow", "LadderCompose.Stochastic", "LadderCompose.TopCoarsening", "LadderCompose.TotalVariation", "LadderCompose.UniversalComposition", "LessMore.Descent", "LessMore.Dynamics.StableEquiv", "LessMore.Factorization", "LessMore.Predicates", "P15.Core.FiniteLaw", "P15.Core.Objects", "P15.Core.Outcomes", "P15.Core.Partial", "P15.Core.Presentation", "P15.Core.Stopped", "QuotientAtlas.Adapters.LessMore", "QuotientAtlas.Basic", "QuotientAtlas.Core.Factorization", "QuotientAtlas.Core.Lens", "QuotientAtlas.Core.Quotient", "QuotientAtlas.Core.Relation", "QuotientAtlas.Tolerance.Basic", "QuotientAtlas.Tolerance.ConnectedCollapse", "QuotientAtlas.Tolerance.EquivalenceClosure", "QuotientAtlas.Tolerance.ExactRecovery", "QuotientAtlas.Tolerance.KernelBoundary", "QuotientAtlas.Tolerance.Transitivity", "SelfCarried.General.Closure", "SelfCarried.General.Support", "SelfCarried.Reachability", "SelfCarried.Rules", "SixBirds.Roles", "SixBirdsIII.FiniteMaps", "SixBirdsMetaMath.FoundationsIV.Transport.LocalGlobalObstruction", "SurrogatePackaging.Adapters.Paper3", "SurrogatePackaging.AdditiveCompletion", "SurrogatePackaging.Basic", "SurrogatePackaging.BlockAlgebra", "SurrogatePackaging.BottleneckCompletion", "SurrogatePackaging.ChainComplex", "SurrogatePackaging.Chains", "SurrogatePackaging.Clique", "SurrogatePackaging.CompletionStability", "SurrogatePackaging.Components", "SurrogatePackaging.CriticalScales", "SurrogatePackaging.EnrichedAdapters", "SurrogatePackaging.FlagUniversal", "SurrogatePackaging.Graded", "SurrogatePackaging.H0Recovery", "SurrogatePackaging.Homology", "SurrogatePackaging.Interleaving", "SurrogatePackaging.MatrixDiagrams", "SurrogatePackaging.MatrixMaps", "SurrogatePackaging.MatrixSupport", "SurrogatePackaging.Morphisms", "SurrogatePackaging.PathCosts", "SurrogatePackaging.Phase1", "SurrogatePackaging.Phase1Controls", "SurrogatePackaging.Phase2", "SurrogatePackaging.Phase3", "SurrogatePackaging.Phase3Controls", "SurrogatePackaging.Phase4", "SurrogatePackaging.Phase4Controls", "SurrogatePackaging.PositiveMask", "SurrogatePackaging.ProductFiltration", "SurrogatePackaging.Propagation", "SurrogatePackaging.RawChains", "SurrogatePackaging.RecoveryDiagram", "SurrogatePackaging.RelationPowers", "SurrogatePackaging.ScaleDiagram", "SurrogatePackaging.Separation", "SurrogatePackaging.SharpnessAllN", "SurrogatePackaging.TopologyDiagrams", "SurrogatePackaging.TransitiveRecovery", "ToleranceDescent.Basic", "TypedWhy.Basic", "TypedWhy.FiniteSearch", "TypedWhy.Horn", "TypedWhy.Horn.Closure", "TypedWhy.Horn.Semantics", "TypedWhy.Language", "TypedWhy.Models", "TypedWhy.Scope"]

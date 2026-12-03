@@ -1,0 +1,17 @@
+{
+  "version": "1.1.0",
+  "packagesDir": ".lake/packages",
+  "packages": [
+    {
+      "type": "path",
+      "scope": "",
+      "name": "vendor_classify",
+      "manifestFile": "lake-manifest.json",
+      "inherited": false,
+      "dir": "../../vendor/z19047664-closurelean",
+      "configFile": "lakefile.toml"
+    }
+  ],
+  "name": "l4_classify",
+  "lakeDir": ".lake"
+}

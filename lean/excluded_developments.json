@@ -1,0 +1,98 @@
+[
+  {
+    "work": "Z18862864",
+    "modules": ["Fluids"],
+    "packages": ["fluids"],
+    "repositories": ["six-birds-navier"],
+    "source_roots": ["six-birds-navier/formal"]
+  },
+  {
+    "work": "Z20713534",
+    "modules": ["SixBirdsDualityConfinement.RH"],
+    "upstream_umbrellas": {"SixBirdsDualityConfinement": "SixBirdsDualityConfinement.RH"},
+    "source_roots": ["six-birds-duality-confinement/lean/SixBirdsDualityConfinement/RH"]
+  },
+  {
+    "work": "Z20713143",
+    "modules": ["SixBirdsMetaMath.RHNavier", "SixBirdsMetaMath.RHNavierPvNP"],
+    "upstream_umbrellas": {"SixBirdsMetaMath": "SixBirdsMetaMath.RHNavier"},
+    "source_roots": [
+      "six-birds-meta-math/lean/SixBirdsMetaMath/RHNavier",
+      "six-birds-meta-math/lean/SixBirdsMetaMath/RHNavierPvNP"
+    ]
+  },
+  {
+    "work": "Z20713601",
+    "modules": ["SixBirdsHiddenness.PvNP"],
+    "upstream_umbrellas": {"SixBirdsHiddenness": "SixBirdsHiddenness.PvNP"},
+    "source_roots": ["six-birds-hiddenness/lean/SixBirdsHiddenness/PvNP"]
+  },
+  {
+    "work": "Z20713700",
+    "modules": ["SixBirdsNeedles.NS", "SixBirdsNeedles.NSCore", "SixBirdsMetaMath.NS"],
+    "upstream_umbrellas": {"SixBirdsNeedles": "SixBirdsNeedles.NS"},
+    "source_roots": [
+      "six-birds-needles/lean/SixBirdsNeedles/NS",
+      "six-birds-needles/lean/SixBirdsNeedles/NSCore",
+      "six-birds-meta-math/lean/SixBirdsMetaMath/NS"
+    ]
+  },
+  {
+    "work": "Z20713966/Z20713980",
+    "modules": ["SixBirdsBSD"],
+    "packages": ["SixBirdsBSD"],
+    "repositories": ["six-birds-bsd"],
+    "source_roots": ["six-birds-bsd/lean/SixBirdsBSD"]
+  },
+  {
+    "work": "Z23094484",
+    "repositories": ["six-birds-ml"]
+  },
+  {
+    "work": "Z23233136",
+    "modules": ["SixBirdsConsciousness"],
+    "packages": ["SixBirdsConsciousness"],
+    "repositories": ["six-birds-consciousness"],
+    "source_roots": ["six-birds-consciousness/lean/SixBirdsConsciousness"]
+  },
+  {
+    "work": "Z23233187",
+    "modules": ["CSTTT"],
+    "packages": ["SixBirdsTranscendence"],
+    "repositories": ["six-birds-transcendence"],
+    "source_roots": ["six-birds-transcendence/lean/CSTTT"]
+  },
+  {
+    "work": "Z23413555",
+    "modules": ["Alignment"],
+    "packages": ["Alignment"],
+    "repositories": ["six-birds-alignment"],
+    "source_roots": ["six-birds-alignment/lean/Alignment"]
+  },
+  {
+    "work": "X-verified-xv",
+    "modules": ["PortableTheories", "IntrinsicAcquisition"],
+    "packages": ["portable-theories", "intrinsic-acquisition"],
+    "source_roots": ["six-birds-theory-extended/projects/29_portable-theories"]
+  },
+  {
+    "work": "X-gem",
+    "repositories": ["six-birds-gem"],
+    "source_roots": ["six-birds-gem/research/theory-dag-design-laws/case-studies/lean-mathematics"]
+  },
+  {
+    "work": "X-gemfn",
+    "repositories": ["six-birds-gemfn"]
+  },
+  {
+    "work": "X-origin",
+    "modules": ["Origin"],
+    "packages": ["origin"],
+    "repositories": ["six-birds-origin"],
+    "source_roots": ["six-birds-origin/lean/Origin"]
+  },
+  {
+    "work": "U-locally-boolean-globally-obstructed",
+    "repositories": ["six-birds-event-package"]
+  }
+]

@@ -1,0 +1,50 @@
+\section{Related work and positioning}
+\label{sec:related}
+
+Credits that belong to a particular result are given where that result is stated; this section places the program as a whole.
+When we say that something was not found, we mean in the earlier literature we searched, which the supplement lists.
+
+\subsection{Closure, idempotent packaging and fixed-point levels}
+\label{sec:related-closure}
+
+That the objects of a level are the fixed points of a packaging map is, in its ingredients, classical.
+Closure systems go back to Moore~\cite{moore1910}, and the splitting of idempotents to Freyd~\cite{freyd1964}.
+Objects of experience were read as fixed points of coordination operators by von Foerster~\cite{vonfoerster1976}, and in abstract interpretation an abstract domain of a program is represented by the fixed points of an upper closure~\cite{cousot1978}.
+In SBT a layer's objects are the fixed points of its packaging, which sends each state to a chosen representative of its class under the lens, and the layer also fixes its updates and an audit~\cite{Z18365948}.
+What we did not find is the joint specification of a lens, its chosen representatives, updates and a typed audit, with exact packaging and packaging induced by dynamics in one description.
+
+The descent test is classical for total maps, where it is the partition-pair test of Stearns and Hartmanis, with both finite repairs~\cite{stearns1961}; its relatives for partial maps, Markov chains and predictive states are credited in the note.\footnote{For partial maps, Burmeister's two conditions are saturation of the domain and agreement of the defined outputs up to equivalence in the target~\cite{burmeister1986}, and Park treats the deterministic case of one lens on a transition system~\cite{park1981}. For Markov chains, the block-sum test suffices for an aggregate chain~\cite{burke1958}, and it is equivalent to one aggregate matrix that works for every initial law~\cite{kemeny1960}. Predictive partitions come from computational mechanics: reconstruction from finite subtrees with matching topology and link probabilities that agree within tolerance~\cite{crutchfieldyoung1989}, partition of histories by their whole conditional future law~\cite{crutchfield1991}, optimality and minimality of the causal states of a stationary process~\cite{crutchfieldshalizi1998}, and a supplement of minimum size that recovers the causal state together with the current observation~\cite{shalizimoore2003}.}
+
+\subsection{Closed descriptions as levels}
+\label{sec:related-levels}
+
+The closest comparison we found is the program of Rosas and coauthors, which selects hierarchical levels by predictive closure, relates informational, causal and computational closure as used there, and shows that the spatial coarse-grainings that are causally closed form a lattice~\cite{rosas2024}.
+Informational closure itself, the condition that the environment adds no information for predicting the next state of a system given its current state, was defined earlier~\cite{bert2006}.
+Levels have also been read as closed functional descriptions~\cite{pfante2013}, a macro variable has been called dynamically independent when, setting the environment aside, the micro past adds nothing to the prediction of its next value given its own past~\cite{barnett2021}, and novelty and robustness have been compared with reduction and supervenience~\cite{butterfield2011}.
+Two further programs address different questions: in causal emergence, effective information can increase across scales when interventions are chosen at the scale compared~\cite{hoel2013}, and closure of constraints describes biological organization as a network of mutually maintaining constraints~\cite{montevil2015}.
+Neither predictive minimality nor a gain in effective information is the same claim as a witness that a proposed observable separates two states the old lens identifies, which is what the descent test of Section~\ref{sec:descent} supplies.
+A particular test of lawhood, as a fixed point of a composite of three operators, was proposed independently~\cite{rodgersTier2025}.
+Later, and after SBT's first list of roles, four exclusion roles grouped into three stages of certification were identified for a lawhood test under stated structural and gluing assumptions~\cite{rodgers2026}.
+
+\subsection{Audits of emergence claims and checked proofs}
+\label{sec:related-audits}
+
+Practical tests of emergence claims exist: data criteria for causal emergence~\cite{rosas2020}, and evidence that apparent emergent capabilities can depend on the metric chosen~\cite{schaeffer2023}.
+We found no earlier audit relative to a layer that records which tests the layer passes and carries assumptions or witnesses for each claim; in SBT the audit does this~\cite{Z18365948}.
+In one applied audit, all $25$ predictions of the original round were registered in advance and reported, including the $14$ that failed~\cite{Z22337885}.
+Computer-checked proofs about stochastic processes and abstraction predate SBT~\cite{holzlnipkow2012,darais2015}, and a different bound on approximate lumpability has been proved formally under stated analytic axioms~\cite{shroyer2026}.
+On finite Markov paths, applying the same deterministic lens at every time cannot increase path-reversal asymmetry.\Lf{}
+Each no-go theorem has a formal counterpart of its own scope, and the supplement records which parts are proved on paper~\cite{Z19187776,Z19672277}.
+A four-part architecture of carrier, permitted operations, closure-like condition and readout, used to code recent constraint-based physics with SBT among the cases, fit $21$ of $22$ units under a codebook frozen after the data and not preregistered; since all four older comparators and an ordinary control also fit, it does not distinguish the selected recent work from them, and it gives no verdict on correctness~\cite{Z22223832}.\footnote{The coding was assisted by language models, the SBT unit is by the present author and was coded in the same workflow, and without it there are $20$ fits, $1$ failure and $0$ unresolved units; bias from the design of the vocabulary is neither removed nor estimated. Eight claim chains, selected on purpose and separate from the coded pass, illustrate the method of bridges, with no claim of prevalence.}
+
+\subsection{What SBT adds}
+\label{sec:related-adds}
+
+One comparison makes the difference concrete.
+For total maps, the partition-pair test and both finite repairs of a failed descent are due to Stearns and Hartmanis~\cite{stearns1961}, and abstract interpretation states the same kind of exactness as relative completeness of a pair of domains, with its own repairs~\cite{grs1998}.
+What the audit vocabulary adds is a typing of what a repair may be used to claim.
+A split pair shows that the update followed by its readout does not factor through the lens, so adding that composite to the lens refines it strictly.\Lf{}
+In general, a new readout strictly extends an old one exactly when it fails to factor through it, that is, when it separates two states the old one identifies.\Lf{}
+A claim of directionality, by contrast, needs evidence about the specified law on paths or field on cycles, and the three certificate families are treated as independent~\cite{Z19187776,Z18365948}.
+More broadly, SBT offers typed roles with defects, certificates kept apart by explicit non-implications and countermodels, scoped no-go theorems, and an exact setting, finite at its core and much of it checked formally, in which one descent mechanism is reused throughout.
+We found ingredients and restricted instances of these notions, but no earlier source that states them together.

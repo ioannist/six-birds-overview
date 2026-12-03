@@ -1,0 +1,5 @@
+name = "vendor_438aaaf6"
+
+[[lean_lib]]
+name = "Library438aaaf6"
+roots = ["SixBirdsIII.Basic", "SixBirdsIII.Completion", "SixBirdsIII.CompletionExamples", "SixBirdsIII.CoreInteraction", "SixBirdsIII.Defects", "SixBirdsIII.Domain", "SixBirdsIII.FiniteGraph", "SixBirdsIII.FiniteMaps", "SixBirdsIII.GraphCohomology", "SixBirdsIII.Mech0", "SixBirdsIII.Records", "SixBirdsIII.RotatingAudit", "SixBirdsIII.Status", "SixBirdsIII.Strictness", "SixBirdsIII.TopDownChannel"]

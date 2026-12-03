@@ -1,0 +1,1360 @@
+{
+  "decision": 40,
+  "owner_record": "paper/prep/OWNER_DECISIONS.md",
+  "owner_row_sha256": "65b20d1e5363e6363a64db228974ee6b932c71e8d475a37258dc1ff8fc406960",
+  "files": {
+    "lean/SixBirdsNeedles/AOR/AuditKernel.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/AOR/AuditKernel.lean",
+        "sha256": "86f509b28f551e2b0fc976da6c9787838aff3945cb95b9b1a88f71d52531a4ad",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/AuditKernel.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/AOR/BudgetOperations.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/AOR/BudgetOperations.lean",
+        "sha256": "6d680934e1afe5adeae75f72bbbfc47c23c3527369d6401a1e8d1e0d10c0487c",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/BudgetOperations.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/AOR/DefectStrata.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/AOR/DefectStrata.lean",
+        "sha256": "e3335a083276b7d8b8f70ee8bf67b893ca088ac8fd29b7b13ee8b8c740018f08",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/DefectStrata.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/AOR/EvidenceAudit.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/AOR/EvidenceAudit.lean",
+        "sha256": "1c826bf96de7da03e3023fdb4404b1fedca92503acf5a97aa89f1d64158e074f",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/EvidenceAudit.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/AOR/EvidenceColimit.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/AOR/EvidenceColimit.lean",
+        "sha256": "17db1f4556c568469d8b72ee556765bbc4d2f8adb7f6c43236f11a9f743cdd32",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/EvidenceColimit.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/AOR/EvidenceReflection.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/AOR/EvidenceReflection.lean",
+        "sha256": "c7f30fe4bb0b34393029e471801ae70ab3ece12416b511e46f46ab67d6ab6b67",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/EvidenceReflection.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/AOR/KernelReflection.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/AOR/KernelReflection.lean",
+        "sha256": "414e13333bfe252b9c66bb6d0a4ba488a99164b3eff9dfc6c6c9efc5275a7084",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/KernelReflection.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/AOR/PolicyCategory.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/AOR/PolicyCategory.lean",
+        "sha256": "5fe095ca0414d9922d36139820af1b08ce68fba2b414539cc4772bb4e17e6876",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/PolicyCategory.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/AOR/PolicyColimit.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/AOR/PolicyColimit.lean",
+        "sha256": "f319eeb74a1ee59473825b68a240111d692ea565e24e59cc6727df17a03057ed",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/PolicyColimit.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/AOR/PreSB.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/AOR/PreSB.lean",
+        "sha256": "9678501db3b503fa6391cee382dbba31492f73d5b6e43b5ba08993f74c65be6d",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/PreSB.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/AOR/RuleClosure.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/AOR/RuleClosure.lean",
+        "sha256": "db51d5c8ef308eb7982dc723efc868d9d5d3e9d20019477ecdf47c12cefdea35",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/RuleClosure.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/AOR/RuleReflection.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/AOR/RuleReflection.lean",
+        "sha256": "87a08b0c53c69df3407c0608b994e7733c69b9a0dec8db118bb7256476b40658",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/RuleReflection.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/AOR/ScopedEvidence.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/AOR/ScopedEvidence.lean",
+        "sha256": "094cd8bb1fa2ef5b80e817d62808285d3bb6e6362cd5e17a2ed4ec84ffa64efc",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/ScopedEvidence.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/AOR/WitnessOperations.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/AOR/WitnessOperations.lean",
+        "sha256": "7a66309282ff64870115ce09b645b3b333e65460c73e65b6d4e4b3954ba0816d",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/WitnessOperations.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/MainCore/AuditSelection.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/MainCore/AuditSelection.lean",
+        "sha256": "a7ffc2c0b1da06c1e13d2d93bb25be8134ebb8c2647a00a9c5023c7a726806c0",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/MainCore/AuditSelection.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/MainCore/Confinement.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/MainCore/Confinement.lean",
+        "sha256": "a864297b25b101f12a121220e7b637c8de3d363683d379cfc28bc8caff6ef45b",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713516-89195a59",
+            "build": "six-birds-duality-confinement/lean",
+            "artifact": "paper/artifact/Z20713516/lean-d6d1b743-sealed/4574a48b29d70097cff9c386ce75a946ff5a506ea251819adb4b8f80de2c0b5f-1795965498378874994"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713516-89195a59/SixBirdsNeedles/MainCore/Confinement.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/MainCore/CriticalPair.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/MainCore/CriticalPair.lean",
+        "sha256": "a8a1f317e3d7afa23a22960de2ed0ae30b4877c703f0ca056fb3225694b4595d",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/MainCore/CriticalPair.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/MainCore/DefectBudget.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/MainCore/DefectBudget.lean",
+        "sha256": "66c3e977bc44e213c0bd6a960d2a34c279a5d2f2188944695f6bcbb3e81aa2b3",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713516-89195a59",
+            "build": "six-birds-duality-confinement/lean",
+            "artifact": "paper/artifact/Z20713516/lean-d6d1b743-sealed/4574a48b29d70097cff9c386ce75a946ff5a506ea251819adb4b8f80de2c0b5f-1795965498378874994"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713516-89195a59/SixBirdsNeedles/MainCore/DefectBudget.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/MainCore/DictionaryRepair.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/MainCore/DictionaryRepair.lean",
+        "sha256": "3776296b77d6d691d30345f3fac8fe6a79c8aa29ecb855fae578a356d83222bc",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/MainCore/DictionaryRepair.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/MainCore/Dissolution.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/MainCore/Dissolution.lean",
+        "sha256": "3d90914e4a682b24cd6b33e186c5e48890001e4a222c208680b945eded237ec2",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/MainCore/Dissolution.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/MainCore/Douglas.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/MainCore/Douglas.lean",
+        "sha256": "8cc7019566c6541200485296b21e61c5829eefb6473091bdc9e17567abb5deda",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713516-89195a59",
+            "build": "six-birds-duality-confinement/lean",
+            "artifact": "paper/artifact/Z20713516/lean-d6d1b743-sealed/4574a48b29d70097cff9c386ce75a946ff5a506ea251819adb4b8f80de2c0b5f-1795965498378874994"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713516-89195a59/SixBirdsNeedles/MainCore/Douglas.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/MainCore/Exhaustion.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/MainCore/Exhaustion.lean",
+        "sha256": "8db5d1f177b681e85c633594d2ac5a15fb15384d67860a75c8c6976c2d75305a",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713516-89195a59",
+            "build": "six-birds-duality-confinement/lean",
+            "artifact": "paper/artifact/Z20713516/lean-d6d1b743-sealed/4574a48b29d70097cff9c386ce75a946ff5a506ea251819adb4b8f80de2c0b5f-1795965498378874994"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713516-89195a59/SixBirdsNeedles/MainCore/Exhaustion.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/MainCore/GreedyRepair.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/MainCore/GreedyRepair.lean",
+        "sha256": "88d795d0f8c6d43a54c08455b24a475a6269aa92a74225f6032f7f9887220e9f",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/MainCore/GreedyRepair.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/MainCore/Ledger.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/MainCore/Ledger.lean",
+        "sha256": "376904522eb257d94afca8679d2e07a7970a490b846cc797f25a648531bd2277",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713516-89195a59",
+            "build": "six-birds-duality-confinement/lean",
+            "artifact": "paper/artifact/Z20713516/lean-d6d1b743-sealed/4574a48b29d70097cff9c386ce75a946ff5a506ea251819adb4b8f80de2c0b5f-1795965498378874994"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713516-89195a59/SixBirdsNeedles/MainCore/Ledger.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/MainCore/Packaged.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/MainCore/Packaged.lean",
+        "sha256": "d98cc2d63669d18db5ab00676f6ce7bbb7f6be163534c1568e1cb026c050056b",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/MainCore/Packaged.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/MainCore/PositiveFactor.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/MainCore/PositiveFactor.lean",
+        "sha256": "cbab27592dc2274e534b9bc3647c6b04cbe9f3daa0ea3456a55582093d8162a3",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713516-89195a59",
+            "build": "six-birds-duality-confinement/lean",
+            "artifact": "paper/artifact/Z20713516/lean-d6d1b743-sealed/4574a48b29d70097cff9c386ce75a946ff5a506ea251819adb4b8f80de2c0b5f-1795965498378874994"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713516-89195a59/SixBirdsNeedles/MainCore/PositiveFactor.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/MainCore/PositiveTrace.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/MainCore/PositiveTrace.lean",
+        "sha256": "b27da2f6bbdf9126b51b2d740fc806783bd2c54b36416e7feaea60925aed6c68",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713516-89195a59",
+            "build": "six-birds-duality-confinement/lean",
+            "artifact": "paper/artifact/Z20713516/lean-d6d1b743-sealed/4574a48b29d70097cff9c386ce75a946ff5a506ea251819adb4b8f80de2c0b5f-1795965498378874994"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713516-89195a59/SixBirdsNeedles/MainCore/PositiveTrace.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/MainCore/ProbeSelection.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/MainCore/ProbeSelection.lean",
+        "sha256": "ce67d39167b8aeda915d6733484fe8d2a5a8b88065d8db928a5f996f886aeac1",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/MainCore/ProbeSelection.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/MainCore/SelectionReadout.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/MainCore/SelectionReadout.lean",
+        "sha256": "7b40cff49289941a0c5336e59c7cd046f5772f75be3e210b04074703cb0ee45f",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/MainCore/SelectionReadout.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/MainCore/TraceBudget.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/MainCore/TraceBudget.lean",
+        "sha256": "019ff19006da63ec10cb30666a88e720f7efdac763469642181a9fe5e62ce75a",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713516-89195a59",
+            "build": "six-birds-duality-confinement/lean",
+            "artifact": "paper/artifact/Z20713516/lean-d6d1b743-sealed/4574a48b29d70097cff9c386ce75a946ff5a506ea251819adb4b8f80de2c0b5f-1795965498378874994"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713516-89195a59/SixBirdsNeedles/MainCore/TraceBudget.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore.lean",
+        "sha256": "3ea2f481718fbe4586c98c99212a71fb7c56bde45edcbe66bdacd948d064cda6",
+        "read_date": "2026-11-30",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/ActualReadout.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/ActualReadout.lean",
+        "sha256": "c3afc532118a325bec687b78a8a54a14e5b9974c4102bd1ad4d09eab3da6c2e2",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/ActualReadout.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/ActualReadoutCounterexamples.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/ActualReadoutCounterexamples.lean",
+        "sha256": "9785d8f3773132ad5e94622e4f52eafa2eca55fed2bb483d8407a2a167012ef7",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/ActualReadoutCounterexamples.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/AuditBridges.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/AuditBridges.lean",
+        "sha256": "2d61a2c5ca1d173c7253e921f00449a6935060771b637e94e8b7212082c59a1a",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/AuditBridges.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/AuditProcessing.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/AuditProcessing.lean",
+        "sha256": "34305779086fe0f588db89c9c6de72ee8994f03f6557a6829cff61d8cbb8aed4",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/AuditProcessing.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/AuditResidual.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/AuditResidual.lean",
+        "sha256": "5aa05765ae2615d46b3a6d96b55fa1e7f55ac8dbc6b05881de35544ef7aa5022",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/AuditResidual.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/Bridges.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/Bridges.lean",
+        "sha256": "50ad665cd8976c112bbb3747025db6ab24c143a8b42bd914b4b25dfefd20f4c4",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713516-89195a59",
+            "build": "six-birds-duality-confinement/lean",
+            "artifact": "paper/artifact/Z20713516/lean-d6d1b743-sealed/4574a48b29d70097cff9c386ce75a946ff5a506ea251819adb4b8f80de2c0b5f-1795965498378874994"
+          },
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713516-89195a59/SixBirdsNeedles/XiCore/Bridges.lean",
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/Bridges.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/Capacity.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/Capacity.lean",
+        "sha256": "61f89851ae3597674365a962ab99359df4971eac82598763d39a734c925d87dc",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/Capacity.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/CoerciveReturn.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/CoerciveReturn.lean",
+        "sha256": "27aec735541f50f6d57f36770701114a38413bdda897894c49b78ea436a8cd48",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/CoerciveReturn.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/Compression.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/Compression.lean",
+        "sha256": "9f1233f85d2c24f7782be4d59ebb9a88ff7883cfd26716ce2a52a21d35ff2f2c",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/Compression.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/Counterexamples.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/Counterexamples.lean",
+        "sha256": "83b1a95628a0cd1bbf5afc868e993487927b582a8511004d61832b644ce9ab0e",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/Counterexamples.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/DataProcessing.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/DataProcessing.lean",
+        "sha256": "5dc53c7a955c866823d23c6f25bda4b17c0a851ecfb96d43126306ff7ba27d36",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713516-89195a59",
+            "build": "six-birds-duality-confinement/lean",
+            "artifact": "paper/artifact/Z20713516/lean-d6d1b743-sealed/4574a48b29d70097cff9c386ce75a946ff5a506ea251819adb4b8f80de2c0b5f-1795965498378874994"
+          },
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713516-89195a59/SixBirdsNeedles/XiCore/DataProcessing.lean",
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/DataProcessing.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/Definitions.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/Definitions.lean",
+        "sha256": "147449e5f9ffa44fb9d8efab7bd1061ed6e76ce61a767e6bb493411547eb16ef",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/Definitions.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/Energy.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/Energy.lean",
+        "sha256": "2d521e31a8f7b7fc3c942bbb735952118d1deebaef7425073ecf54e2b489880d",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/Energy.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/EnergyFactor.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/EnergyFactor.lean",
+        "sha256": "0ebf237a0b6e7666c646aa7dd89f705294a8dffbf3d0f791a6aeefe0c38771e5",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/EnergyFactor.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/Extension.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/Extension.lean",
+        "sha256": "89360a45fa365e2fbd1eb6c03e3d32ba54d82d557da7b28d31b5bacd9d158028",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/Extension.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/FiniteReadout.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/FiniteReadout.lean",
+        "sha256": "cb9db72092f6cd9df0209672ab0971133bbaa3d860e7b3eda60661dc5539ce66",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/FiniteReadout.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/Gram.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/Gram.lean",
+        "sha256": "3eab52893bf3c142180e893c00d5ac31e0c1638b870880ba61e10da1ae5e4aae",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713516-89195a59",
+            "build": "six-birds-duality-confinement/lean",
+            "artifact": "paper/artifact/Z20713516/lean-d6d1b743-sealed/4574a48b29d70097cff9c386ce75a946ff5a506ea251819adb4b8f80de2c0b5f-1795965498378874994"
+          },
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713516-89195a59/SixBirdsNeedles/XiCore/Gram.lean",
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/Gram.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/HilbertKernelXi.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/HilbertKernelXi.lean",
+        "sha256": "97a39814e2169202952887a33f5c0704113211a332debbecdfcb8954e1d6a427",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/HilbertKernelXi.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/Ladders.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/Ladders.lean",
+        "sha256": "1a6827bde1227609d6b1232790bf26b63d2a8b81833074ea0a6a32364623d2ce",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/Ladders.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/OperatorLadders.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/OperatorLadders.lean",
+        "sha256": "e15a9eedc4791e8f112f866c921016206e9863ff1b05e11617a8fe5281e37a49",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/OperatorLadders.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/PositiveRoot.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/PositiveRoot.lean",
+        "sha256": "4fa987b42e4ec044a3944fac57ced5dd0650e856b1dac7382e19da91927967bc",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/PositiveRoot.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/Positivity.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/Positivity.lean",
+        "sha256": "69338470875635f28e37f0855e7ad6904f8bd229c504a826e4f7bbb9db0847ae",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/Positivity.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/Pseudoinverse.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/Pseudoinverse.lean",
+        "sha256": "7664e87ee56df74c28219426b1da49d576542415c00bb0983ab2e47d6708c688",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713516-89195a59",
+            "build": "six-birds-duality-confinement/lean",
+            "artifact": "paper/artifact/Z20713516/lean-d6d1b743-sealed/4574a48b29d70097cff9c386ce75a946ff5a506ea251819adb4b8f80de2c0b5f-1795965498378874994"
+          },
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713516-89195a59/SixBirdsNeedles/XiCore/Pseudoinverse.lean",
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/Pseudoinverse.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/QuantitativeRepair.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/QuantitativeRepair.lean",
+        "sha256": "4b713f97195a4d508a7ca0636779fa92ee37085ef49f1f07eb6dbcf9a2d518fe",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/QuantitativeRepair.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/Residual.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/Residual.lean",
+        "sha256": "ce8b72dcdd8ba6f99571798f8becc7736c384fb1b11e93ab3a3c11e3a7edfa52",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713516-89195a59",
+            "build": "six-birds-duality-confinement/lean",
+            "artifact": "paper/artifact/Z20713516/lean-d6d1b743-sealed/4574a48b29d70097cff9c386ce75a946ff5a506ea251819adb4b8f80de2c0b5f-1795965498378874994"
+          },
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713516-89195a59/SixBirdsNeedles/XiCore/Residual.lean",
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/Residual.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/ResidualCapacity.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/ResidualCapacity.lean",
+        "sha256": "5a3209d7bd2e0d7d0fb6960c9cb09b7875e4a229b0f6d71b9b32929ef4d2ae62",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/ResidualCapacity.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/SharpRestriction.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/SharpRestriction.lean",
+        "sha256": "ddcfdb8668fe868d794524c24c8a7a2ce449b6fb6524c81c778f36a02f7d310f",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/SharpRestriction.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/SourceStep.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/SourceStep.lean",
+        "sha256": "29bcbcafbf4826b07e5e3372a25e86fe9f8e487e664b79f7f0164d5585ceecda",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/SourceStep.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/Spectral.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/Spectral.lean",
+        "sha256": "5764b224cdba654874edd00be7cad7f1335685f293f52b106d89509728a62dfa",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/Spectral.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/SquareRootCoordinates.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/SquareRootCoordinates.lean",
+        "sha256": "753d587bd048b82d74d33a002237e094646c381a7e0c313d2323b1dc993832ad",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/SquareRootCoordinates.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/SumFamilyClosure.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/SumFamilyClosure.lean",
+        "sha256": "453c52c14b4ca4aecff2a655bb7f50028e64118e84a17ea79406ac95ed5014a4",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/SumFamilyClosure.lean"
+      ]
+    },
+    "lean/SixBirdsNeedles/XiCore/SupportSandwich.lean": {
+      "provenance": {
+        "source_state": "uncommitted working copy",
+        "repo": "six-birds-needles",
+        "head": "4c917cf3713a94f8b74a91f6b75551306ae9bbb0",
+        "path": "lean/SixBirdsNeedles/XiCore/SupportSandwich.lean",
+        "sha256": "ec948337c856308318be17d83cc1cb3f44b4056ede1c73aca4baa16c86e4774a",
+        "read_date": "2026-11-29",
+        "owner_decision": 40,
+        "l2_builds": [
+          {
+            "project": "z20713663-5790d619",
+            "build": "six-birds-needles/lean",
+            "artifact": "paper/artifact/Z20713663/lean-aca09b92"
+          }
+        ]
+      },
+      "vendored_as": [
+        "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/SupportSandwich.lean"
+      ]
+    }
+  }
+}

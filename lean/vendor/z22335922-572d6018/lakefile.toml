@@ -1,0 +1,5 @@
+name = "vendor_572d6018"
+
+[[lean_lib]]
+name = "Library572d6018"
+roots = ["HolonomyMemory.Asymmetry", "HolonomyMemory.Basic", "HolonomyMemory.Equivalences", "HolonomyMemory.Interfaces", "HolonomyMemory.Loops", "HolonomyMemory.Transport", "HolonomyMemory.Witnesses"]

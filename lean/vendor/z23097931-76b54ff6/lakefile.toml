@@ -1,0 +1,51 @@
+name = "vendor_76b54ff6"
+moreLeanArgs = ["-s", "1048576"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "8f9d9cff6bd728b17a24e163c9402775d9e6a365"
+
+[[require]]
+name = "plausible"
+git = "https://github.com/leanprover-community/plausible"
+rev = "55c8532eb21ec9f6d565d51d96b8ca50bd1fbef3"
+
+[[require]]
+name = "LeanSearchClient"
+git = "https://github.com/leanprover-community/LeanSearchClient"
+rev = "c5d5b8fe6e5158def25cd28eb94e4141ad97c843"
+
+[[require]]
+name = "importGraph"
+git = "https://github.com/leanprover-community/import-graph"
+rev = "85b59af46828c029a9168f2f9c35119bd0721e6e"
+
+[[require]]
+name = "proofwidgets"
+git = "https://github.com/leanprover-community/ProofWidgets4"
+rev = "be3b2e63b1bbf496c478cef98b86972a37c1417d"
+
+[[require]]
+name = "aesop"
+git = "https://github.com/leanprover-community/aesop"
+rev = "f642a64c76df8ba9cb53dba3b919425a0c2aeaf1"
+
+[[require]]
+name = "Qq"
+git = "https://github.com/leanprover-community/quote4"
+rev = "b8f98e9087e02c8553945a2c5abf07cec8e798c3"
+
+[[require]]
+name = "batteries"
+git = "https://github.com/leanprover-community/batteries"
+rev = "495c008c3e3f4fb4256ff5582ddb3abf3198026f"
+
+[[require]]
+name = "Cli"
+git = "https://github.com/leanprover/lean4-cli"
+rev = "4f10f47646cb7d5748d6f423f4a07f98f7bbcc9e"
+
+[[lean_lib]]
+name = "Library76b54ff6"
+roots = ["B2.Representation.Vector", "B2.Signature", "C1.Access.Gateway", "C1.Access.Initialized", "C1.Access.Law", "C1.Access.Program", "C1.Bridge.Channels", "C1.Bridge.Driver", "C1.Bridge.Loss", "C1.Bridge.Runtime", "C1.Bridge.Span", "C1.Examples.ControllerPlant", "C1.Examples.Mediators", "C1.Execution", "C1.LawExecution", "C1.LocalTrace", "C1.Ported", "C1.Probability", "C1.Protocol.FiniteLaw", "C1.Protocol.Model", "C1.Protocol.Refinement", "C1.Protocol.Runtime", "C1.Table", "C2.Clocks.Calibration", "C2.Clocks.Examples", "C2.Clocks.Forest", "C2.Clocks.Solver", "C2.Clocks.Walk", "C2.Closure.Execution", "C2.Closure.Handoff", "C2.Closure.Kernel", "C2.Closure.StoredCertificate", "C2.Control.Controls", "C2.Control.Deletion", "C2.Control.Kernel", "C2.Control.Laboratory", "C2.Control.NativeTable", "C2.Control.Policies", "C2.Control.Region", "C2.Control.Support", "C2.Controls", "C2.Core", "C2.EventOrder", "C2.Interfaces", "C2.Laws", "C2.Native", "C2.Phase1", "C2.Phase2", "C2.Phase3", "C2.Phase4", "C2.Receipt.Append", "C2.Receipt.Meaning", "C2.Receipt.Normalizer", "C2.Resources.Balance", "C2.Resources.Supply", "C2.Resources.Transfers", "C2.Runtime", "C2.Safety", "C2.ScheduleControls", "C2.Scheduling", "LadderCompose.Basic", "LadderCompose.FiniteSum", "LadderCompose.Probability", "LadderCompose.Stochastic", "TypedWhy.Basic", "TypedWhy.Control.Kernel", "TypedWhy.Control.Policy", "TypedWhy.FiniteSearch", "TypedWhy.Viability"]

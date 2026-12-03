@@ -1,0 +1,112 @@
+\begin{figure}[t]
+\centering
+\captionsetup{font=small}
+\setlength{\unitlength}{\dimexpr\linewidth/16\relax}
+\renewenvironment{quote}{\ignorespaces}{\unskip}
+\begin{tikzpicture}[x=\unitlength,y=\unitlength,font=\footnotesize,
+    every node/.style={inner sep=0pt}]
+  \path[use as bounding box] (0,-1.05) rectangle (16,6.8);
+  \path[sb fibre] (.2,3.05) rectangle (3.6,6.35);
+  \path[sb fibre] (6.4,3.05) rectangle (9.8,6.35);
+  \node at (1.9,6.6) {$A=\{0,1\}$};
+  \node at (8.1,6.6) {$B=\{2,3\}$};
+  \path[sb nonrep] (2.2,4.8) rectangle (7.8,5.9);
+  \node[sb state] (state0) at (2.7,5.35) {0};
+  \node[sb state] (state1) at (1.2,3.8) {1};
+  \node[sb state] (state2) at (7.3,5.35) {2};
+  \node[sb state] (state3) at (8.8,3.8) {3};
+  \draw[sb ring] (state0.center) circle[radius=3.75mm];
+  \draw[sb ring] (state2.center) circle[radius=3.75mm];
+
+  \draw[sb halo,shorten <=1mm,shorten >=1.2mm] (state0) to[bend left=30] (state2);
+  \draw[sb halo,shorten >=1.2mm] (state1) to[bend left=30] (state0);
+  \draw[sb update,shorten <=1mm,shorten >=1.2mm] (state0) to[bend left=30] (state2);
+  \draw[sb update,shorten >=1.2mm] (state1) to[bend left=30] (state0);
+  \draw[sb update,shorten <=1mm] (state2) to[bend left=30] (state3);
+  \draw[sb update] (state3) to[bend left=10] (state1);
+  \node[font=\small\itshape] at (5,6.55) {$F$};
+  \draw[sb pack,shorten >=1.2mm] (state1) to[bend right=30] (state0);
+  \draw[sb pack,shorten >=1.2mm] (state3) to[bend left=30] (state2);
+
+  \node[font=\scriptsize,align=center] at (5,4.2) {$S=\{0,2\}$: not\\representable,\\$(0,1)\in\delta_2$ (P2)};
+  \node[font=\scriptsize,anchor=north west,align=left] at (.2,2.9)
+    {\textbf{split pair $(0,1)$ (P1):}\\$q(0)=q(1)=A,\ q(F0)=B\ne A=q(F1)$};
+  \node[sb read off,anchor=north west,align=left] at (6.4,2.9)
+    {$(2,3)$ is split as well};
+
+  \node[font=\scriptsize,anchor=north west,align=left] at (.2,1.6)
+    {\textbf{P6 audit:}\\total-variation distance\\before and after applying $q$};
+  \draw[black,line width=.5pt] (3.8,.55) -- (9.3,.55);
+  \foreach \leftbar/\rightbar/\shade in {3.95/4.6/55,5.1/5.75/12,7.25/7.9/55} {
+    \path[draw=black,line width=.5pt,fill=black!\shade] (\leftbar,.55) rectangle (\rightbar,1.55);
+    \node[font=\scriptsize] at ({(\leftbar+\rightbar)/2},1.7) {1};
+  }
+  \draw[black,line width=1.5pt] (8.4,.55) -- (9.1,.55);
+  \node[font=\scriptsize] at (8.75,.72) {0};
+  \foreach \barcenter/\bartext in {4.275/before,5.425/after,7.575/before,8.75/after}
+    \node[font=\scriptsize] at (\barcenter,.36) {\bartext\ $q$};
+  \node[font=\scriptsize] at (4.75,.0) {point masses at 0 and 2};
+  \node[font=\scriptsize] at (8.15,.0) {point masses at 0 and 1};
+
+  \node[anchor=north west] at (10.4,6.78)
+    {\textbf{The six roles}};
+  \begin{scope}[every node/.append style={font=\scriptsize\fontsize{8}{9.5}\selectfont,execute at begin node={\hyphenpenalty=10000},align=left,anchor=north west}]
+    \draw[sb halo] (10.4,6.03) -- (10.9,6.03);
+    \draw[sb update] (10.4,6.03) -- (10.9,6.03);
+    \node at (11.1,6.15) {\textbf{P1 Descent}};
+    \node[anchor=north east] at (16,6.15) {shown here};
+    \node[text width=4.9\unitlength] at (11.1,5.85)
+      {Is each update determined by the lens description?};
+
+    \draw[sb nonrep,rounded corners=1.25mm] (10.4,4.88) rectangle (10.9,5.13);
+    \node at (11.1,5.10) {\textbf{P2 Representability}};
+    \node[anchor=north east] at (16,5.10) {shown here};
+    \node[text width=4.9\unitlength] at (11.1,4.80)
+      {Can membership in a specification be decided from the lens description?};
+
+    \begin{scope}[every node/.append style={text=black!72}]
+      \node at (11.1,4.05) {\textbf{P3 Route mismatch}};
+      \node[anchor=north east] at (16,4.05) {Fig.~\ref{fig:examples}(a)};
+      \node[text width=4.9\unitlength] at (11.1,3.75)
+        {Do two declared routes with the same start and end agree?};
+      \node at (11.1,3.00) {\textbf{P4 Staging}};
+      \node[anchor=north east] at (16,3.00) {Fig.~\ref{fig:examples}(b)};
+      \node[text width=4.9\unitlength] at (11.1,2.70)
+        {Do descriptions at different stages or on different patches satisfy their stated laws?};
+    \end{scope}
+
+    \draw[sb pack] (10.4,1.51) -- (10.75,1.51);
+    \draw[sb ring,fill=white] (10.9,1.51) circle[radius=1.5mm] circle[radius=1mm];
+    \node at (11.1,1.62) {\textbf{P5 Packaging}};
+    \node[anchor=north east] at (16,1.62) {shown here};
+    \node[text width=4.9\unitlength] at (11.1,1.32)
+      {What does the layer treat as one object?};
+
+    \path[draw=black,fill=black!55] (10.5,0.33) rectangle (10.62,0.63);
+    \path[draw=black,fill=black!12] (10.73,0.33) rectangle (10.85,0.63);
+    \node at (11.1,0.58) {\textbf{P6 Audit}};
+    \node[anchor=north east] at (16,0.58) {shown here};
+    \node[text width=4.9\unitlength] at (11.1,0.28)
+      {What may the layer certify?};
+  \end{scope}
+
+  \draw[sb update] (10.4,-.38) -- (10.9,-.38);
+  \node[font=\scriptsize,anchor=west] at (11.05,-.38) {update $F$};
+  \path[sb fibre,rounded corners=1mm] (13.74,-.53) rectangle (14.14,-.23);
+  \node[font=\scriptsize,anchor=west] at (14.26,-.38) {lens class};
+  \draw[sb pack] (10.4,-.78) -- (10.9,-.78);
+  \node[font=\scriptsize,anchor=west] at (10.98,-.78) {packaging $E{=}U\circ q$};
+  \draw[sb ring] (13.78,-.78) circle[radius=1.5mm] circle[radius=1mm];
+  \node[font=\scriptsize,anchor=west] at (14.02,-.78) {packaged object};
+\end{tikzpicture}
+\caption[The four-state layer]{The four-state layer.
+States $X=\{0,1,2,3\}$, update $F:0\mapsto2,\ 1\mapsto0,\ 2\mapsto3,\ 3\mapsto1$ (solid arrows), lens classes $A=\{0,1\}$ and $B=\{2,3\}$ (shaded boxes).
+P1: $(0,1)$ is a split pair, since $q(0)=q(1)=A$ but $q(F0)=B\ne A=q(F1)$, so $F$ does not descend (shaded arrows).
+The pair $(2,3)$ is split as well.
+P5: with $U(A)=0$ and $U(B)=2$, the packaging $E=U\circ q$ (dashed) sends $0,1\mapsto 0$ and $2,3\mapsto 2$; $E\circ E=E$, and the packaged objects are $0$ and $2$ (ringed).
+P2: $S=\{0,1\}$ is representable; $S=\{0,2\}$ (dotted) is not, since $0$ and $1$ share the lens class $A$ while only $0$ lies in $S$.
+P6: the total-variation distance between point masses at $0$ and $2$ is $1$ before and after applying $q$; at $0$ and $1$ it is $1$ before and $0$ after applying $q$; forgetting distinctions never raises it.
+The layer's packaging is exact while its update fails to induce a rule on the two lens classes: P5 passes and P1 fails on the same data.
+P3 and P4 are illustrated in Figure~\ref{fig:examples}. Adapted from~\cite{Q9HA00J,QCHDIOH,QALO5MQ,Q3IME5S,QQ3B83U.2}.}
+\label{fig:layer}
+\end{figure}

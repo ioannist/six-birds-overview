@@ -1,0 +1,5 @@
+name = "vendor_42825136"
+
+[[lean_lib]]
+name = "Library42825136"
+roots = ["SixBirds.AccelerationWitness", "SixBirds.Defs", "SixBirds.Examples", "SixBirds.Lemmas"]

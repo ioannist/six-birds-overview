@@ -1,0 +1,102 @@
+\begin{figure}[t]
+\centering
+\captionsetup{font=small}
+\setlength{\unitlength}{\dimexpr\linewidth/16\relax}
+\begin{tikzpicture}[x=\unitlength,y=\unitlength,font=\scriptsize,
+    every node/.style={inner sep=0pt},sb state/.append style={minimum size=4.5mm}]
+  \path[use as bounding box] (0,-.5) rectangle (16,5);
+  \draw[black!50,line width=.4pt] (5.3,-.5) -- (5.3,5) (10.7,-.5) -- (10.7,5);
+
+  \node[anchor=north west,font=\footnotesize\bfseries] at (0,4.95)
+    {(a) Route mismatch (P3)};
+  \foreach \state in {0,1,2} {
+    \node[sb state] (a1-\state) at ({.45+.7*\state},3.6) {\state};
+    \node[sb state] (a2-\state) at ({.45+.7*\state},2.2) {\state};
+  }
+  \node at (.1,3.98) {$E_1$};
+  \node at (.1,2.57) {$E_2$};
+  \draw[sb ring] (a1-0.center) circle[radius=3.1mm] (a1-2.center) circle[radius=3.1mm];
+  \draw[sb ring] (a2-0.center) circle[radius=3.1mm] (a2-1.center) circle[radius=3.1mm];
+  \draw[sb pack,shorten >=.9mm] (a1-1.north) to[out=125,in=55] (a1-0.north);
+  \draw[sb pack,shorten >=.9mm] (a2-2.south) to[out=235,in=305] (a2-1.south);
+  \node[sb state] (start) at (2.9,2.9) {2};
+  \node[sb state] (upper-mid) at (3.9,3.6) {1};
+  \node[sb state] (upper-end) at (4.9,3.6) {0};
+  \node[sb state] (lower-mid) at (3.9,2.2) {2};
+  \node[sb state] (lower-end) at (4.9,2.2) {1};
+  \draw[sb pack] (start) -- node[pos=.42,above left=.2mm] {$E_2$} (upper-mid);
+  \draw[sb pack] (upper-mid) -- node[pos=.45,above=1.2mm] {$E_1$} (upper-end);
+  \draw[sb pack] (start) -- node[pos=.42,below left=.2mm] {$E_1$} (lower-mid);
+  \draw[sb pack] (lower-mid) -- node[pos=.45,below=1.2mm] {$E_2$} (lower-end);
+  \node[font=\small] at (4.9,2.9) {$\ne$};
+  \node[anchor=north west,text width=5.2\unitlength,align=left,font=\fontsize{8}{9.5}\selectfont] at (0,1.31)
+    {Both are idempotent.\\$E_1E_2(2)=E_1(1)=0$,\\$E_2E_1(2)=E_2(2)=1$, so\\$2\in\Delta_3(E_1E_2,E_2E_1)$.};
+
+  \node[anchor=north west,font=\footnotesize\bfseries] at (5.4,4.95)
+    {(b) Staging (P4)};
+  \foreach \col in {6.0,6.6} {
+    \foreach \row in {2.5,3.1}
+      \path[sb fibre,rounded corners=1mm] (\col-.2,\row-.2) rectangle (\col+.2,\row+.2);
+  }
+  \foreach \col in {7.7,8.3}
+    \path[sb fibre,rounded corners=1mm] (\col-.2,2.3) rectangle (\col+.2,3.3);
+  \path[sb fibre] (9.2,2.3) rectangle (10.2,3.3);
+  \foreach \col in {6.0,6.6,7.7,8.3,9.4,10.0} {
+    \foreach \row in {2.5,3.1}
+      \fill[black] (\col,\row) circle[radius=.8mm];
+  }
+  \node[font=\scriptsize] at (6.0,2.08) {00};
+  \node[font=\scriptsize] at (6.0,3.52) {01};
+  \node[font=\scriptsize] at (6.6,2.08) {10};
+  \node[font=\scriptsize] at (6.6,3.52) {11};
+  \node at (6.3,3.85) {$q_2(x)=x$};
+  \node at (8,3.85) {$q_1(x)=x_1$};
+  \node at (9.7,3.85) {$q_0$ constant};
+  \node at (6.3,1.75) {$Q_2=\{0,1\}^2$};
+  \node at (8,1.75) {$Q_1=\{0,1\}$};
+  \node at (9.7,1.75) {$Q_0=\{*\}$};
+  \draw[sb stage] (6.86,2.8) -- node[midway,above=1.2mm] {$\rho_{12}$} (7.43,2.8);
+  \draw[sb stage] (8.57,2.8) -- node[midway,above=1.2mm] {$\rho_{01}$} (9.13,2.8);
+  \node[anchor=north west,text width=5.2\unitlength,align=left,font=\fontsize{8}{9.5}\selectfont] at (5.4,1.42)
+    {$\rho_{12}(x_1,x_2)=x_1$; the maps into $Q_0$ are constant.\\
+     All refinement defects are empty, and every refinement between distinct stages is strict.};
+
+  \node[anchor=north west,font=\footnotesize\bfseries] at (10.8,4.95)
+    {(c) The two repairs};
+      \node at (11.65,4.3) {$X$, lens $q$};
+  \node at (14.6,4.3) {$R=\{u,v,w\}$};
+  \node at (13.0,3.93) {$F,\ r=\mathrm{id}$};
+  \path[sb fibre] (11.25,2.61) rectangle (11.95,3.94);
+  \path[sb fibre] (11.25,1.98) rectangle (11.95,2.58);
+  \path[sb fibre] (11.25,1.34) rectangle (11.95,1.94);
+  \node at (11,3.72) {$a$};
+  \node at (11,2.28) {$b$};
+  \node at (11,1.64) {$c$};
+  \path[rounded corners=2.8mm,fill=black!25,draw=black,line width=.6pt]
+    (14.3,2.66) rectangle (14.9,3.91);
+  \node[sb state] (c1) at (11.6,3.63) {1};
+  \node[sb state] (c2) at (11.6,2.93) {2};
+  \node[sb state] (c3) at (11.6,2.28) {3};
+  \node[sb state] (c4) at (11.6,1.64) {4};
+  \node[sb state] (cu) at (14.6,3.63) {$u$};
+  \node[sb state] (cv) at (14.6,2.93) {$v$};
+  \node[sb state] (cw) at (14.6,1.96) {$w$};
+  \draw[sb halo] (c1) -- (cu) (c2) -- (cv);
+  \draw[sb update] (c1) -- (cu);
+  \draw[sb update] (c2) -- (cv);
+  \draw[sb update] (c3) -- (cw.north west);
+  \draw[sb update] (c4) -- (cw.south west);
+  \draw[black,line width=1.6pt] (11.15,3.28) -- (12.05,3.28);
+  \node at (10.95,3.12) {$q^\uparrow$};
+  \node at (15.15,3.28) {$\eta$};
+  \node[anchor=north west,text width=5.2\unitlength,align=left,font=\fontsize{8}{9.5}\selectfont] at (10.8,1.26)
+    {$(1,2)$ is split: $q(1){=}q(2)$ but $F(1){\ne}F(2)$.\\
+     The source repair $q^\uparrow=\langle q,t\rangle$ separates $1$ and $2$ (bar); the target repair $\eta$ identifies $u$ and $v$ (shaded).};
+\end{tikzpicture}
+\caption[Route mismatch, staging and the two repairs]{Route mismatch, staging and the two repairs.
+(a) The two idempotent maps witness order-dependent composition \cite{QPMZLHG}.
+The general P3 test asks whether two declared routes agree under their declared comparison.
+(b) All refinement defects are empty, and each refinement between distinct stages is strict \cite{QZE998X}.
+(c) The split pair $(1,2)$ blocks descent. The source repair separates $1$ and $2$; the target repair identifies $u$ and $v$ \cite{Z20713186}.}
+\label{fig:examples}
+\end{figure}

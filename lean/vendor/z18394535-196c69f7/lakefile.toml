@@ -1,0 +1,5 @@
+name = "vendor_196c69f7"
+
+[[lean_lib]]
+name = "Library196c69f7"
+roots = ["LifeReview"]

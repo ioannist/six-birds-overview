@@ -1,0 +1,92 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{array,booktabs,graphicx,longtable,xcolor,colortbl,url,pdflscape}
+\usepackage{caption,tikz}
+\usepackage{pgfplots}
+\usetikzlibrary{arrows.meta}
+\tikzset{
+  sb fibre/.style={fill=black!12,draw=black!50,line width=.4pt,rounded corners=2mm},
+  sb state/.style={circle,draw=black,fill=white,line width=.7pt,minimum size=5.5mm,inner sep=0pt,font=\small},
+  sb ring/.style={draw=black,line width=.7pt},
+  sb update/.style={draw=black,line width=.9pt,-{Stealth[length=2.2mm]}},
+  sb pack/.style={draw=black,line width=.8pt,dash pattern=on 3pt off 2pt,-{Stealth[length=2.2mm]}},
+  sb stage/.style={draw=black,line width=.7pt,-{Latex[open,length=2.2mm]}},
+  sb halo/.style={draw=black!30,line width=4pt,line cap=round},
+  sb nonrep/.style={draw=black,line width=1pt,line cap=round,
+    dash pattern=on .8pt off 1.6pt,rounded corners=5.5mm},
+  sb source/.style={font=\scriptsize\itshape,text=black!70},
+  sb read off/.style={font=\scriptsize\itshape,text=black!55},
+}
+\usepackage[hidelinks]{hyperref}
+\input{shared-preamble}
+\setlength{\textwidth}{16cm}
+\setlength{\oddsidemargin}{\dimexpr(\paperwidth-\textwidth)/2-1in\relax}
+\setlength{\textheight}{24cm}
+\setlength{\topmargin}{\dimexpr(\paperheight-\textheight)/2-1in-\headheight-\headsep\relax}
+\input{c1-metadata}
+
+\newtheorem*{authorhypothesis}{The two axioms}
+\theoremstyle{definition}
+\newtheorem{statement}{Statement}
+\newtheorem{definition}{Definition}[section]
+\newtheorem{example}[definition]{Example}
+\newtheorem{remark}[definition]{Remark}
+\newtheorem{construction}[definition]{Construction}
+\theoremstyle{plain}
+\newtheorem{theorem}[definition]{Theorem}
+\newtheorem{proposition}[definition]{Proposition}
+\newtheorem{lemma}[definition]{Lemma}
+\newcommand{\Lf}{\textsuperscript{\dag}}% checked in Lean as stated
+\newcommand{\Lr}{\textsuperscript{\ddag}}% checked in Lean in a restricted form
+\theoremstyle{definition}
+\theoremstyle{plain}
+\newcounter{overviewbox}
+\newif\ifincludeframetransfer
+\includeframetransfertrue
+\newif\ifscaffold
+\scaffoldfalse
+\newcommand{\PStubBox}{\noindent\colorbox{black!8}{%
+  \parbox{\dimexpr\linewidth-2\fboxsep\relax}{\centering\footnotesize Reserved for the full-width item.}}}
+
+\title{Six Birds Theory: A Finite Calculus of Closure, Descent and Audit for Emergent Layers}
+\author{Ioannis Tsiokos}
+
+\begin{document}
+\date{\CorpusDate{overview-draft}}\maketitle\relax
+\begin{abstract}
+When does a coarse description become a level with its own objects and laws, and how is that checked or designed?
+In Six Birds Theory, a layer has lens, packaging, updates and audit; its objects are fixed points of an exact packaging, and each of six roles has a defect vanishing exactly when its test passes.
+For a total update with a readout, descent fails exactly when two states with one description are sent apart; each failure names two canonical repairs.
+Stability, novelty and direction need separate certificates; a deterministic lens used at every time never increases a finite Markov process's arrow of time.
+Under stated hypotheses, four roles arise by construction, two as tests; recognized finite descriptions need no seventh; one connection needs six edit types, five command families sufficing in the declared language.
+As a design grammar, the theory supplied the test for a three-dimensional aperiodic monotile, settings for proofs, a Born-type law (encoding chosen, rules adopted), a conditional free/purchased split of set theory, and registered audits.
+Its finite, exact core has countermodels, much of it Lean-checked.
+This overview, with a program map and dated provenance index, adds no new results.
+It closes on reality as closure.
+\end{abstract}
+\input{sec01_intro}
+\input{sec02_related}
+\input{sec03_setting}
+\input{items/fig02_examples}
+\input{sec04_birds}
+\input{sec05_certificates}
+\input{sec06_interaction}
+\input{sec07_laws}
+\input{sec08_verified}
+\input{sec09_proofs}
+\input{sec10_instantiations}
+\ifincludeframetransfer
+  \input{sec11_hypothesis}
+\else
+\fi
+\input{sec12_scope}
+
+\appendix
+\input{appA_map}
+\input{appB_index}
+\input{backmatter}
+\ifscaffold\nocite{Z18365948}\fi
+\bibliographystyle{plainurl}
+\bibliography{refs}
+\end{document}

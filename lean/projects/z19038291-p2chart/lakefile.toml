@@ -1,0 +1,9 @@
+name = "l4_p2chart"
+defaultTargets = ["Targets"]
+
+[[require]]
+name = "vendor_p2chart"
+path = "../../vendor/z19038291-p2chart"
+
+[[lean_lib]]
+name = "Targets"

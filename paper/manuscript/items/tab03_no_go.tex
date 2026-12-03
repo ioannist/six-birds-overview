@@ -1,0 +1,28 @@
+\begin{table}[!tbp]
+\centering
+\scriptsize
+\caption{The no-go theorems~\cite{Z19187776}. Each fixes an exact audit and pairs a hypothesis with what the audit then shows; read the other way, it names what an emergence claim must supply, within the row's model. Scope: finite state spaces (the forest, gradient, saturation and bounded-interface rows do not need it), discrete time, deterministic lenses and exact functions of a known model. Marks as in Box~\ref{box:grades}.}
+\label{tab:no-go}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}p{2.3cm}p{2.3cm}p{4.6cm}p{4.2cm}c@{}}
+\toprule
+Result & Audit & Hypothesis and audit result & A claim must supply & \\
+\midrule
+\emph{Arrow monotonicity} & path arrow $\mathrm{Arr}_T$ & one fixed deterministic lens $q$ observes at every time, from any initial law: $\mathrm{Arr}_T(\mu,P;q)\le\mathrm{Arr}_T(\mu,P)$ & an observed arrow needs a microscopic one: a drive, or an initial law out of detailed balance & \dag \\ % C:C-U5.4-01 C:C-U5.6-01 L:ng-dpi
+\rowsep
+\emph{Protocol trap} & path arrow $\mathrm{Arr}_T$ & the initial law is in detailed balance with $P$ (a condition on the pair, not on $P$ alone): zero arrow under every lens & a drive, or an initial law out of detailed balance; hidden protocol coordinates do not supply it & \dag \\ % C:C-U5.5-04 C:C-U5.6-01 L:ng-protocol
+\rowsep
+\emph{Forest exactness} & cycle affinity of an antisymmetric edge field & the support graph is a forest, finite or not: every such field is a gradient & a cycle in the support & \dag \\ % C:C-U5.4-08 C:C-U5.6-01 L:ng-affinity L:ng-forest
+\rowsep
+\emph{Gradient fields} & cycle affinity & the log-ratio field is a gradient: it sums to zero around every closed walk & a log-ratio field that is not a gradient & \dag \\ % C:C-U5.4-08 C:C-U5.6-01 L:ng-affinity L:ng-forest
+\rowsep
+\emph{Closure deficit} & closure deficit (Section~\ref{sec:no-go}) & for a current law $\mu$ and lag $\tau$: the deficit is zero exactly when positive-mass states in each fibre have the same distribution over classes at lag $\tau$ & an exact one-lag macro law needs that agreement within each fibre & \ddag \\ % C:C-U5.6-02 C:C-U5.6-01 L:ng-deficit
+\rowsep
+\emph{Contractive objecthood} & $\varepsilon$-stable and stationary laws & $\lambda(P)<1$: any two $\varepsilon$-stable laws lie within $2\varepsilon/(1-\lambda(P))$, and at most one law is stationary & two stationary laws need $\lambda(P)=1$ & \dag \\ % C:C-U5.2-01 C:C-U5.6-01 L:ng-contraction
+\rowsep
+\emph{Idempotent saturation} & iterating a packaging & $e\circ e=e$: then $e^n=e$ for every $n\ge1$ & an unbounded ladder needs a packaging that is not idempotent, or a changing interface & \dag \\ % C:C-U5.6-03 C:C-U5.6-01 L:ng-idempotence
+\rowsep
+\emph{Bounded interface} & predicates $\mathrm{Rep}(q)$ & one fixed lens $q$ with finite image: $|\mathrm{Rep}(q)|=2^{|\operatorname{im}q|}$, and no infinite sequence of distinct representable predicates & along successive refinements, $|\operatorname{im}q_n|\to\infty$ & \dag \\ % C:C-U5.3-05 C:C-U5.6-01 L:ng-bounded-interface
+\bottomrule
+\end{tabular}
+\end{table}

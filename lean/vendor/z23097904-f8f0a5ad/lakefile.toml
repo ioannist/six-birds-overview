@@ -1,0 +1,6 @@
+name = "vendor_f8f0a5ad"
+moreLeanArgs = ["-s", "1048576"]
+
+[[lean_lib]]
+name = "Libraryf8f0a5ad"
+roots = ["LessMore.Algebra.Congruence", "LessMore.Algebra.QuotientLaws", "LessMore.Algebra.Signature", "LessMore.Algebra.Terms", "LessMore.Descent", "LessMore.Dynamics.Autonomy", "LessMore.Dynamics.StableEquiv", "LessMore.Factorization", "LessMore.NoScalarExchange", "LessMore.Predicates", "LessMore.Receipts", "LessMore.Repair", "LessMore.Toys.AutonomyByForgetting", "LessMore.Toys.ExchangeCountermodels", "LessMore.Toys.QuotientIdentity", "SixBirdsIII.FiniteMaps", "SixBirdsMetaMath.FoundationsIV.Transport.DescentRepair"]

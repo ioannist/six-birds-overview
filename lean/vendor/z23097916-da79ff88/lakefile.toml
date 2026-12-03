@@ -1,0 +1,6 @@
+name = "vendor_da79ff88"
+moreLeanArgs = ["-s", "1048576"]
+
+[[lean_lib]]
+name = "Libraryda79ff88"
+roots = ["LessMore.Descent", "LessMore.Dynamics.StableEquiv", "LessMore.Factorization", "LessMore.Predicates", "QuotientAtlas.Adapters.LessMore", "QuotientAtlas.Basic", "QuotientAtlas.Core.Factorization", "QuotientAtlas.Core.Lens", "QuotientAtlas.Core.Quotient", "QuotientAtlas.Core.Relation", "QuotientAtlas.Tolerance.Basic", "QuotientAtlas.Tolerance.ConnectedCollapse", "QuotientAtlas.Tolerance.EquivalenceClosure", "QuotientAtlas.Tolerance.ExactRecovery", "QuotientAtlas.Tolerance.KernelBoundary", "QuotientAtlas.Tolerance.Transitivity", "SixBirdsIII.FiniteMaps", "ToleranceDescent.Basic", "ToleranceDescent.Centers", "ToleranceDescent.ExactAnchor", "ToleranceDescent.FiniteSearch", "ToleranceDescent.Reached", "ToleranceDescent.RelationalDescent"]

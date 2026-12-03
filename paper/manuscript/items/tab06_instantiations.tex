@@ -1,0 +1,82 @@
+\begin{table}[p]
+\centering
+\scriptsize\linespread{.95}\selectfont
+\captionsetup{font=small}
+\caption{Instantiations by domain. Each grade applies to the clause named beside it (Box~\ref{box:grades}).}
+\label{tab:instantiations}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.8cm}
+                >{\raggedright\arraybackslash}p{9cm}
+                >{\raggedright\arraybackslash}p{\dimexpr\linewidth-11.8cm-6\tabcolsep\relax}}
+\toprule
+Topic & Result & Grade \\
+\midrule
+\multicolumn{3}{l}{\itshape Quantum and physics} \\
+Chiral gauge content~\cite{Z20713211} &
+Of \(1{,}066\) chiral gauge structures in the simplified breaking census, only \(\mathrm{SU}(2)\times\mathrm{SU}(3)\) has branches where the confinement reading determines the mass reading. Each breaks \(\mathrm{SU}(2)\). & exact computation \\ % C:C-U10.4-02
+\rowsep
+Quantum records~\cite{Z18608832,lueders1950} &
+In finite dimensions, pinching preserves trace and deletes only coherence between distinct projective records. Repetition leaves the result unchanged. & \dag \\ % C:C-U10.4-03 L:quantum-pinching
+\rowsep
+Coarse dynamics~\cite{Z18412130} &
+Given an exact coarse update and a fine representative for each coarse state, evolving then packaging is idempotent exactly when the coarse update is. & \dag \\ % C:C-U10.4-08 L:become-dynamics
+\rowsep
+Structure in finite dynamics~\cite{Z18838993,Z19038291} &
+\multicolumn{2}{l}{%
+\begin{tabular}[t]{@{}>{\raggedright\arraybackslash}p{9cm}
+                       >{\raggedright\arraybackslash}p{\dimexpr\linewidth-11.8cm-6\tabcolsep\relax}@{}}
+A six-cell generator passed a held-out test for low asymmetry and retained structure under a fixed external readout with eight equal blocks and uniform reconstruction in each block. & unregistered outcome \\ % C:C-U10.4-10
+\rowsep
+In conditioned-dynamics validation, the compact core failed all four geometry-and-arrow cases. A structureless control passed. & registered outcome \\ % C:C-U10.4-11
+\rowsep
+\multicolumn{2}{@{}p{\dimexpr\linewidth-2.8cm-4\tabcolsep\relax}@{}}{The comparison here pairs tests of different processes under different criteria.}
+\end{tabular}} \\
+\rowsep
+Molecular handedness~\cite{Z22967711} &
+On the reachable histories of a noiseless two-level molecule with one environmental record, three joint measurements are necessary and sufficient for all \(35\) forecast probabilities within \(5\%\) worst-case error. & exact computation \\ % C:C-U10.4-13
+\addlinespace[2pt]
+\multicolumn{3}{l}{\itshape Cosmology} \\
+Coarse cosmological laws~\cite{Z18494479} &
+Given a representative for each reading, exact evolution on readings exists iff states with equal readings still agree after evolving. & \dag \\ % C:C-U10.4-14 L:dark-energy-descent
+\rowsep
+Convex budget prices~\cite{Z20713254} &
+In the finite convex model, let \(V\) be optimal cost as a function of budget. If the optimum is attained at budget \(B\) and \(V\) is finite nearby with derivative \(V'(B)<0\), the budget binds and \(p=-V'(B)\) is the unique certificate price. & \dag{} binding and price\par written proof: uniqueness \\ % C:C-U10.4-17 L:cosmo-adequacy L:cosmo-allocation-shift L:cosmo-price
+\rowsep
+Neutrino mass fits~\cite{Z23161612} &
+At numerical optima, signed contributions that account for data correlations sum exactly to the South Pole Telescope's quadratic share of the disagreement. & \dag{} sum\par measured: fits \\ % C:C-U10.4-18 C:C-U10.4-19 L:neutrino-allocation
+\addlinespace[2pt]
+\multicolumn{3}{l}{\itshape Finite models of feasibility} \\
+Energy concentration~\cite{Z23118446} &
+In a finite band, the span of spread-out channels with two-sided energy bounds on every combination of them has normalized cell concentration at most the spread bound times the energy-bound ratio times the channel count. & \dag \\ % C:C-U10.4-21 L:spt-cellwise-defect L:spt-persistence L:spt-static
+\addlinespace[2pt]
+\multicolumn{3}{l}{\itshape Mathematics and computation} \\
+Finite differences~\cite{Z18402003} &
+Of \(300\) matched finite-difference formulas, exactly the \(100\) first-derivative formulas pass both refinement and shrinking product-rule error tests. & exact count of numerical tests \\ % C:C-U10.4-24
+\rowsep
+Agreement of rewrites~\cite{Z19061344} &
+For terminating rewrites, rejoining immediate branches gives confluence (Newman's lemma) and unique final forms. & \dag \\ % C:C-U10.4-26 L:flatten-confluence-why L:flatten-normal-forms
+\rowsep
+Reversible bit gates~\cite{Z18919369} &
+A noiseless controlled-NOT gate is invertible, but the target bit alone does not determine its own next value. & \dag \\ % C:C-U10.4-30 L:xor-cnot-core
+\rowsep
+Predictive readings~\cite{Z18926432} &
+For a finite stationary Markov chain at fixed lag, the full state adds no predictive information if states with the same current reading give the same forecast distribution at that lag. The converse requires full stationary support. & written proof\par \ddag{} divergence step \\ % C:C-U10.4-33 C:C-U10.4-35 L:cast-kl-bridge
+\addlinespace[2pt]
+\multicolumn{3}{l}{\itshape Time and geometry} \\
+Clock offsets~\cite{Z18495362} &
+If additive offsets sum to a nonzero value around a loop, they cannot all be differences of a single time coordinate. & \dag \\ % C:C-U10.4-38 L:notch-holonomy
+\rowsep
+Persistence of groups~\cite{Z18494974} &
+For fixed transitions, lag and groups, a single starting state per group suffices to minimize the worst probability of being outside that group at that lag. & written proof\par \ddag{} lower bound \\ % C:C-U10.4-39 L:plot-learned-obstruction
+\rowsep
+Glassy dynamics~\cite{Z22911308} &
+When predictions from one kinetically constrained glass model were tested on another, \(8\) of the \(22\) scored predictions passed and \(14\) failed. & simulation \\ % C:C-U10.4-42
+\addlinespace[2pt]
+\multicolumn{3}{l}{\itshape Life and agents} \\
+Direction of a clock~\cite{Z18394535} &
+A deterministic clock that advances cyclically through three phases preserves a uniform phase law, yet its transitions are irreversible. & \dag \\ % C:C-U10.4-43 L:wake-clock
+\rowsep
+Control on a ring~\cite{Z18439736} &
+On a finite ring, phase-dependent steps raise the median two-step control capacity, computed on a fixed sample of maintainable states, without changing the set of maintainable states; open-loop action sequences are filtered only by initial budget. & numerical computation \\ % C:C-U10.4-45
+\bottomrule
+\end{tabular}
+\end{table}

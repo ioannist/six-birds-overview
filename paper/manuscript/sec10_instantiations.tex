@@ -1,0 +1,74 @@
+\section{SBT at work: design and audit across disciplines}
+\label{sec:instantiations}
+
+The calculus is meant to be used.
+A practitioner states a target, chooses what to observe and what may be done, reads each failure as a witness, changes the design and retests, and counts a pass only when a certificate covers it (Box~\ref{box:design-loop}).
+This section follows that loop through three worked cases, then two constructions and three audits; Table~\ref{tab:instantiations} lists the same discipline across physics, cosmology, mathematics, computation, time and agency, each result at its own grade.
+
+\input{items/box02_design_loop}
+
+\subsection{The design loop at work}
+\label{sec:design-loop}
+
+In what follows a prediction or bound is \emph{registered} when it was fixed in writing before the data or run that test it.
+Carrying a certified result from one setting to another needs a proved bridge, such as the two-stage compilation of Section~\ref{sec:compilation}, or a realization certificate, which for a finite task makes validity on a specification equivalent to validity on the nonempty runtime scope pulled back from it~\cite{Z23097927}.\Lf{}
+
+In a first loop the target is prediction for a two-level chiral molecule with one environmental record, stated as $35$ registered probabilities of future events~\cite{Z22967711}.
+Even the six single-body expectations of molecule and record leave a worst-case error of at least $\sqrt6/32\approx0.077$: two reachable histories agree on all six but differ by $\sqrt6/16$ in the probability that a fresh collision leaves the records erasable, so what must be measured is how the two outcomes vary together.
+A single joint setting of molecule and record does not suffice: on a registered set of $488$ reachable histories it restores one prediction exactly and leaves a neighbouring one at a certified worst-case error of $\sqrt6/16$.
+On the reachable histories, in the noiseless model, three joint settings are necessary and sufficient for all $35$ probabilities at a $5\%$ worst-case error: six families of three settings determine them exactly, and each of the $66$ pairs of settings misses that budget.
+These are exact computations, recomputed by a separate implementation; in a registered simulation with finite shots, using the single setting and a five-setting acquisition, errors stayed well inside the $5\%$ budget, though the three-setting families were not simulated.
+A second loop, the contact test that led to a three-dimensional monotile, is told in Section~\ref{sec:intro}.
+
+The third loop failed first.
+In a fixed-seed simulation study of small error-correcting codes, a registered drift detector that reads only syndromes never reached its detection criterion, an alarm in at least $9$ of $10$ seeds, at any tested number of shots through $16{,}000$~\cite{Z22337885}.
+The diagnosis compared evidence per shot: on the tested pair of qubits the syndrome carries less evidence about the drift than the indicator of logical failure, while on another pair it carries about $770$ times more than the logical-failure indicator on that pair, a measured ratio.
+A ladder of corrected statistics, including the old one recalibrated, was then registered, with predictions that it would win on the informative pair and still lose on the original one.
+On the informative pair, two corrected variants, which share one statistic and threshold, reached the criterion at $1{,}000$ shots, clearing a registered bar of a tenfold advantage, while neither registered baseline reached it at any tested number of shots through $16{,}000$; but those two variants had a false-positive rate under the null of $6\%$ against a registered $2\%$ bar.
+On the original pair the detector lost, as predicted: the baseline needed $1{,}000$ shots and the best correction $4{,}000$.
+The discipline these loops share, registered predictions, reported failures, stated grades and explicit non-claims, is part of the method and a reason to trust it.
+
+\subsection{Two constructions}
+\label{sec:constructions}
+
+The calculus has also produced constructions, with what is constructed, what is chosen and what is adopted kept apart.
+The first is a measurement calculus of Born-rule type, built on the outputs of a stochastic program whose states carry no physical interpretation~\cite{Z23261472}.
+A specified architecture constructs from those outputs a two-dimensional real plane, encodes each separately supplied probability law $p$ on the program's states as a pure density $\rho_p$ on that plane, and turns each set $S$ of states into an effect $E_S$, so that the probability the calculus assigns to $S$ is $Q_p(S)=\operatorname{tr}(\rho_pE_S)$.\Lf{}\footnote{$\rho_p=\psi_p\psi_p^{\top}$, where $\psi_p$ is the entrywise square root of $p$, projected orthogonally onto the plane and normalized; $E_S$ is the compression of the indicator of $S$ to the plane. The plane, the square-root encoding, the projection and the normalization are construction choices, and the six roles alone do not give this structure.}
+On top of it a calculus is adopted, with L\"uders updates after tests~\cite{lueders1950}, all densities and their mixtures, all effects and additivity.
+Then every normalized, finitely additive assignment of probabilities to the effects of the real plane equals $\operatorname{tr}(R\,\cdot)$ for exactly one density $R$,\Lf{} the real two-dimensional case~\cite{wright2020} of the effect-based Gleason-type theorems~\cite{busch1999,caves2003}.
+The layer is constructed from the run's outputs and is not claimed to form during the run; nothing here derives quantum theory or shows that the substrate produces the measurement rule.
+The constructed states carry more than the records they came from: in each of the $2{,}122$ cases of a fixed census, two point preparations share their labels under all three label maps yet receive different encoded densities and different probabilities for one raw label.\Lf{}\footnote{The certificates concern the census data as embedded in the proof; their match to the public rerun of the program is checked separately, and nothing establishes operational access to these preparations. In every case the largest such gap, over pairs with the same labels, is at least $1/25$, a bound chosen after the census was computed.}
+A lower bound of $3/20$ on that largest gap, registered for an earlier and smaller census, held in $2{,}005$ of these cases and failed in $117$.
+Separately, in an evaluation registered before its data were generated, a predictor that compresses the program's state distribution at the time of scoring had lower aggregate loss than each of eleven alternatives on both label maps, though individual cases went either way.
+
+The second construction answers a question of Socolar and Taylor, who asked for a single, simply connected prototile in two or three dimensions that forces the strongest kind of nonperiodicity by its shape alone~\cite{socolar2010}.
+The solid Chair44 tiles $\mathbb{R}^3$ by isometric copies, reflections included, and every tiling has no nonzero period and at most $24$ symmetries, so none of infinite order: it is strongly aperiodic in the sense used for the hat~\cite{Z22734467,smithhat2023}.\Lf{}
+In every tiling all copies have the same handedness,\Lf{} and each tile lies in a unique infinite hierarchy of supertiles.\Lf{}
+In the finer taxonomy of Coulbois, Gajardo, Guillon and Lutfalla, the uniform bound on symmetries makes it mildly aperiodic, and one explicit tiling with $8$ symmetries shows that it is not strongly aperiodic in that taxonomy~\cite{coulbois2024}.
+Its finite case checks are machine-checked theorems, its census of how copies can meet, in which $44$ of $6{,}862$ poses survive, was reproduced by two independent implementations, and the whole argument is presented as a proof.
+
+\subsection{Three audits}
+\label{sec:audits}
+
+The calculus also audits existing formalisms, separating what a coarse description already captures from what must be added, here in repeated games, quantum error correction and the axioms of set theory.
+In repeated play, the institution is the predictive state: at a fixed round and stage readout, the coarsest summary of history that retains the current observation and determines the conditional law of each declared future~\cite{Z20713292}.
+On a fully enumerated laboratory of $32$ rules, in a Prisoner's Dilemma and a Stag Hunt with a uniform prior over the $1{,}024$ ordered pairs of rules, it strictly refines the partition given by the richest stage observation at rounds $3$ to $6$ and coincides with it at rounds $1$ and $2$, an exact computation, so on this carrier the institution is not a function of the stage vocabulary.
+On this declared carrier, the cost of using the stage vocabulary alone, a closure deficit, splits exactly into a gap that history recovers and a residual left by rules that play has not yet revealed.
+On published human play of the repeated Prisoner's Dilemma, with hypotheses registered before the data were received, a short history window predicts next actions better than the current profile alone by $0.029$ nats per decision ($90\%$ interval $0.019$ to $0.039$); the registered prediction that this gain would be larger early than late was reversed.
+
+In an audit of quantum error correction by simulation, the original round of runs tested $25$ predictions registered in advance, and $14$ failed, among them every prediction about pricing, the cost and value of selecting checks~\cite{Z22337885}.
+Four tools, among them the adequacy residual and the existence certificate, produced audit objects backed by the tests and checkable in code, and transport was never attempted.
+For the three-qubit repetition code in the declared bit-flip test setting, the adequacy residual of Section~\ref{sec:residuals}, computed with a constant term, the two parity checks and their product, equals the minimum mean-squared error for estimating the logical observable from the syndrome: the registered prediction of agreement held, and exact rational arithmetic gives both as $47291/1715000$.
+This is a squared-error estimate, not a decoder's success probability.
+In the same setting, a deliberately broken decoder that maps everything to one logical state has idempotence defect exactly zero but multiplicity one, so the registered multiplicity guard of the existence certificate marks it trivialized, where a small defect alone would have certified it.
+The error-correction mechanisms are not new; what is new is the audit, its registration and a falsification-and-repair loop carried out inside the framework.
+
+The axioms of set theory split into a free part and a purchased part~\cite{Z20712822}.
+On finite pointed acyclic membership presentations, packaging by the extensional collapse of Mostowski~\cite{mostowski1949} is idempotent, and its fixed points are canonical representatives in bijection with the hereditarily finite sets,\Lr{} which satisfy every axiom of ZFC except Infinity.\Lr{}\footnote{The marks cover the abstract idempotent split and selected checks on finite trees; the construction of canonical presentations from graphs and the full verification of the axioms are written proofs.}
+No finitely generated completion rule iterated from them produces an infinite set,\footnote{A completion rule $G$ satisfies $A\subseteq G(A)$; it is finitely generated if every new member of $G(A)$ is a finite set drawn from $A$ and the transitive closures of its members.} so admitting $\omega$ is a change of package, not a longer run of the old one.
+Inside an ambient ZF, take a transitive class that contains the empty set, is closed under pairs and unions, and is closed under separation by its own formulas.
+The commitments Infinity, Power Set and Replacement make it a model of ZF, and a selection commitment, a section for every internal surjection, makes it a model of ZFC.
+None of the four is redundant: the hereditarily finite sets satisfy all but Infinity, classical classes in ambient ZFC satisfy all but Power Set or all but Replacement, and for selection the witness is a classical relative-consistency result.
+Nothing here proves a new consistency or independence result.
+
+\input{items/tab06_instantiations}

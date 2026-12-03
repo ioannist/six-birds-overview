@@ -1,0 +1,51 @@
+name = "vendor_c424f92b"
+moreLeanArgs = ["-s", "1048576"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "8f9d9cff6bd728b17a24e163c9402775d9e6a365"
+
+[[require]]
+name = "plausible"
+git = "https://github.com/leanprover-community/plausible"
+rev = "55c8532eb21ec9f6d565d51d96b8ca50bd1fbef3"
+
+[[require]]
+name = "LeanSearchClient"
+git = "https://github.com/leanprover-community/LeanSearchClient"
+rev = "c5d5b8fe6e5158def25cd28eb94e4141ad97c843"
+
+[[require]]
+name = "importGraph"
+git = "https://github.com/leanprover-community/import-graph"
+rev = "85b59af46828c029a9168f2f9c35119bd0721e6e"
+
+[[require]]
+name = "proofwidgets"
+git = "https://github.com/leanprover-community/ProofWidgets4"
+rev = "be3b2e63b1bbf496c478cef98b86972a37c1417d"
+
+[[require]]
+name = "aesop"
+git = "https://github.com/leanprover-community/aesop"
+rev = "f642a64c76df8ba9cb53dba3b919425a0c2aeaf1"
+
+[[require]]
+name = "Qq"
+git = "https://github.com/leanprover-community/quote4"
+rev = "b8f98e9087e02c8553945a2c5abf07cec8e798c3"
+
+[[require]]
+name = "batteries"
+git = "https://github.com/leanprover-community/batteries"
+rev = "495c008c3e3f4fb4256ff5582ddb3abf3198026f"
+
+[[require]]
+name = "Cli"
+git = "https://github.com/leanprover/lean4-cli"
+rev = "4f10f47646cb7d5748d6f423f4a07f98f7bbcc9e"
+
+[[lean_lib]]
+name = "Libraryc424f92b"
+roots = ["B2.Representation.Vector", "B2.Signature", "BeforeBirds.Basic", "BeforeBirds.Closure", "BeforeBirds.Extension", "BeforeBirds.HistoricalReceipt", "BeforeBirds.LocalReceipt", "BeforeBirds.Package", "BeforeBirds.Prices", "BeforeBirds.SelfAudit", "BeforeBirds.Sources", "C1.Access.Gateway", "C1.Access.Initialized", "C1.Access.Law", "C1.Access.Program", "C1.Bridge.Channels", "C1.Bridge.Driver", "C1.Bridge.Loss", "C1.Bridge.Runtime", "C1.Bridge.Span", "C1.Examples.ControllerPlant", "C1.Examples.Mediators", "C1.Execution", "C1.LawExecution", "C1.LocalTrace", "C1.Ported", "C1.Probability", "C1.Protocol.FiniteLaw", "C1.Protocol.Model", "C1.Protocol.Refinement", "C1.Protocol.Runtime", "C1.Table", "C2.Clocks.Calibration", "C2.Clocks.Examples", "C2.Clocks.Forest", "C2.Clocks.Solver", "C2.Clocks.Walk", "C2.Control.Kernel", "C2.Controls", "C2.Core", "C2.EventOrder", "C2.Interfaces", "C2.Laws", "C2.Native", "C2.Phase1", "C2.Phase2", "C2.Runtime", "C2.Safety", "C2.ScheduleControls", "C2.Scheduling", "EffectiveReceipts.Basic", "EffectiveReceipts.Closure", "EffectiveReceipts.Derivation", "EffectiveReceipts.Effective.DSL", "EffectiveReceipts.Effective.Generated", "EffectiveReceipts.Effective.GeneratedEquations", "EffectiveReceipts.Effective.Kernel", "EffectiveReceipts.Effective.MacroSemantics", "EffectiveReceipts.Effective.WitnessChecker", "EffectiveReceipts.Encoding.Effective", "EffectiveReceipts.Encoding.Records", "EffectiveReceipts.FiniteSupport", "EffectiveReceipts.Oracle.Adequacy", "EffectiveReceipts.Oracle.Code", "EffectiveReceipts.Oracle.Evaluation", "EffectiveReceipts.Oracle.Machine", "EffectiveReceipts.Oracle.Primitive", "EffectiveReceipts.Oracle.Relative", "EffectiveReceipts.Oracle.Semantics", "EffectiveReceipts.Receipt.Derivation", "EffectiveReceipts.Receipt.Erasure", "EffectiveReceipts.Receipt.History", "EffectiveReceipts.Receipt.Lift", "EffectiveReceipts.Receipt.Policy", "EffectiveReceipts.Rules", "EffectiveReceipts.Stages", "EffectiveReceipts.Support.Actual", "EffectiveReceipts.Support.Minimal", "LadderCompose.Basic", "LadderCompose.FiniteSum", "LadderCompose.Probability", "LadderCompose.Stochastic", "LessMore.Algebra.Signature", "LessMore.Algebra.Terms", "LessMore.Descent", "LessMore.Factorization", "LessMore.Predicates", "LessMore.Receipts", "LessMore.Repair", "ParetoGeometry.Basic", "ParetoGeometry.Candidates", "ParetoGeometry.Cost", "ParetoGeometry.Front.Core", "SelfCarried.Bootstrap", "SelfCarried.General.AuditBoundary", "SelfCarried.General.C2Adapter", "SelfCarried.General.Carriage", "SelfCarried.General.Closure", "SelfCarried.General.Completion", "SelfCarried.General.Density", "SelfCarried.General.Graph", "SelfCarried.General.HornAdapter", "SelfCarried.General.Kernel", "SelfCarried.General.PaperAdditions", "SelfCarried.General.Pinwheel", "SelfCarried.General.Projection", "SelfCarried.General.Provision", "SelfCarried.General.RoundRobin", "SelfCarried.General.Siphon", "SelfCarried.General.Strengthening", "SelfCarried.General.Strengthening2", "SelfCarried.General.Support", "SelfCarried.Null", "SelfCarried.Operational", "SelfCarried.Reachability", "SelfCarried.Rules", "SelfCarried.Witnesses.Strengthening2Examples", "SelfCarried.Witnesses.T3", "SelfCarried.Witnesses.W1", "SelfCarried.Witnesses.W7", "SelfCarried.Witnesses.W7All", "SixBirdsIII.FiniteMaps", "SixBirdsMetaMath.FoundationsIV.Transport.DescentRepair", "TypedWhy.Basic", "TypedWhy.Control.Kernel", "TypedWhy.Control.Policy", "TypedWhy.FiniteSearch", "TypedWhy.Horn", "TypedWhy.Horn.Closure", "TypedWhy.Horn.Semantics", "TypedWhy.Language", "TypedWhy.Models", "TypedWhy.Scope", "TypedWhy.Viability"]

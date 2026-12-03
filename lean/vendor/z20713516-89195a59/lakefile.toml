@@ -1,0 +1,10 @@
+name = "vendor_89195a59"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "8f9d9cff6bd728b17a24e163c9402775d9e6a365"
+
+[[lean_lib]]
+name = "Library89195a59"
+roots = ["SixBirdsDualityConfinement.DualityConfinement.ConcreteCore", "SixBirdsDualityConfinement.DualityConfinement.ConcreteHilbert", "SixBirdsNeedles.MainCore.Confinement", "SixBirdsNeedles.MainCore.DefectBudget", "SixBirdsNeedles.MainCore.Douglas", "SixBirdsNeedles.MainCore.Exhaustion", "SixBirdsNeedles.MainCore.Ledger", "SixBirdsNeedles.MainCore.PositiveFactor", "SixBirdsNeedles.MainCore.PositiveTrace", "SixBirdsNeedles.MainCore.TraceBudget", "SixBirdsNeedles.XiCore.Bridges", "SixBirdsNeedles.XiCore.DataProcessing", "SixBirdsNeedles.XiCore.Gram", "SixBirdsNeedles.XiCore.Pseudoinverse", "SixBirdsNeedles.XiCore.Residual"]

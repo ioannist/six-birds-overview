@@ -1,0 +1,14 @@
+name = "l4_5790d619"
+defaultTargets = ["Targets"]
+
+[[require]]
+name = "vendor_5790d619"
+path = "../../vendor/z20713663-5790d619"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "8f9d9cff6bd728b17a24e163c9402775d9e6a365"
+
+[[lean_lib]]
+name = "Targets"

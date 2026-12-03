@@ -1,0 +1,5 @@
+name = "vendor_343cb0b8"
+
+[[lean_lib]]
+name = "Library343cb0b8"
+roots = ["LogicClosure.Definable", "LogicClosure.GateExamples", "LogicClosure.QuotientDynamics"]

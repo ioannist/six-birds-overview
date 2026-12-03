@@ -1,0 +1,10 @@
+name = "vendor_p2pareto"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "8f9d9cff6bd728b17a24e163c9402775d9e6a365"
+
+[[lean_lib]]
+name = "P2p2pareto"
+roots = ["BeforeBirds.Basic", "BeforeBirds.Prices", "InterfacePrice.Basic", "InterfacePrice.CostProfile", "ParetoGeometry.Adapters.Contracts", "ParetoGeometry.Adapters.NativeProfiles", "ParetoGeometry.Adapters.P11Runs", "ParetoGeometry.Basic", "ParetoGeometry.Candidates", "ParetoGeometry.Cost", "ParetoGeometry.Front.Budgets", "ParetoGeometry.Front.Completeness", "ParetoGeometry.Front.Core", "ParetoGeometry.Front.Finite", "ParetoGeometry.Front.Transport", "ParetoGeometry.Model", "ResourceAccessibility.Basic", "ResourceAccessibility.Language.Contracts", "ResourceAccessibility.Language.DecisionTree", "ResourceAccessibility.Language.DirectTable", "ResourceAccessibility.Language.Model"]

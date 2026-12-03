@@ -1,0 +1,9 @@
+name = "l4_classify"
+defaultTargets = ["Targets"]
+
+[[require]]
+name = "vendor_classify"
+path = "../../vendor/z19047664-closurelean"
+
+[[lean_lib]]
+name = "Targets"

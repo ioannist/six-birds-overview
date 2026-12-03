@@ -1,0 +1,17 @@
+{
+  "version": "1.1.0",
+  "packagesDir": ".lake/packages",
+  "packages": [
+    {
+      "type": "path",
+      "scope": "",
+      "name": "vendor_p2chart",
+      "manifestFile": "lake-manifest.json",
+      "inherited": false,
+      "dir": "../../vendor/z19038291-p2chart",
+      "configFile": "lakefile.toml"
+    }
+  ],
+  "name": "l4_p2chart",
+  "lakeDir": ".lake"
+}

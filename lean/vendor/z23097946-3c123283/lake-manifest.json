@@ -1,0 +1,80 @@
+{
+  "version": "1.1.0",
+  "packagesDir": ".lake/packages",
+  "packages": [
+    {
+      "configFile": "lakefile.lean",
+      "inputRev": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+      "name": "mathlib",
+      "rev": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+      "type": "git",
+      "url": "https://github.com/leanprover-community/mathlib4"
+    },
+    {
+      "configFile": "lakefile.toml",
+      "inputRev": "55c8532eb21ec9f6d565d51d96b8ca50bd1fbef3",
+      "name": "plausible",
+      "rev": "55c8532eb21ec9f6d565d51d96b8ca50bd1fbef3",
+      "type": "git",
+      "url": "https://github.com/leanprover-community/plausible"
+    },
+    {
+      "configFile": "lakefile.toml",
+      "inputRev": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "name": "LeanSearchClient",
+      "rev": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "type": "git",
+      "url": "https://github.com/leanprover-community/LeanSearchClient"
+    },
+    {
+      "configFile": "lakefile.toml",
+      "inputRev": "85b59af46828c029a9168f2f9c35119bd0721e6e",
+      "name": "importGraph",
+      "rev": "85b59af46828c029a9168f2f9c35119bd0721e6e",
+      "type": "git",
+      "url": "https://github.com/leanprover-community/import-graph"
+    },
+    {
+      "configFile": "lakefile.lean",
+      "inputRev": "be3b2e63b1bbf496c478cef98b86972a37c1417d",
+      "name": "proofwidgets",
+      "rev": "be3b2e63b1bbf496c478cef98b86972a37c1417d",
+      "type": "git",
+      "url": "https://github.com/leanprover-community/ProofWidgets4"
+    },
+    {
+      "configFile": "lakefile.toml",
+      "inputRev": "f642a64c76df8ba9cb53dba3b919425a0c2aeaf1",
+      "name": "aesop",
+      "rev": "f642a64c76df8ba9cb53dba3b919425a0c2aeaf1",
+      "type": "git",
+      "url": "https://github.com/leanprover-community/aesop"
+    },
+    {
+      "configFile": "lakefile.toml",
+      "inputRev": "b8f98e9087e02c8553945a2c5abf07cec8e798c3",
+      "name": "Qq",
+      "rev": "b8f98e9087e02c8553945a2c5abf07cec8e798c3",
+      "type": "git",
+      "url": "https://github.com/leanprover-community/quote4"
+    },
+    {
+      "configFile": "lakefile.toml",
+      "inputRev": "495c008c3e3f4fb4256ff5582ddb3abf3198026f",
+      "name": "batteries",
+      "rev": "495c008c3e3f4fb4256ff5582ddb3abf3198026f",
+      "type": "git",
+      "url": "https://github.com/leanprover-community/batteries"
+    },
+    {
+      "configFile": "lakefile.toml",
+      "inputRev": "4f10f47646cb7d5748d6f423f4a07f98f7bbcc9e",
+      "name": "Cli",
+      "rev": "4f10f47646cb7d5748d6f423f4a07f98f7bbcc9e",
+      "type": "git",
+      "url": "https://github.com/leanprover/lean4-cli"
+    }
+  ],
+  "name": "vendor_3c123283",
+  "lakeDir": ".lake"
+}

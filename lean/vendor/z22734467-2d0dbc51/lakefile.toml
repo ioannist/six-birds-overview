@@ -1,0 +1,50 @@
+name = "vendor_2d0dbc51"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f"
+
+[[require]]
+name = "plausible"
+git = "https://github.com/leanprover-community/plausible"
+rev = "63045536fe95024e6c18fc7b48e03f506701c5bc"
+
+[[require]]
+name = "LeanSearchClient"
+git = "https://github.com/leanprover-community/LeanSearchClient"
+rev = "c5d5b8fe6e5158def25cd28eb94e4141ad97c843"
+
+[[require]]
+name = "importGraph"
+git = "https://github.com/leanprover-community/import-graph"
+rev = "5c7542ed018c78194f1e2b903eaf6a792b74c03d"
+
+[[require]]
+name = "proofwidgets"
+git = "https://github.com/leanprover-community/ProofWidgets4"
+rev = "24b0d9dc081c5423f8eec7e866c441e5184f29d9"
+
+[[require]]
+name = "aesop"
+git = "https://github.com/leanprover-community/aesop"
+rev = "e3cb2f741431ce31bf73549fb52316a57368b06f"
+
+[[require]]
+name = "Qq"
+git = "https://github.com/leanprover-community/quote4"
+rev = "f46324995fca5f0483b742e4eb4daec7f4ee50d2"
+
+[[require]]
+name = "batteries"
+git = "https://github.com/leanprover-community/batteries"
+rev = "fa08db58b30eb033edcdab331bba000827f9f785"
+
+[[require]]
+name = "Cli"
+git = "https://github.com/leanprover/lean4-cli"
+rev = "92564e5770e4d09f2d86dfbf8ada1e9c715b384c"
+
+[[lean_lib]]
+name = "Library2d0dbc51"
+roots = ["R44.CollarPredicates", "R44.FiniteModel", "R44.Generated.CoreData", "R44.Generated.MateData", "R44.GlobalPredicates", "R44.LogicalSpine", "R44.LogicalSpineFoundation", "R44.PoseAlgebra", "R44.Proved.AngularMeridianCore", "R44.Proved.AssemblyCollarData", "R44.Proved.AssemblyCollarIncidence", "R44.Proved.BaselineComponentCoversGrid", "R44.Proved.CanonicalTentStrata", "R44.Proved.CarrierBoundaryStrata", "R44.Proved.CarrierCoordinateStates", "R44.Proved.CarrierCoreCover", "R44.Proved.CarrierFeatureFrameReduction", "R44.Proved.CarrierSymmetries", "R44.Proved.CircularConeSolidAngle", "R44.Proved.CompactCongruent", "R44.Proved.CompanionCollisionSemantics", "R44.Proved.CompanionPoseDiscrete", "R44.Proved.CompleteDihedralList", "R44.Proved.ComponentSolidsCover", "R44.Proved.ConcreteCompanions", "R44.Proved.ConeSectorBudgets", "R44.Proved.ConnectedFeatureCompanion", "R44.Proved.CubicFrameAlgebra", "R44.Proved.ElementarySectorGeometry", "R44.Proved.FeatureCircularConeContainment", "R44.Proved.FeatureContainmentRigidity", "R44.Proved.FeatureGraphTopology", "R44.Proved.FeatureLocalCharts", "R44.Proved.FeatureTubeMapCarriesCarrier", "R44.Proved.FeatureTubeMapsGlue", "R44.Proved.FiniteEdgeExceptions", "R44.Proved.GenericBoundaryLabels", "R44.Proved.GenericFeaturePartner", "R44.Proved.HashListSemantics", "R44.Proved.MateCensusSemantics", "R44.Proved.MeshChartIncidence", "R44.Proved.MeshChartInterpretation", "R44.Proved.MeshSemantics", "R44.Proved.MetricCarrierRecovery", "R44.Proved.NativeBoundaryLocal", "R44.Proved.NativeBoundaryStrata", "R44.Proved.NativeDihedralSectors", "R44.Proved.NativeExceptionalVertices", "R44.Proved.NativeFeatureMeridians", "R44.Proved.NativeGeometry", "R44.Proved.NativeMateGeometry", "R44.Proved.OnlyRegisteredMates", "R44.Proved.OrdinaryMeridians", "R44.Proved.PairedCollarMaps", "R44.Proved.PanelIncidence", "R44.Proved.PerTubeHomeomorphisms", "R44.Proved.PlanarAreaCarrierRecovery", "R44.Proved.PlanarSectorArea", "R44.Proved.PolyhedralConeMeasure", "R44.Proved.PolyhedralGerms", "R44.Proved.PyramidGeometry", "R44.Proved.RegisteredCellGeometry", "R44.Proved.RegisteredComponentGeometry", "R44.Proved.RetainedBoxGeometry", "R44.Proved.RetainedCoreOverlap", "R44.Proved.SectorArithmetic", "R44.Proved.SeparatedHomeomorphismGluing", "R44.Proved.SmallCollarRealization", "R44.Proved.TangentIsometry", "R44.Proved.TentMeridianReduction", "R44.Proved.TentTangentCharts", "R44.Proved.TubeCalculus", "R44.Proved.TubeSiteGeometry", "R44.Proved.UnrestrictedAlignment", "R44.Proved.WedgeVolume", "R44.Theorems", "R44.Types"]

@@ -1,0 +1,56 @@
+name = "vendor_f8e67a50"
+
+[leanOptions]
+"pp"."unicode"."fun" = true
+"relaxedAutoImplicit" = false
+"weak"."linter"."mathlibStandardSet" = true
+"maxSynthPendingDepth" = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "891dd961017425184bf9499bdcf6c88a68076667"
+
+[[require]]
+name = "plausible"
+git = "https://github.com/leanprover-community/plausible"
+rev = "8629a535d10cd7edfbf1a2c5cdfbaeee135a62cd"
+
+[[require]]
+name = "LeanSearchClient"
+git = "https://github.com/leanprover-community/LeanSearchClient"
+rev = "c5d5b8fe6e5158def25cd28eb94e4141ad97c843"
+
+[[require]]
+name = "importGraph"
+git = "https://github.com/leanprover-community/import-graph"
+rev = "f7f57d837a219a8e298798faba94bc7082111a7d"
+
+[[require]]
+name = "proofwidgets"
+git = "https://github.com/leanprover-community/ProofWidgets4"
+rev = "5a4234b81b903726764307df9cb23ec3cc3e5758"
+
+[[require]]
+name = "aesop"
+git = "https://github.com/leanprover-community/aesop"
+rev = "6d5ec850924e710ea67881e3ca9d1e920c929dbe"
+
+[[require]]
+name = "Qq"
+git = "https://github.com/leanprover-community/quote4"
+rev = "bc486babc10837d7f43351f12b53879581924163"
+
+[[require]]
+name = "batteries"
+git = "https://github.com/leanprover-community/batteries"
+rev = "ac3fb7297326c5429ce2844712fb54ba9dd20198"
+
+[[require]]
+name = "Cli"
+git = "https://github.com/leanprover/lean4-cli"
+rev = "06c8b4d690d9b7ef98d594672bbdaa618156215a"
+
+[[lean_lib]]
+name = "Libraryf8e67a50"
+roots = ["RandomnessLedgerLean.KLBridge"]

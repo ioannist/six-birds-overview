@@ -1,0 +1,6 @@
+name = "vendor_741e8f35"
+moreLeanArgs = ["-s", "1048576"]
+
+[[lean_lib]]
+name = "Library741e8f35"
+roots = ["FoundationsVII.Access.Domain", "FoundationsVII.Contact.All", "FoundationsVII.Contact.Transport", "FoundationsVII.Core.Admission", "FoundationsVII.Core.All", "FoundationsVII.Core.Audit", "FoundationsVII.Core.Contact", "FoundationsVII.Core.Domain", "FoundationsVII.Core.Enablement", "FoundationsVII.Core.Grades", "FoundationsVII.Core.Identifiers", "FoundationsVII.Core.Join", "FoundationsVII.Core.Ledgers", "FoundationsVII.Core.Observer", "FoundationsVII.Core.Protocols", "FoundationsVII.Core.Reachability", "FoundationsVII.Core.Structural", "FoundationsVII.Join.Entry", "FoundationsVII.Join.Status", "FoundationsVII.Join.Strictness", "FoundationsVII.Semantics.Admission", "FoundationsVII.Semantics.Join", "FoundationsVII.Semantics.Rewriting"]

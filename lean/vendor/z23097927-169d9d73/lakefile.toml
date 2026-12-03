@@ -1,0 +1,6 @@
+name = "vendor_169d9d73"
+moreLeanArgs = ["-s", "1048576"]
+
+[[lean_lib]]
+name = "Library169d9d73"
+roots = ["B2.Activation", "B2.Adequacy", "B2.Application", "B2.CertificateAtlas", "B2.Certificates", "B2.Cost", "B2.Examples.AtlasControls", "B2.Induce", "B2.Language", "B2.Logic.Polarity", "B2.NonIdentifiability", "B2.RealizationReadback", "B2.Reciprocity", "B2.Representation", "B2.Representation.Bytes", "B2.Representation.Coordinates", "B2.Representation.Vector", "B2.Runtime", "B2.RuntimeReadback", "B2.Signature", "B2.System"]

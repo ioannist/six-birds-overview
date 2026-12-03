@@ -1,0 +1,5 @@
+name = "vendor_fcf2370a"
+
+[[lean_lib]]
+name = "Libraryfcf2370a"
+roots = ["DeclaredMemory.Basic", "DeclaredMemory.Equivalences", "DeclaredMemory.Interfaces", "DeclaredMemory.Sufficiency", "DeclaredMemory.Transport", "DeclaredMemory.Witnesses", "GlassWitness.EnergyCore", "GlassWitness.EnergyN8", "GlassWitness.Instance", "GlassWitness.NumericCore", "GlassWitness.NumericN10", "GlassWitness.ScopeBoundary", "HolonomyMemory.Asymmetry", "HolonomyMemory.Basic", "HolonomyMemory.Equivalences", "HolonomyMemory.Interfaces", "HolonomyMemory.Loops", "HolonomyMemory.Sufficiency", "HolonomyMemory.Transport", "HolonomyMemory.Witnesses"]

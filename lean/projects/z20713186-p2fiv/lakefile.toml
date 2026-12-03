@@ -1,0 +1,9 @@
+name = "l4_p2fiv"
+defaultTargets = ["Targets"]
+
+[[require]]
+name = "vendor_p2fiv"
+path = "../../vendor/z20713186-p2fiv"
+
+[[lean_lib]]
+name = "Targets"

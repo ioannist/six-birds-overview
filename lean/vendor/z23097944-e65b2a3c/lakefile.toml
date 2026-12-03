@@ -1,0 +1,51 @@
+name = "vendor_e65b2a3c"
+moreLeanArgs = ["-s", "1048576"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "8f9d9cff6bd728b17a24e163c9402775d9e6a365"
+
+[[require]]
+name = "plausible"
+git = "https://github.com/leanprover-community/plausible"
+rev = "55c8532eb21ec9f6d565d51d96b8ca50bd1fbef3"
+
+[[require]]
+name = "LeanSearchClient"
+git = "https://github.com/leanprover-community/LeanSearchClient"
+rev = "c5d5b8fe6e5158def25cd28eb94e4141ad97c843"
+
+[[require]]
+name = "importGraph"
+git = "https://github.com/leanprover-community/import-graph"
+rev = "85b59af46828c029a9168f2f9c35119bd0721e6e"
+
+[[require]]
+name = "proofwidgets"
+git = "https://github.com/leanprover-community/ProofWidgets4"
+rev = "be3b2e63b1bbf496c478cef98b86972a37c1417d"
+
+[[require]]
+name = "aesop"
+git = "https://github.com/leanprover-community/aesop"
+rev = "f642a64c76df8ba9cb53dba3b919425a0c2aeaf1"
+
+[[require]]
+name = "Qq"
+git = "https://github.com/leanprover-community/quote4"
+rev = "b8f98e9087e02c8553945a2c5abf07cec8e798c3"
+
+[[require]]
+name = "batteries"
+git = "https://github.com/leanprover-community/batteries"
+rev = "495c008c3e3f4fb4256ff5582ddb3abf3198026f"
+
+[[require]]
+name = "Cli"
+git = "https://github.com/leanprover/lean4-cli"
+rev = "4f10f47646cb7d5748d6f423f4a07f98f7bbcc9e"
+
+[[lean_lib]]
+name = "Librarye65b2a3c"
+roots = ["AccessRank.Core", "AccessRank.Cover", "AccessRank.General.CycleCriterion", "AccessRank.General.Holonomy", "AccessRank.General.J5", "AccessRank.General.Quotient", "AccessRank.General.Refinement", "AccessRank.General.Transport", "AccessRank.General.Tree", "AccessRank.Graph", "AccessRank.Imports", "AccessRank.Presheaf", "AccessRank.Reconstruction", "AccessRank.Witnesses.Access", "AccessRank.Witnesses.Refinement", "AuditSurvival.Basic", "B2.Activation", "B2.Adequacy", "B2.Application", "B2.CertificateAtlas", "B2.Certificates", "B2.Cost", "B2.Examples.SharedMachine", "B2.History", "B2.Induce", "B2.InhabitedNode", "B2.Language", "B2.Logic.Polarity", "B2.RealizationReadback", "B2.Receipt", "B2.Receipt.Checker", "B2.Receipt.Pipeline", "B2.Reciprocity", "B2.Representation", "B2.Representation.Bytes", "B2.Representation.Coordinates", "B2.Representation.Vector", "B2.Runtime", "B2.RuntimeReadback", "B2.Signature", "B2.System", "BeforeBirds.Basic", "BeforeBirds.Closure", "BeforeBirds.Extension", "BeforeBirds.HistoricalReceipt", "BeforeBirds.LocalReceipt", "BeforeBirds.Package", "BeforeBirds.Prices", "BeforeBirds.SelfAudit", "BeforeBirds.Sources", "C1.Access.Gateway", "C1.Access.Initialized", "C1.Access.Law", "C1.Access.Program", "C1.Adapters.B2", "C1.Bridge.Channels", "C1.Bridge.Driver", "C1.Bridge.Loss", "C1.Bridge.ResponseLaw", "C1.Bridge.Runtime", "C1.Bridge.Span", "C1.Examples.AccessControls", "C1.Examples.ControllerPlant", "C1.Examples.Coupling", "C1.Examples.Mediators", "C1.Execution", "C1.LawExecution", "C1.LocalTrace", "C1.Phase1", "C1.Phase2", "C1.Phase3", "C1.Phase4", "C1.Ported", "C1.Probability", "C1.Protocol.Composition", "C1.Protocol.Controls", "C1.Protocol.FiniteLaw", "C1.Protocol.Model", "C1.Protocol.Refinement", "C1.Protocol.Runtime", "C1.Protocol.Sampling", "C1.Protocol.Trace", "C1.Realizer.Decoder", "C1.Receipt.Append", "C1.Receipt.History", "C1.Receipt.Law", "C1.Receipt.Meaning", "C1.Receipt.Normalizer", "C1.Repair.Program", "C1.Repair.Transport", "C1.Table", "C1.Transport.Sources", "C1.Transport.Wire", "C2.Clocks.Calibration", "C2.Clocks.Examples", "C2.Clocks.Forest", "C2.Clocks.Solver", "C2.Clocks.Walk", "C2.Control.Controls", "C2.Control.Deletion", "C2.Control.Kernel", "C2.Control.Laboratory", "C2.Control.NativeTable", "C2.Control.Policies", "C2.Control.Region", "C2.Control.Support", "C2.Controls", "C2.Core", "C2.EventOrder", "C2.Interfaces", "C2.Laws", "C2.Native", "C2.Phase1", "C2.Phase2", "C2.Phase3", "C2.Resources.Balance", "C2.Resources.Transfers", "C2.Runtime", "C2.Safety", "C2.ScheduleControls", "C2.Scheduling", "C3.Audit.Gluing", "C3.Boundary.Recovery", "C4.History.Core", "C4.Package.Types", "C4.Square.Exact", "ConditioningClosure.Basic", "EffectiveReceipts.Basic", "EffectiveReceipts.Closure", "EffectiveReceipts.Continuity", "EffectiveReceipts.Derivation", "EffectiveReceipts.Diagonal", "EffectiveReceipts.Effective.CheckerRefinement", "EffectiveReceipts.Effective.ClosureCompiler", "EffectiveReceipts.Effective.DSL", "EffectiveReceipts.Effective.Decision", "EffectiveReceipts.Effective.Generated", "EffectiveReceipts.Effective.GeneratedEquations", "EffectiveReceipts.Effective.IndexPrograms", "EffectiveReceipts.Effective.Jump", "EffectiveReceipts.Effective.JumpStrictness", "EffectiveReceipts.Effective.Kernel", "EffectiveReceipts.Effective.MacroSemantics", "EffectiveReceipts.Effective.PositiveContinuity", "EffectiveReceipts.Effective.WitnessChecker", "EffectiveReceipts.Encoding.Effective", "EffectiveReceipts.Encoding.Records", "EffectiveReceipts.FiniteSupport", "EffectiveReceipts.Landing.OneCall", "EffectiveReceipts.Landing.Trace", "EffectiveReceipts.Oracle.Adequacy", "EffectiveReceipts.Oracle.Code", "EffectiveReceipts.Oracle.Evaluation", "EffectiveReceipts.Oracle.Machine", "EffectiveReceipts.Oracle.Primitive", "EffectiveReceipts.Oracle.Relative", "EffectiveReceipts.Oracle.Semantics", "EffectiveReceipts.Receipt.Derivation", "EffectiveReceipts.Receipt.Erasure", "EffectiveReceipts.Receipt.History", "EffectiveReceipts.Receipt.Lift", "EffectiveReceipts.Receipt.Policy", "EffectiveReceipts.Receipt.Template", "EffectiveReceipts.Rules", "EffectiveReceipts.Stages", "EffectiveReceipts.Support.Actual", "EffectiveReceipts.Support.Minimal", "EffectiveReceipts.Support.Program", "EffectiveReceipts.Verifier.Core", "GeneratorCurrency.Core", "GeneratorCurrency.Imports", "LadderCompose.AllCore", "LadderCompose.Basic", "LadderCompose.BlockBalance", "LadderCompose.ClosureRelation", "LadderCompose.CompositeLift", "LadderCompose.Contracts", "LadderCompose.FiniteSum", "LadderCompose.FiniteTransport", "LadderCompose.Lens", "LadderCompose.Lift", "LadderCompose.LiftCoherence", "LadderCompose.MultiRung", "LadderCompose.PackInstantiation", "LadderCompose.PackageCoherence", "LadderCompose.Packaging", "LadderCompose.Probability", "LadderCompose.ProductBound", "LadderCompose.Projection", "LadderCompose.ProjectionPlacement", "LadderCompose.Refinement", "LadderCompose.RelativeLumpability", "LadderCompose.RouteMismatch", "LadderCompose.SignedRow", "LadderCompose.Stochastic", "LadderCompose.TopCoarsening", "LadderCompose.TotalVariation", "LadderCompose.UniversalComposition", "LessMore.Algebra.Signature", "LessMore.Algebra.Terms", "LessMore.Descent", "LessMore.Factorization", "LessMore.Predicates", "LessMore.Receipts", "LessMore.Repair", "P15.Core.FiniteLaw", "P15.Core.Objects", "P15.Core.Outcomes", "P15.Core.Partial", "P15.Core.Presentation", "P15.Core.Stopped", "ParetoGeometry.Basic", "ParetoGeometry.Candidates", "ParetoGeometry.Cost", "ParetoGeometry.Front.Core", "PublicObjectivity.Core", "PublicObjectivity.General.Access", "PublicObjectivity.General.Transport", "PublicObjectivity.Imports", "PublicObjectivity.Structures", "QuotientAtlas.Basic", "QuotientAtlas.Core.Relation", "QuotientAtlas.Tolerance.Basic", "ReceiptGeneration.Bootstrap", "ReceiptGeneration.Doctrine", "ReceiptGeneration.Formation", "ReceiptGeneration.Probe.Blindness", "ReceiptGeneration.Probe.Build", "ReceiptGeneration.Probe.Catalog", "ReceiptGeneration.Probe.Eval", "ReceiptGeneration.Probe.Postprocessing", "ReceiptGeneration.Probe.Receipts", "ReceiptGeneration.Probe.Routes", "ReceiptGeneration.Probe.Syntax", "ReceiptGeneration.Probe.Utility", "ReceiptGeneration.Receipts.Core", "ReceiptGeneration.Recognition", "ReceiptGeneration.Roles.Semantics", "ReceiptGeneration.Semantics", "ReceiptGeneration.Witnesses", "ResourceAccessibility.Basic", "ResourceAccessibility.Composition.Costs", "ResourceAccessibility.Cost.Profile", "ResourceAccessibility.Language.Contracts", "ResourceAccessibility.Language.Model", "ResourceAccessibility.Lifecycle.Amortized", "ResourceAccessibility.Lifecycle.RepeatedUse", "ResourceAccessibility.Oracle.AdaptiveSeparation", "ResourceAccessibility.Oracle.Basic", "ResourceAccessibility.Oracle.Contracts", "ResourceAccessibility.Oracle.DecisionTree", "ResourceAccessibility.Oracle.Nonadaptive", "SelfCarried.Bootstrap", "SelfCarried.General.C2Adapter", "SelfCarried.General.Carriage", "SelfCarried.General.Closure", "SelfCarried.General.Density", "SelfCarried.General.Graph", "SelfCarried.General.HornAdapter", "SelfCarried.General.Kernel", "SelfCarried.General.Projection", "SelfCarried.General.Provision", "SelfCarried.General.Siphon", "SelfCarried.General.Support", "SelfCarried.Null", "SelfCarried.Operational", "SelfCarried.Reachability", "SelfCarried.Rules", "SelfCarried.Witnesses.T3", "SelfCarried.Witnesses.W1", "SixBirds.Roles", "SixBirdsIII.FiniteMaps", "SixBirdsMetaMath.FoundationsIV.Transport.DescentRepair", "SixBirdsMetaMath.FoundationsIV.Transport.LocalGlobalObstruction", "SurrogatePackaging.Basic", "ToleranceDescent.Basic", "TypedWhy.Acquisition", "TypedWhy.Basic", "TypedWhy.Control.Kernel", "TypedWhy.Control.Policy", "TypedWhy.Determination", "TypedWhy.Evidence", "TypedWhy.Evidence.BoolProgram", "TypedWhy.Evidence.Execution", "TypedWhy.Evidence.Proofs", "TypedWhy.ExplanationFactorization", "TypedWhy.Factorization", "TypedWhy.FiniteSearch", "TypedWhy.History", "TypedWhy.HistoryOperations", "TypedWhy.Horn", "TypedWhy.Horn.Checker", "TypedWhy.Horn.Closure", "TypedWhy.Horn.Completeness", "TypedWhy.Horn.Semantics", "TypedWhy.Language", "TypedWhy.Modal", "TypedWhy.Models", "TypedWhy.NormalForm.Constructor", "TypedWhy.NormalForm.Decisions", "TypedWhy.NormalForm.ResidualBuilder", "TypedWhy.NormalForm.Task", "TypedWhy.Paths", "TypedWhy.QueryCheck", "TypedWhy.Residuals", "TypedWhy.Routes.Operations", "TypedWhy.Routes.Reachability", "TypedWhy.Scope", "TypedWhy.Viability"]

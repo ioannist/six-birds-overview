@@ -1,0 +1,5 @@
+name = "vendor_624b7f17"
+
+[[lean_lib]]
+name = "Library624b7f17"
+roots = ["SixBirdsFoundationsVI.Instances.Collatz"]

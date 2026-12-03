@@ -1,0 +1,5 @@
+name = "vendor_8055f6f5"
+
+[[lean_lib]]
+name = "Library8055f6f5"
+roots = ["SetStone.CohenBoundary", "SetStone.CohenRecognition", "SetStone.FiniteCohen", "SetStone.HFClosure", "SetStone.HFSets", "SetStone.LiftChoice", "SetStone.Packaging"]

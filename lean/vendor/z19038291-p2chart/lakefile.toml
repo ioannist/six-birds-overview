@@ -1,0 +1,5 @@
+name = "vendor_p2chart"
+
+[[lean_lib]]
+name = "P2p2chart"
+roots = ["Atlaslab.Basic"]

@@ -1,0 +1,51 @@
+name = "vendor_3a332f40"
+moreLeanArgs = ["-s", "1048576"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "8f9d9cff6bd728b17a24e163c9402775d9e6a365"
+
+[[require]]
+name = "plausible"
+git = "https://github.com/leanprover-community/plausible"
+rev = "55c8532eb21ec9f6d565d51d96b8ca50bd1fbef3"
+
+[[require]]
+name = "LeanSearchClient"
+git = "https://github.com/leanprover-community/LeanSearchClient"
+rev = "c5d5b8fe6e5158def25cd28eb94e4141ad97c843"
+
+[[require]]
+name = "importGraph"
+git = "https://github.com/leanprover-community/import-graph"
+rev = "85b59af46828c029a9168f2f9c35119bd0721e6e"
+
+[[require]]
+name = "proofwidgets"
+git = "https://github.com/leanprover-community/ProofWidgets4"
+rev = "be3b2e63b1bbf496c478cef98b86972a37c1417d"
+
+[[require]]
+name = "aesop"
+git = "https://github.com/leanprover-community/aesop"
+rev = "f642a64c76df8ba9cb53dba3b919425a0c2aeaf1"
+
+[[require]]
+name = "Qq"
+git = "https://github.com/leanprover-community/quote4"
+rev = "b8f98e9087e02c8553945a2c5abf07cec8e798c3"
+
+[[require]]
+name = "batteries"
+git = "https://github.com/leanprover-community/batteries"
+rev = "495c008c3e3f4fb4256ff5582ddb3abf3198026f"
+
+[[require]]
+name = "Cli"
+git = "https://github.com/leanprover/lean4-cli"
+rev = "4f10f47646cb7d5748d6f423f4a07f98f7bbcc9e"
+
+[[lean_lib]]
+name = "Library3a332f40"
+roots = ["B2.Representation.Vector", "B2.Signature", "C1.Access.Gateway", "C1.Access.Initialized", "C1.Access.Law", "C1.Access.Program", "C1.Bridge.Channels", "C1.Bridge.Driver", "C1.Bridge.Loss", "C1.Bridge.Runtime", "C1.Bridge.Span", "C1.Examples.ControllerPlant", "C1.Examples.Mediators", "C1.Execution", "C1.LawExecution", "C1.LocalTrace", "C1.Ported", "C1.Probability", "C1.Protocol.FiniteLaw", "C1.Protocol.Model", "C1.Protocol.Refinement", "C1.Protocol.Runtime", "C1.Table", "C2.Core", "C2.Interfaces", "C2.Native", "C3.Boundary.Recovery", "C3.Boundary.Table", "C3.Boundary.Views", "C3.Generated.Phase1AggregateActions", "C3.Generated.Phase1AggregateBindings", "C3.Generated.Phase1AggregateCounts", "C3.Generated.Phase1AggregateDefs", "C3.Generated.Phase1AggregateFinal", "C3.Generated.Phase1AggregateRecovery", "C3.Generated.Phase1Block00", "C3.Generated.Phase1Block01", "C3.Generated.Phase1Block02", "C3.Generated.Phase1Block03", "C3.Generated.Phase1Block04", "C3.Generated.Phase1Block05", "C3.Generated.Phase1Block06", "C3.Generated.Phase1Block07", "C3.Generated.Phase1Block08", "C3.Generated.Phase1Block09", "C3.Generated.Phase1Block10", "C3.Generated.Phase1Block11", "C3.Generated.Phase1Block12", "C3.Generated.Phase1Block13", "C3.Generated.Phase1Block14", "C3.Generated.Phase1Block15", "C3.Generated.Phase1Block16", "C3.Generated.Phase1Block17", "C3.Generated.Phase1Block18", "C3.Generated.Phase1Block19", "C3.Generated.Phase1Block20", "C3.Generated.Phase1Block21", "C3.Generated.Phase1Block22", "C3.Generated.Phase1Block23", "C3.Generated.Phase1Block24", "C3.Generated.Phase1Block25", "C3.Generated.Phase1Block26", "C3.Generated.Phase1Block27", "C3.Generated.Phase1Block28", "C3.Generated.Phase1Block29", "C3.Generated.Phase1Data", "C3.Generated.Phase1Support", "C3.Input.C2", "C3.Input.FiniteData", "C4.Audit.Cells", "C4.Builder.Capacity", "C4.Builder.Channel", "C4.Builder.Integration", "C4.Builder.Lowering", "C4.Builder.Machine", "C4.Builder.Primitive", "C4.Certificate.Concrete", "C4.Certificate.Core", "C4.Certificate.Theorem", "C4.Contract.Finite", "C4.Contract.Replacement", "C4.Deployment.Control", "C4.Deployment.Invariant", "C4.Examples.Codec", "C4.Examples.CodecContract", "C4.Flatten.Core", "C4.Generated.Native2", "C4.Generated.Native2Blocks0", "C4.Generated.Native2Blocks1", "C4.Generated.Native2Blocks2", "C4.Generated.Native2Blocks3", "C4.Generated.Native2Blocks4", "C4.Generated.Native2Blocks5", "C4.Generated.Native2Blocks6", "C4.Generated.Native2Blocks7", "C4.Generated.Native2Blocks8", "C4.Generated.Native2Core", "C4.Generated.Native2Coverage0", "C4.Generated.Native2Coverage1", "C4.Generated.Native2Coverage2", "C4.Generated.Native2Coverage3", "C4.Generated.Native2Coverage4", "C4.Generated.Native2Coverage5", "C4.Generated.Native2Coverage6", "C4.Generated.Native2Coverage7", "C4.Generated.Native2Coverage8", "C4.Generated.Native2Coverage9", "C4.Generated.Native2RowsCore", "C4.Generated.Phase2Data", "C4.Generated.Phase3Data", "C4.Generated.Phase4Data", "C4.Generated.Phase5Data", "C4.History.Communication", "C4.History.Core", "C4.History.Rollback", "C4.Input.C3", "C4.Package.Types", "C4.Receipt.Concrete", "C4.Receipt.Core", "C4.Receipt.Views", "C4.Square.Exact", "C4.Square.Finite", "LadderCompose.Basic", "LadderCompose.FiniteSum", "LadderCompose.Probability", "LadderCompose.Stochastic", "LessMore.Factorization", "SixBirdsIII.FiniteMaps"]

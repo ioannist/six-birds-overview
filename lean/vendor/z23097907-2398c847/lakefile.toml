@@ -1,0 +1,5 @@
+name = "vendor_2398c847"
+
+[[lean_lib]]
+name = "Library2398c847"
+roots = ["BeforeBirds.Basic", "BeforeBirds.Closure", "BeforeBirds.Compilation", "BeforeBirds.Extension", "BeforeBirds.Freeness", "BeforeBirds.HistoricalReceipt", "BeforeBirds.Laundering", "BeforeBirds.LocalReceipt", "BeforeBirds.Package", "BeforeBirds.Presentation", "BeforeBirds.Prices", "BeforeBirds.Sources", "BeforeBirds.Toys.Capitalization", "BeforeBirds.Toys.PresentationLaundering", "BeforeBirds.Toys.PurchaseSupport", "BeforeBirds.Toys.PurchaseTrichotomy", "LessMore.Algebra.Signature", "LessMore.Algebra.Terms", "LessMore.Descent", "LessMore.Factorization", "LessMore.Predicates", "LessMore.Receipts", "LessMore.Repair", "SixBirdsIII.FiniteMaps", "SixBirdsMetaMath.FoundationsIV.Transport.DescentRepair"]

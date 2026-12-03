@@ -1,0 +1,51 @@
+name = "vendor_edc2f1d5"
+moreLeanArgs = ["-s", "1048576"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "8f9d9cff6bd728b17a24e163c9402775d9e6a365"
+
+[[require]]
+name = "plausible"
+git = "https://github.com/leanprover-community/plausible"
+rev = "55c8532eb21ec9f6d565d51d96b8ca50bd1fbef3"
+
+[[require]]
+name = "LeanSearchClient"
+git = "https://github.com/leanprover-community/LeanSearchClient"
+rev = "c5d5b8fe6e5158def25cd28eb94e4141ad97c843"
+
+[[require]]
+name = "importGraph"
+git = "https://github.com/leanprover-community/import-graph"
+rev = "85b59af46828c029a9168f2f9c35119bd0721e6e"
+
+[[require]]
+name = "proofwidgets"
+git = "https://github.com/leanprover-community/ProofWidgets4"
+rev = "be3b2e63b1bbf496c478cef98b86972a37c1417d"
+
+[[require]]
+name = "aesop"
+git = "https://github.com/leanprover-community/aesop"
+rev = "f642a64c76df8ba9cb53dba3b919425a0c2aeaf1"
+
+[[require]]
+name = "Qq"
+git = "https://github.com/leanprover-community/quote4"
+rev = "b8f98e9087e02c8553945a2c5abf07cec8e798c3"
+
+[[require]]
+name = "batteries"
+git = "https://github.com/leanprover-community/batteries"
+rev = "495c008c3e3f4fb4256ff5582ddb3abf3198026f"
+
+[[require]]
+name = "Cli"
+git = "https://github.com/leanprover/lean4-cli"
+rev = "4f10f47646cb7d5748d6f423f4a07f98f7bbcc9e"
+
+[[lean_lib]]
+name = "Libraryedc2f1d5"
+roots = ["BeforeBirds.Basic", "BeforeBirds.Closure", "BeforeBirds.Freeness", "BeforeBirds.Package", "EffectiveReceipts.Adapters.BeforeBirds", "EffectiveReceipts.Basic", "EffectiveReceipts.Closure", "EffectiveReceipts.Continuity", "EffectiveReceipts.Derivation", "EffectiveReceipts.Effective.DSL", "EffectiveReceipts.Effective.Generated", "EffectiveReceipts.Effective.GeneratedEquations", "EffectiveReceipts.Effective.Kernel", "EffectiveReceipts.Effective.MacroSemantics", "EffectiveReceipts.Effective.WitnessChecker", "EffectiveReceipts.Encoding.Effective", "EffectiveReceipts.Encoding.Records", "EffectiveReceipts.FiniteCarrier", "EffectiveReceipts.FiniteSupport", "EffectiveReceipts.Oracle.Adequacy", "EffectiveReceipts.Oracle.Code", "EffectiveReceipts.Oracle.Evaluation", "EffectiveReceipts.Oracle.Machine", "EffectiveReceipts.Oracle.Primitive", "EffectiveReceipts.Oracle.Relative", "EffectiveReceipts.Oracle.Semantics", "EffectiveReceipts.Receipt.Derivation", "EffectiveReceipts.Receipt.Erasure", "EffectiveReceipts.Receipt.History", "EffectiveReceipts.Receipt.Lift", "EffectiveReceipts.Receipt.Policy", "EffectiveReceipts.Rules", "EffectiveReceipts.Stages", "ReceiptGeneration.Adapters.P12", "ReceiptGeneration.Bootstrap", "ReceiptGeneration.Congruence", "ReceiptGeneration.Controls.Threats", "ReceiptGeneration.Doctrine", "ReceiptGeneration.Finite", "ReceiptGeneration.Formation", "ReceiptGeneration.Rank.Automaton", "ReceiptGeneration.Rank.Basis", "ReceiptGeneration.Rank.Certificate", "ReceiptGeneration.Rank.ExactPairCount", "ReceiptGeneration.Rank.Instances", "ReceiptGeneration.Rank.LowerBound", "ReceiptGeneration.Rank.ObstructionRows", "ReceiptGeneration.Rank.PairCertificates", "ReceiptGeneration.Rank.StructuralCount", "ReceiptGeneration.Rank.StructuralExclusion", "ReceiptGeneration.Rank.StructuralMinimum", "ReceiptGeneration.Rank.VerifiedCounts", "ReceiptGeneration.Receipts.Core", "ReceiptGeneration.Recognition", "ReceiptGeneration.Roles.NormalForm", "ReceiptGeneration.Roles.Semantics", "ReceiptGeneration.Semantics", "ReceiptGeneration.Witnesses"]

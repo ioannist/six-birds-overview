@@ -1,0 +1,71 @@
+\section{Catalogs of structural laws}
+\label{sec:laws}
+
+The descent test of Section~\ref{sec:setting} and the certificates of Section~\ref{sec:certificates} are general, and much of the theory consists of applying them to particular kinds of data.
+Three catalogs collect the results as reusable laws, each stated with explicit hypotheses, proof and scope; Table~\ref{tab:law-families} shows their shape.
+
+\subsection{Laws of layered description and the limits of closure}
+\label{sec:catalog-iv}
+
+\input{items/tab04_law_families}
+
+Fifty-two structural laws about layers of description form the first catalog~\cite{Z20713186}.
+Most are elementary, and many are the descent test applied to particular data, for instance with the descent test and its two repairs (Theorem~\ref{st:S3}) as the transport law for surjective lenses; the contribution is the catalog itself, uniform statements with explicit hypotheses, proofs and scope, extending the classical criterion for when a partition is compatible with a machine~\cite{stearns1961}.
+The law names, such as Probability, Causality or Entropy, say what kind of data the maps carry; they do not announce new theorems about probability, causality or entropy.
+
+Not every entry is elementary, and a symmetry law shows what the harder ones look like.
+Let an involution $J$, a symmetry applied twice giving the identity, act on a measure space $(X,\mu)$, and let a readout $\psi$ take values in a real Hilbert space carrying a compatible involution, so that $\psi$ splits into a part that is even under the symmetry and a part $\psi_-$ that is odd.\footnote{Precisely, $\psi$ is almost everywhere strongly measurable and $\psi\circ J=J_{\mathrm{iso}}\circ\psi$ for a linear isometric involution $J_{\mathrm{iso}}$ of the Hilbert space; $\psi_-=\tfrac12(\psi-J_{\mathrm{iso}}\psi)$.}
+Roughly, if the size of the odd part can be bounded above by positive operators of arbitrarily small trace, the odd part must vanish.
+Formally, assume $\int\|\psi_-\|^2\,d\mu<\infty$ and let $A=\int\psi_-\psi_-^*\,d\mu$, a positive operator that collects the odd part, and write $B\succeq A$ when $B-A$ is positive, the Loewner order.
+Then positive trace-class operators $B_n\succeq A$ with $\operatorname{tr}B_n\to0$ exist if and only if $\psi_-$ vanishes almost everywhere, and when the zeros of $\psi_-$ agree almost everywhere with the fixed points of $J$, this is equivalent to $\mu$ being concentrated on those fixed points~\cite{Z20713516}.\Lr{}
+The equivalence between small trace bounds and almost-everywhere vanishing also holds in an abstract setting with stated laws for trace, order and integration.\Lr{}
+The theorem turns small bounds into exact confinement, but it does not make confinement easier to prove, since the bounds exist only when confinement holds; it fixes the form in which confinement is to be established~\cite{Z20713186}.
+Whether symmetric structures of a specified kind, observed through an odd readout whose zeros agree almost everywhere with the fixed points, supply such bounds from independent data is an open hypothesis, neither derived nor established for any particular instance by the theory~\cite{Z20713516}.
+It cannot hold for every such ledger: under complex conjugation on a disc centred on the real axis, with Lebesgue measure, a readout that is odd and vanishes exactly on the real axis, the fixed points, vanishes there while the Lebesgue mass remains spread over the disc, so no bounds of arbitrarily small trace exist: symmetry, and a readout that vanishes only on the fixed points, do not by themselves supply the bounds.
+
+The last family marks a boundary that the theory keeps explicit: closure of record is not the same as being realised.
+Think of a carrier $C$ as a collection of facts that a description asserts, of its closure $\mathrm{Cl}(C)$ as everything the declared rules then force, and of $C$ being \emph{realised}, written $\mathcal R(C)$, as a separate judgment that the collection actually obtains, with no closure condition attached.
+A reduct $\rho(C)\subseteq C$ removes part of a carrier, and realisability is \emph{stable under reducts} when every reduct of a realised carrier is realised; this is taken as a premise.
+It is tempting to identify the two, so that a carrier is realised exactly when it is closed: $\mathcal R(C)\Rightarrow C=\mathrm{Cl}(C)$ and $C=\mathrm{Cl}(C)\Rightarrow\mathcal R(C)$.
+
+\begin{proposition}[Closure and realisability come apart~\cite{Z20713186,moore1910}]\label{st:S11}
+\textbf{(i)} On the subsets of $\{d,e,f\}$, let $\mathrm{Cl}(C)=C\cup\{d\}$ if $e\in C$ and $\mathrm{Cl}(C)=C$ otherwise, $\rho(C)=C\setminus\{d\}$, and $\mathcal R(C)$ hold exactly when $C\subseteq\{d,e\}$.
+Then $\mathrm{Cl}$ is a closure operator, that is, extensive, monotone and idempotent, $\mathcal R$ is stable under this reduct, the first implication fails at $\{e\}$, and the second fails at $\{f\}$.\Lf{}
+
+Since $\mathcal R$ is in fact stable under every reduct $\rho(C)\subseteq C$, neither implication follows from the axioms of a closure operator together with stability under reducts.
+
+\textbf{(ii)}\Lf{} For an extensive operator $\mathrm{Cl}$ on the subsets of a set, some realisability predicate stable under every reduct $\rho(C)\subseteq C$ makes both implications fail if and only if $\mathrm{Cl}$ is not the identity.
+\end{proposition}
+
+\noindent For the identity closure every realised carrier is closed, though a closed carrier can still fail to be realised.
+
+\subsection{Laws of self-maintaining systems}
+\label{sec:catalog-v}
+
+Systems that keep themselves going have their own catalog, whose basic notions are the carried record and the lawful repair step~\cite{Z22248766}.
+A system that repairs itself must keep track of what it reads and what it does, so its records have to come from the system's own run.
+A record is \emph{carried} when the system's own run produced it, read from the system's state or from its audited records along an allowed trajectory, rather than being supplied from outside.\footnote{Precisely: the value of a declared coordinate at a state of a declared trajectory that starts legitimately, stays in scope and uses only transitions of positive probability, with its source the committed state or audited cell records, and generated by the system within scope.}
+A repair step is \emph{lawful} when five conditions hold: the system's instrument detects a carried record of a defect; a declared gate permits the repair; the move is admissible and its cost is entered in the system's carried ledger; the dynamics allow the transition; and the instrument re-audits the resulting state and produces a carried audit record.\footnote{Detection, permission and admissibility are all checked at the starting state, for the move that the repair generator produces from that defect.}
+A lawful step is a lawful transition with linked records, not yet maintenance, which needs further certificates of recurrence and of reduced obstruction.
+In a two-state example, a device whose dynamics allow moves only into state $1$, the trajectory moves from $0$ to $1$ and stays there, and the step $0\to1$ is a lawful repair step whose reinstatement record is linked to the history of the episode that prompted it.\Lf{}\footnote{In the device's declared history, the defect, move and re-audit entries are carried and attached to one episode dated at the reinstatement.}
+
+Repair can also be passed from one system to another.
+Let each system face challenges in several contexts and measure, in each context, how much difficulty remains by a natural number, its obstruction, and let a paid interface map the sender's states and contexts to the receiver's, preserving the roles of states and the classes of challenges, at a positive integer payment.
+If every repair by the sender becomes a repair by the receiver in the mapped context that strictly lowers the receiver's obstruction there, then such transports compose, with payments adding, and a chain of $k$ repairs in one context of the sender lowers the receiver's obstruction in the mapped context by at least $k$, so no such chain is longer than the obstruction it starts from.\Lf{}
+
+The systems need not be finite: in a clocked device on the natural numbers, a lawful repair at each odd time installs a strict refinement, giving infinitely many strict self-extensions.\Lf{}
+Of the sixteen entries, seven are certificate specifications, in which a complete certificate yields the stated classification and supplying it for a real system remains open (Table~\ref{tab:law-families}).
+
+
+\subsection{Dynamical laws as certificates}
+\label{sec:catalog-vi}
+
+Dynamical laws form a third catalog, stated under one rule: when an auxiliary object, such as the $2$-adic integers, an ordinal or a potential, settles a question about a run, what may be concluded about the system is a certificate in its own terms, such as an integer inequality or the fact that a run has stopped, and the auxiliary object is never treated as a state~\cite{Z22254288}.
+
+One template, that every nonterminal point eventually earns a certificate of descent, contains a proved result about a famous map, which applies the split pairs of Section~\ref{sec:setting}.
+For a positive odd number $n$, the Collatz step divides $3n+1$ by $2^{v}$, where the division exponent $v$ is the largest integer for which $2^{v}$ divides $3n+1$~\cite{lagarias1985}.
+For every $m\ge1$ an explicit construction gives two numbers, congruent modulo $2^m$, whose division exponents are at least $m+1$ and exactly $m$.\Lf{}
+Both are positive and odd, and for $m=1$ they are $1$ and $3$.
+So for no $m$ is the division exponent of an odd number a function of its residue modulo $2^m$, and no lens that reads a fixed number of low binary digits determines the next division exponent.
+This rules out prediction from any fixed residue depth, and it says nothing about whether every run reaches $1$.
+Four entries of this catalog are templates: conditional laws that yield a certificate once an open hypothesis is supplied, without establishing that hypothesis.

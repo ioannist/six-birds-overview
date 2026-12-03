@@ -1,0 +1,100 @@
+\section{The six birds}
+\label{sec:birds}
+
+Six roles recur whenever a layer is put to the test: P1 Descent, P2 Representability, P3 Route mismatch, P4 Staging, P5 Packaging and P6 Audit~\cite{QQ3B83U.2}.
+Each asks one question of a layer and comes with a \emph{defect}, a set or quantity that vanishes exactly when the layer passes (Table~\ref{tab:birds}).
+
+\input{items/tab01_birds}
+
+The running example already shows four of them: Section~\ref{sec:setting} exhibited P1, P5 and P6, and Figure~\ref{fig:layer} shows P2~\cite{QCHDIOH}.
+Figure~\ref{fig:examples}(a)--(b) gives small examples of P3 and P4~\cite{QPMZLHG,QZE998X}.
+Audit is the role that keeps the others honest.
+An audit may have an accounting side, a record side, or both.
+The accounting side is a quantity that must not rise under the declared admissible coarsenings; the record side lists the replayable checks, thresholds and sources a claim must pass; a trace without a replay or a check certifies nothing~\cite{Q3IME5S}.
+
+\subsection{Where the six come from}
+\label{sec:derivation}
+
+Under limited observation and the bounded refinement below, the roles have canonical instances.\footnote{Earlier work organized the roles around operations, such as operator rewrite and holonomy; Table~\ref{tab:concordance} in Appendix~\ref{app:map} lists the earlier labels~\cite{Z18365948,Z19672277}.}
+
+\begin{construction}[Self-generated primitives~\cite{Z18365948}]\label{st:S4}
+Let $X$ be a process soup (a set with a partially defined associative composition, with identities where relevant), observed through an interface that leaves some processes indistinguishable, and let $(\sim_j)_{j\ge0}$ be a family of progressively finer partitions ($x\sim_{j+1}y\Rightarrow x\sim_j y$) with a bounded interface, $|X/{\sim_j}|\le C_0(j+1)$ for some $C_0\ge1$ and all $j$.
+Write $\Pi_j\colon X\to X/{\sim_j}$.
+Then canonical instances arise by construction:
+\begin{itemize}\setlength\itemsep{0pt}
+\item \textbf{P5}: the map $\Pi_j$, with the saturation $\mathrm{cl}_j(S)=\Pi_j^{-1}(\Pi_j(S))$ for $S\subseteq X$;
+\item \textbf{P6}: the refinement preorder and monotone audits such as $j\mapsto|X/{\sim_j}|$, an order of information and feasibility;
+\item \textbf{P4}: the stage index $j$, nontrivial when $\sim_{j+1}\subsetneq\sim_j$ for some $j$;
+\item \textbf{P2}: the macrostates representable as images under $\Pi_j$.
+\end{itemize}
+\textbf{P1} and \textbf{P3} enter as conditions to be tested on the quotients: for $F\colon X\to X$, the map $F^\sharp([x])=[F(x)]$ is well defined on $X/{\sim_j}$ if and only if $x\sim_j x'\Rightarrow F(x)\sim_j F(x')$; and given two admissible composite processes with the same endpoints, their discrepancy is a route-mismatch diagnostic, measurable in operator norm when the processes are bounded linear maps between normed spaces.
+\end{construction}
+
+\noindent The bounded interface, which keeps the number of distinguishable classes growing at most linearly with resolution, is a modelling assumption rather than a consequence of refinement, and the construction is a template rather than a derivation for a specific system~\cite{Z18365948}.
+Neither the audit order nor a route mismatch is by itself an arrow of time; directionality needs its own certificate (Section~\ref{sec:certificates}).
+The construction explains where the roles come from, not how many there must be, because counting refinements is not counting roles: a cyclic group of $N$ processes, observed through a single class at every stage, satisfies the hypotheses, and when $N$ is a product of $k$ distinct primes its compatible quotients, one for each subgroup, give $k$ successive irreducible refinements; since $k$ is arbitrary, counting refinement steps gives no lower bound on the number of kinds of operation, and the six count kinds~\cite{Z19672277}.
+
+\subsection{What ``six'' means}
+\label{sec:exact-six}
+
+The number six is not derived: the roles are definitional slots, and nothing here claims six roles for all of emergence~\cite{Z19672277}.
+What can be proved is a scoped statement: for a suitably presented description, the six roles together with a fixed list of bookkeeping labels account for every feature, so that no seventh role is ever needed.
+To make this precise, represent a system by a finite \emph{audited description}: its states, maps, tests and claims as typed records of declared kinds, closed under their own references, with an honest audit of every claim (an honest audit may leave a claim uncertified); whenever the description lists which candidates satisfy a test, it lists exactly those that do.
+
+A \emph{decomposition record} accounts for the features of such a description through six channels, one per role.
+Each channel receives one of five statuses (active, collapsed, below threshold, out of scope or absent) by a fixed priority rule, and an active channel must carry the evidence its role requires together with an honest audit of its witness.
+Every feature that no channel accounts for receives a \emph{licensed label}.
+Most licensed labels are \emph{ordinary}: a presentation variant of something already classified, bookkeeping, structure outside the description's domain, and so on, each with a checkable criterion fixed in advance.
+The remaining labels mark a feature as an unresolved candidate for a seventh role, or as one that passes a screen for genuinely new roles.
+A record is \emph{well-formed} when it meets all of these requirements; the theorem below says that, in the scoped class, the non-ordinary labels are never needed.
+
+A description is \emph{recognized} when each relevant feature meets at least one of the stated recognition criteria in that description: roughly, each feature is witness or seed data, a structural or bookkeeping annotation, role-neutral data, a checked change of presentation or level, or structure outside the description's domain. The exact criteria, and the screen, are given in the supplement.
+How a description is presented matters: in one example, transition weights stored as the rows of a stochastic matrix are recognized, while the same normalization written there as an explicit extra assertion is not, and the six-channel classification fails for that description~\cite{Z19672277}.\footnote{Recognition can be hard to check. In a particular encoding of first-order sentences, recognition asks whether the sentence has both a true and a false expansion, that is, an interpretation of its additional symbols making it true and one making it false. This is NEXPTIME-complete for relational two-variable sentences with the signature part of the input, and undecidable for equality-free three-variable sentences already over one fixed binary relation~\cite{Z19672277,gradel1997,nakamura2019,nakamura2026}.}
+
+Probability, for instance, need not be a seventh role: a transition record with a certified row law can be classified under the staging role, and qualifying records of uncertainty under the audit role, although neither alone makes its role active.\footnote{The transition record may carry only the assertions that the staging criterion allows.}
+
+\begin{theorem}[Scoped exact-six~\cite{Z19672277}]\label{st:S5}
+Let $D$ be a recognized audited description.
+\textbf{(a)} $D$ has a well-formed decomposition record, and every well-formed record of $D$ has exactly six channels, one for each of P1--P6, each carrying exactly one status, with every active channel carrying its required evidence and an honest audit of its witness.
+\textbf{(b)} In every well-formed record of $D$, every feature that no channel accounts for receives an ordinary label; and across the whole description no feature is an unresolved candidate for a seventh role or passes the screen for new roles.\footnote{Precisely, every label licensed for a kind residual or a bookkeeping annotation lies among the ordinary labels, and every element of the record's residual set is classified as ordinary; the clause certifies the form in which each feature is recorded, not that its content concerns the role whose witness it carries~\cite{Z19672277}.}
+\textbf{(c)} For every audited description $D'$, recognized or not, and relative to every well-formed record of $D'$, each kind residual that takes one of the specified forms of probability, causality or agency, the three obvious threats to the count, is licensed for at least one ordinary label and for neither label of a seventh role.
+\textbf{(d)} For each role there is a recognized description in which that role is active in every well-formed record.
+\end{theorem}
+
+\noindent The theorem should be read in proportion: parts~(a) and~(b) guarantee that every feature fits the six-channel schema with its labels, not that every phenomenon reduces in substance to the six roles, and part~(d) realizes each role separately rather than all six in one description (Section~\ref{sec:five} gives a single description that realizes all six, though it is not known to be recognized).
+
+Requests generated independently of the framework, each a typed demand with stated conditions for meeting or refuting it, can be written in terms of the six roles without loss: each in-scope request has an encoding that decodes back to it exactly,\footnote{In a finite setting, for every in-scope request generated by a fixed grammar; the encoding also preserves the request's declared recognition content and the behavior of every allowed constructor.} so it is an encoding rather than a reduction~\cite{Z23097927}.
+Genuine reductions, by contrast, are made case by case: a permutation of four points that preserves an energy function, for example, reduces to descent through the energy quotient.\footnote{A second example, two idempotent maps on four points, also reduces, in a way that keeps all nine transformations they generate, including a group of order two.}
+Outside recognized descriptions the six are best read as a vocabulary of contrasts, neither mutually exclusive nor exhaustive~\cite{QQ3B83U.2}.
+
+\subsection{Six effects, five generators}
+\label{sec:five}
+
+The six roles can also be seen together in one concrete system~\cite{Z19672277}.
+Take a Markov chain observed by an experimenter who reads its state through probes, compares sequences of observations, learns hidden information only through disclosures scheduled at successive stages, and publishes measurements.
+Its record can be revised in six distinguishable ways: rewriting the law locally, gating which transitions are possible, licensing a comparison, disclosing hidden information early, disclosing it at the end of a run, and publishing a measurement.
+Take a specified Markov chain with two disclosure grades, and the designated initial and final configurations of the instrument.
+For every positive rational bound on how much each local revision may change the transition probabilities, legal sequences of revisions connect those two configurations, and every such sequence uses all six kinds of revision.\Lr{}
+Yet five commands generate them: in the declared command language, a single disclosure command indexed by grade supplies both disclosure actions with the same legal revisions.
+A single audited description of this system has an active channel for each of the six roles, each witnessed by the measured change of one kind of revision, in the order listed, from P1 for the local rewrite to P6 for publication.
+Whether that description is recognized is open, so applying Theorem~\ref{st:S5} to it would require a recognition proof.
+So the count of six survives a concrete test, and the gap between six effects and five generators shows that how roles are counted depends on what is being counted.
+
+\subsection{Roles in use}
+\label{sec:roles-in-use}
+
+The labels name roles, not elements of an algebra: no operation on P1--P6 determines how two roles interact in a given system, and one construction may involve several roles~\cite{QQ3B83U.2}.
+Indeed, knowing which two roles meet does not determine the outcome.
+Record each interaction under an ordered pair of roles, the first using evidence supplied by the second, and give it a status.
+An interaction can act, when its evidence and update are present and its checks pass; be blocked, when a required link or audit is missing or fails; or be absent, when its evidence or update is recorded as missing under a sound audit.\footnote{The status is set by the first applicable rule in a fixed order. For example, the interaction \emph{acts} when its evidence and its update are both present, every check passes and no earlier rule applies; it is \emph{blocked} when, for instance, a required link is missing or too weak or an audit is missing or failed; and it is \emph{absent} when its evidence or its update is recorded as not there, with an audit that is neither missing nor failed.}
+For the pair (P6, P3) one interaction acts and another is blocked, and for every ordered pair of roles, including a role paired with itself, two interactions of that pair can carry different statuses, one absent and one blocked~\cite{Z20124594}.
+
+In applications the roles become measured switches.
+When a layer first forms, it can be classified by three of the roles~\cite{Z19047664}: packaging, drive (an audit of time-reversal asymmetry in the stationary dynamics) and staging, each a thresholded switch with an explicit ``unknown'' state.
+To watch a layer form, write the chain as a transition matrix $P$ acting on row vectors, the lens as the zero--one matrix $C$ sending each state to its class, and the lift as a stochastic matrix $U$ back to the states; the chain is then mixed with its own package-and-redistribute matrix, $P_\lambda=(1-\lambda)P+\lambda\,CU$, so that the closure strength $\lambda$ switches packaging on gradually.
+Packaging has two gauges: the closure error, the idempotence defect of Section~\ref{sec:saturation} for the observed map $E=P_\lambda^{\tau}CU$ at timescale $\tau$, and an objecthood score measuring how well the macrostates retain themselves.
+A gauge's boundary estimates the closure strength at which it first reaches its target on the sampled grid, when it does, and staging asks whether these boundaries move when the observation timescale doubles.\footnote{A boundary is interpolated between the last grid point that misses the target and the first that meets it, and is recorded as left-censored when the first grid point already meets it. Staging is on when a boundary appears or disappears, or when both boundaries shift by at least $0.15$ in $\lambda$. The exact certificates cover ten declared combinations of class and system size, under a hand-chosen two-block lens with a uniform lift.}
+
+Requiring packaging and definite values of the other two switches leaves four canonical classes, driven or undriven and staged or unstaged, each realized by an explicit model whose class is certified exactly; systems in an ``unknown'' band fall outside them, so the classes are not exhaustive.
+For one undriven staged family the classification holds at every admissible size, because the chain lumps exactly onto a four-state chain that does not depend on size~\cite{burke1958}.
+Staging depends on the lens: its labels were lost under two automatic lenses, one built from spectral sign patterns and one from diffusion quantiles.
