@@ -1741,7 +1741,18 @@
     "LessMore.lawDescends_iff_noSplitPair": [
       "Classical.choice"
     ],
+    "LessMore.noSplitPair_iff_obstructionEmpty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LessMore.source_repair_lawful": [
+      "Classical.choice"
+    ],
     "LessMore.source_repair_minimal": [
+      "Classical.choice"
+    ],
+    "LessMore.source_repair_retains": [
       "Classical.choice"
     ],
     "LessMore.source_repair_split_iff_hasSplitPair": [],
@@ -1749,11 +1760,16 @@
     "LessMore.target_repair_factor_unique": [
       "Quot.sound"
     ],
+    "LessMore.target_repair_lawful": [
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "LessMore.target_repair_minimal": [],
     "LessMore.target_repair_rel_eq_of_noSplitPair": [],
     "LessMore.target_repair_strict_of_split": [
       "Quot.sound"
-    ]
+    ],
+    "LessMore.target_repair_universal": []
   },
   "z23097931-76b54ff6": {
     "C2.Closure.StoredCertificate.C2_T6_stored_certificate_counts": [

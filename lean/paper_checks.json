@@ -1,0 +1,4704 @@
+{
+ "schema": 3,
+ "note": "Generated from the annotated manuscript by the maintainers; the public sources have the annotations stripped.",
+ "sets": {
+  "theorems": {
+   "description": "Lean declarations linked to clauses of the numbered statements S1-S15. Statements or clauses without a Lean link rest on written proofs.",
+   "claims": [
+    "fi-splitting",
+    "fiii-drive",
+    "fiii-saturation",
+    "fiii-strict-extension",
+    "fiv-cer-converse",
+    "fiv-cer-direct",
+    "fviii-descent",
+    "fviii-product",
+    "fviii-repairs",
+    "lev-ladder",
+    "lev-soundness",
+    "ng-bounded-interface",
+    "ng-contraction",
+    "ng-dpi",
+    "ng-idempotence",
+    "verified-x-law",
+    "verified-xiv-identify",
+    "verified-xiv-transport",
+    "wmew-root",
+    "wmew-root-degree"
+   ]
+  },
+  "paper": {
+   "description": "Lean declarations behind every result the article marks as checked in Lean († as stated, ‡ in a restricted form), plus the numbered-statement links.",
+   "claims": [
+    "adequacy-measurement-capacity",
+    "adequacy-residual",
+    "adequacy-residual-capacity",
+    "aor-adjunction-laws",
+    "aor-budget",
+    "aor-gluing",
+    "aor-reflection",
+    "become-dynamics",
+    "born-carrier",
+    "born-census-maximum",
+    "born-census-probability",
+    "born-census-state",
+    "born-trace",
+    "cast-kl-bridge",
+    "chair-assembly",
+    "chair-atlas",
+    "chair-hierarchy",
+    "chair-homochiral",
+    "chart-stage-iteration",
+    "cosmo-adequacy",
+    "cosmo-allocation-shift",
+    "cosmo-price",
+    "dark-energy-descent",
+    "fi-splitting",
+    "fii-six-edits",
+    "fiii-downward-converse",
+    "fiii-drive",
+    "fiii-noncommuting-completions",
+    "fiii-saturation",
+    "fiii-strict-extension",
+    "fiv-cer-converse",
+    "fiv-cer-direct",
+    "fiv-duality-fixity",
+    "fiv-f53-retained",
+    "fiv-surjective-descent",
+    "flatten-confluence-why",
+    "flatten-normal-forms",
+    "fv-e1-clock",
+    "fv-e13-transport",
+    "fv-e3",
+    "fvi-collatz-split",
+    "fvii-admission",
+    "fvii-admission-local",
+    "fvii-disabling",
+    "fvii-disabling-terminals",
+    "fvii-strict-join",
+    "fviii-autonomy-core",
+    "fviii-descent",
+    "fviii-exchange",
+    "fviii-least-coarsening",
+    "fviii-product",
+    "fviii-repairs",
+    "fviii-tower",
+    "holonomy-loop-action",
+    "holonomy-loop-witness",
+    "holonomy-predictive-transport",
+    "holonomy-transport",
+    "holonomy-witness",
+    "incompleteness-switch-ledger",
+    "incompleteness-switch-sharpness",
+    "lay-affinity-walk",
+    "lay-compilation",
+    "lay-compilation-obstructions",
+    "lay-protocol",
+    "lay-protocol-strictness",
+    "lev-accounting",
+    "lev-accounting-composition",
+    "lev-board",
+    "lev-composition",
+    "lev-controls",
+    "lev-ladder",
+    "lev-soundness",
+    "needle-dictionary-repair",
+    "neutrino-allocation",
+    "ng-affinity",
+    "ng-bounded-interface",
+    "ng-contraction",
+    "ng-deficit",
+    "ng-dpi",
+    "ng-forest",
+    "ng-idempotence",
+    "ng-protocol",
+    "notch-holonomy",
+    "plot-learned-obstruction",
+    "protocol-canonical-reversibility",
+    "protocol-noncommuting",
+    "protocol-noncommuting-epr",
+    "protocol-path-rate",
+    "protocol-path-rate-consequences",
+    "protocol-random-scan",
+    "protocol-strobe-support",
+    "quantum-pinching",
+    "sdtc-membrane",
+    "spend-gibbs-duality",
+    "spt-cellwise-defect",
+    "spt-persistence",
+    "spt-static",
+    "verified-i",
+    "verified-i-capitalization",
+    "verified-i-single-defects",
+    "verified-ii-generation",
+    "verified-ii-taxonomy",
+    "verified-ii-universality",
+    "verified-iii",
+    "verified-iii-support",
+    "verified-iv",
+    "verified-iv-equality",
+    "verified-iv-representative",
+    "verified-iv-squared-necessity",
+    "verified-v",
+    "verified-vi-front-calculus",
+    "verified-vi-quote-incomparability",
+    "verified-vii-descent",
+    "verified-vii-nonidentifiability",
+    "verified-vii-realization",
+    "verified-viii-cycle",
+    "verified-viii-cycle-charge",
+    "verified-viii-enablement",
+    "verified-viii-growth",
+    "verified-viii-host-prefixes",
+    "verified-x-admitted-dynamics",
+    "verified-x-law",
+    "verified-xi-core",
+    "verified-xi-empty",
+    "verified-xi-realized-siphons",
+    "verified-xi-siphon",
+    "verified-xi-transversal",
+    "verified-xii-access",
+    "verified-xiii-ledger",
+    "verified-xiv-identify",
+    "verified-xiv-transport",
+    "verified-xvi-attainment",
+    "verified-xvi-retention",
+    "wake-clock",
+    "wmew-essential",
+    "wmew-four-certificates",
+    "wmew-license",
+    "wmew-permission",
+    "wmew-root",
+    "wmew-root-degree",
+    "wmew-root-hypotheses",
+    "xor-cnot-core",
+    "zfc-hf-closure",
+    "zfc-idempotence",
+    "zfc-quotient"
+   ]
+  }
+ },
+ "statements": {
+  "S1": {
+   "kind": "proposition",
+   "file": "sec03_setting.tex",
+   "line": 25,
+   "title": "Objects of an exact packaging",
+   "claims": [
+    "fi-splitting"
+   ],
+   "number": "3.2"
+  },
+  "S2": {
+   "kind": "proposition",
+   "file": "sec03_setting.tex",
+   "line": 54,
+   "title": "Saturation",
+   "claims": [
+    "ng-idempotence",
+    "fiii-saturation"
+   ],
+   "number": "3.3"
+  },
+  "S3": {
+   "kind": "theorem",
+   "file": "sec03_setting.tex",
+   "line": 75,
+   "title": "The descent test and its two repairs",
+   "claims": [
+    "fviii-descent",
+    "fviii-repairs"
+   ],
+   "number": "3.5"
+  },
+  "S4": {
+   "kind": "construction",
+   "file": "sec04_birds.tex",
+   "line": 20,
+   "title": "Self-generated primitives",
+   "claims": [],
+   "number": "4.1"
+  },
+  "S5": {
+   "kind": "theorem",
+   "file": "sec04_birds.tex",
+   "line": 56,
+   "title": "Scoped exact-six",
+   "claims": [],
+   "number": "4.2"
+  },
+  "S7": {
+   "kind": "proposition",
+   "file": "sec05_certificates.tex",
+   "line": 19,
+   "title": "Contractive objecthood",
+   "claims": [
+    "ng-contraction"
+   ],
+   "number": "5.1"
+  },
+  "S8": {
+   "kind": "theorem",
+   "file": "sec05_certificates.tex",
+   "line": 44,
+   "title": "Strict extension and the bounded interface",
+   "claims": [
+    "fiii-strict-extension",
+    "ng-bounded-interface"
+   ],
+   "number": "5.2"
+  },
+  "S9": {
+   "kind": "theorem",
+   "file": "sec05_certificates.tex",
+   "line": 66,
+   "title": "Directionality",
+   "claims": [
+    "ng-dpi",
+    "fiii-drive"
+   ],
+   "number": "5.3"
+  },
+  "S10": {
+   "kind": "proposition",
+   "file": "sec06_interaction.tex",
+   "line": 48,
+   "title": "Sharp product law",
+   "claims": [
+    "fviii-product"
+   ],
+   "number": "6.1"
+  },
+  "S11": {
+   "kind": "proposition",
+   "file": "sec07_laws.tex",
+   "line": 31,
+   "title": "Closure and realisability come apart",
+   "claims": [
+    "fiv-cer-direct",
+    "fiv-cer-converse"
+   ],
+   "number": "7.1"
+  },
+  "S12": {
+   "kind": "proposition",
+   "file": "sec08_verified.tex",
+   "line": 78,
+   "title": "Whole laws",
+   "claims": [
+    "verified-x-law"
+   ],
+   "number": "8.1"
+  },
+  "S13": {
+   "kind": "proposition",
+   "file": "sec08_verified.tex",
+   "line": 103,
+   "title": "Public identifiability",
+   "claims": [
+    "verified-xiv-identify",
+    "verified-xiv-transport"
+   ],
+   "number": "8.2"
+  },
+  "S14": {
+   "kind": "theorem",
+   "file": "sec09_proofs.tex",
+   "line": 23,
+   "title": "Saturation forces non-descent",
+   "claims": [
+    "wmew-root",
+    "wmew-root-degree"
+   ],
+   "number": "9.1"
+  },
+  "S15": {
+   "kind": "theorem",
+   "file": "sec09_proofs.tex",
+   "line": 44,
+   "title": "Ladder soundness",
+   "claims": [
+    "lev-soundness",
+    "lev-ladder"
+   ],
+   "number": "9.2"
+  }
+ },
+ "marks": [
+  {
+   "file": "sec01_intro.tex",
+   "line": 25,
+   "location": "§1",
+   "grade": "†",
+   "text": "… the same deterministic lens at every time cannot increase path-reversal asymmetry, the difference between the law of the paths and the law of their reversals.",
+   "claims": [
+    "ng-dpi"
+   ]
+  },
+  {
+   "file": "sec01_intro.tex",
+   "line": 39,
+   "location": "§1.1",
+   "grade": "†",
+   "text": "…ed: in the registered construction, the admitted contacts between parents, with translations halved, are exactly the contacts between tiles, $44$ on each side.",
+   "claims": [
+    "chair-atlas"
+   ]
+  },
+  {
+   "file": "sec02_related.tex",
+   "line": 36,
+   "location": "§2.3",
+   "grade": "†",
+   "text": "On finite Markov paths, applying the same deterministic lens at every time cannot increase path-reversal asymmetry.",
+   "claims": [
+    "ng-dpi"
+   ]
+  },
+  {
+   "file": "sec02_related.tex",
+   "line": 46,
+   "location": "§2.4",
+   "grade": "†",
+   "text": "A split pair shows that the update followed by its readout does not factor through the lens, so adding that composite to the lens refines it strictly.",
+   "claims": [
+    "fiii-strict-extension",
+    "fviii-repairs",
+    "ng-dpi"
+   ]
+  },
+  {
+   "file": "sec02_related.tex",
+   "line": 47,
+   "location": "§2.4",
+   "grade": "†",
+   "text": "In general, a new readout strictly extends an old one exactly when it fails to factor through it, that is, when it separates two states the old one identifies.",
+   "claims": [
+    "fiii-strict-extension",
+    "fviii-repairs",
+    "ng-dpi"
+   ]
+  },
+  {
+   "file": "sec03_setting.tex",
+   "line": 27,
+   "location": "§3.1",
+   "grade": "†",
+   "text": "Then $E_{\\mathrm{Fix}}\\circ\\iota=\\mathrm{id}_{\\mathrm{Fix}(E)}$ and $\\iota\\circ E_{\\mathrm{Fix}}=E$",
+   "claims": [
+    "fi-splitting"
+   ]
+  },
+  {
+   "file": "sec03_setting.tex",
+   "line": 54,
+   "location": "§3.2",
+   "grade": "†",
+   "text": "\\begin{proposition}[Saturation]",
+   "claims": [
+    "ng-idempotence",
+    "fiii-saturation"
+   ],
+   "statement": "S2"
+  },
+  {
+   "file": "sec03_setting.tex",
+   "line": 78,
+   "location": "§3.3",
+   "grade": "†",
+   "text": "(i)",
+   "claims": [
+    "fviii-descent"
+   ]
+  },
+  {
+   "file": "sec03_setting.tex",
+   "line": 80,
+   "location": "§3.3",
+   "grade": "†",
+   "text": "(ii)",
+   "claims": [
+    "fviii-repairs"
+   ]
+  },
+  {
+   "file": "sec03_setting.tex",
+   "line": 82,
+   "location": "§3.3",
+   "grade": "†",
+   "text": "(iii)",
+   "claims": [
+    "fviii-repairs"
+   ]
+  },
+  {
+   "file": "sec03_setting.tex",
+   "line": 138,
+   "location": "§3.4",
+   "grade": "†",
+   "text": "\\begin{proposition}[When witnesses exist]",
+   "claims": [
+    "holonomy-witness"
+   ]
+  },
+  {
+   "file": "sec04_birds.tex",
+   "line": 77,
+   "location": "§4.3",
+   "grade": "‡",
+   "text": "…may change the transition probabilities, legal sequences of revisions connect those two configurations, and every such sequence uses all six kinds of revision.",
+   "claims": [
+    "fii-six-edits"
+   ]
+  },
+  {
+   "file": "sec05_certificates.tex",
+   "line": 8,
+   "location": "§5",
+   "grade": "‡",
+   "text": "…\\mapsto0$, $3\\mapsto1$ does not descend through the lens $\\{0,1\\}\\mid\\{2\\}\\mid\\{3\\}$ but descends through the coarser $\\{0,1\\}\\mid\\{2,3\\}$ as a two-state swap.",
+   "claims": [
+    "fviii-autonomy-core"
+   ]
+  },
+  {
+   "file": "sec05_certificates.tex",
+   "line": 19,
+   "location": "§5.1",
+   "grade": "†",
+   "text": "\\begin{proposition}[Contractive objecthood]",
+   "claims": [
+    "ng-contraction"
+   ],
+   "statement": "S7"
+  },
+  {
+   "file": "sec05_certificates.tex",
+   "line": 34,
+   "location": "§5.1",
+   "grade": "†",
+   "text": "…xtreme stationary laws, has radius zero under unrestricted perturbation, since mixing in a small amount of a full-support reset leaves a unique stationary law;",
+   "claims": [
+    "verified-iii"
+   ]
+  },
+  {
+   "file": "sec05_certificates.tex",
+   "line": 35,
+   "location": "§5.1",
+   "grade": "†",
+   "text": "yet it survives every perturbation that keeps the positive-support graph, because such perturbations keep the closed communication classes,",
+   "claims": [
+    "verified-iii-support"
+   ]
+  },
+  {
+   "file": "sec05_certificates.tex",
+   "line": 45,
+   "location": "§5.2",
+   "grade": "†",
+   "text": "(a)",
+   "claims": [
+    "fiii-strict-extension"
+   ]
+  },
+  {
+   "file": "sec05_certificates.tex",
+   "line": 46,
+   "location": "§5.2",
+   "grade": "†",
+   "text": "(b)",
+   "claims": [
+    "ng-bounded-interface"
+   ]
+  },
+  {
+   "file": "sec05_certificates.tex",
+   "line": 53,
+   "location": "§5.2",
+   "grade": "†",
+   "text": "…vable is strictly new relative to two parent lenses taken together exactly when a single pair of states agrees on both parents and disagrees on the observable,",
+   "claims": [
+    "fvii-strict-join"
+   ]
+  },
+  {
+   "file": "sec05_certificates.tex",
+   "line": 67,
+   "location": "§5.3",
+   "grade": "†",
+   "text": "(a)",
+   "claims": [
+    "ng-dpi"
+   ]
+  },
+  {
+   "file": "sec05_certificates.tex",
+   "line": 71,
+   "location": "§5.3",
+   "grade": "‡",
+   "text": "…c edge function $a$ on it (a 1-cochain), there is no potential $\\phi$ with $a(x,y)=\\phi(y)-\\phi(x)$ if and only if the sum of $a$ around some cycle is nonzero.",
+   "claims": [
+    "fiii-drive"
+   ]
+  },
+  {
+   "file": "sec05_certificates.tex",
+   "line": 79,
+   "location": "§5.3",
+   "grade": "†",
+   "text": "At a stationary start the two coincide, and the arrow grows exactly as $T$ times its rate, in $[0,\\infty]$ with $0\\cdot\\infty=0$.",
+   "claims": [
+    "protocol-path-rate",
+    "protocol-path-rate-consequences"
+   ]
+  },
+  {
+   "file": "sec05_certificates.tex",
+   "line": 83,
+   "location": "§5.3",
+   "grade": "†",
+   "text": "…adient field sums to zero around every closed walk, so a nonzero cycle affinity needs both a cycle in the support and a log-ratio field that is not a gradient.",
+   "claims": [
+    "ng-affinity",
+    "ng-forest"
+   ]
+  },
+  {
+   "file": "sec05_certificates.tex",
+   "line": 85,
+   "location": "§5.3",
+   "grade": "†",
+   "text": "…row requires a nonzero cycle affinity, and with a positive stationary law the arrow vanishes at every horizon exactly when every closed walk has zero affinity.",
+   "claims": [
+    "lay-affinity-walk"
+   ]
+  },
+  {
+   "file": "items/tab03_no_go.tex",
+   "line": 11,
+   "location": "Table 2",
+   "grade": "†",
+   "text": "… initial law: $\\mathrm{Arr}_T(\\mu,P;q)\\le\\mathrm{Arr}_T(\\mu,P)$ — an observed arrow needs a microscopic one: a drive, or an initial law out of detailed balance",
+   "claims": [
+    "ng-dpi"
+   ]
+  },
+  {
+   "file": "items/tab03_no_go.tex",
+   "line": 13,
+   "location": "Table 2",
+   "grade": "†",
+   "text": "… on the pair, not on $P$ alone): zero arrow under every lens — a drive, or an initial law out of detailed balance; hidden protocol coordinates do not supply it",
+   "claims": [
+    "ng-protocol"
+   ]
+  },
+  {
+   "file": "items/tab03_no_go.tex",
+   "line": 15,
+   "location": "Table 2",
+   "grade": "†",
+   "text": "…actness — cycle affinity of an antisymmetric edge field — the support graph is a forest, finite or not: every such field is a gradient — a cycle in the support",
+   "claims": [
+    "ng-affinity",
+    "ng-forest"
+   ]
+  },
+  {
+   "file": "items/tab03_no_go.tex",
+   "line": 17,
+   "location": "Table 2",
+   "grade": "†",
+   "text": "Gradient fields — cycle affinity — the log-ratio field is a gradient: it sums to zero around every closed walk — a log-ratio field that is not a gradient",
+   "claims": [
+    "ng-affinity",
+    "ng-forest"
+   ]
+  },
+  {
+   "file": "items/tab03_no_go.tex",
+   "line": 19,
+   "location": "Table 2",
+   "grade": "‡",
+   "text": "…en positive-mass states in each fibre have the same distribution over classes at lag $\\tau$ — an exact one-lag macro law needs that agreement within each fibre",
+   "claims": [
+    "ng-deficit"
+   ]
+  },
+  {
+   "file": "items/tab03_no_go.tex",
+   "line": 21,
+   "location": "Table 2",
+   "grade": "†",
+   "text": "…(P)<1$: any two $\\varepsilon$-stable laws lie within $2\\varepsilon/(1-\\lambda(P))$, and at most one law is stationary — two stationary laws need $\\lambda(P)=1$",
+   "claims": [
+    "ng-contraction"
+   ]
+  },
+  {
+   "file": "items/tab03_no_go.tex",
+   "line": 23,
+   "location": "Table 2",
+   "grade": "†",
+   "text": "… — iterating a packaging — $e\\circ e=e$: then $e^n=e$ for every $n\\ge1$ — an unbounded ladder needs a packaging that is not idempotent, or a changing interface",
+   "claims": [
+    "ng-idempotence"
+   ]
+  },
+  {
+   "file": "items/tab03_no_go.tex",
+   "line": 25,
+   "location": "Table 2",
+   "grade": "†",
+   "text": "…(q)|=2^{|\\operatorname{im}q|}$, and no infinite sequence of distinct representable predicates — along successive refinements, $|\\operatorname{im}q_n|\\to\\infty$",
+   "claims": [
+    "ng-bounded-interface"
+   ]
+  },
+  {
+   "file": "sec05_certificates.tex",
+   "line": 93,
+   "location": "§5.4",
+   "grade": "†",
+   "text": "…invariant and every lens shows zero arrow at every horizon, even for laws with zeros; the hypothesis concerns the pair of law and kernel, not the kernel alone.",
+   "claims": [
+    "ng-protocol"
+   ]
+  },
+  {
+   "file": "sec05_certificates.tex",
+   "line": 99,
+   "location": "§5.4",
+   "grade": "†",
+   "text": "…lance with the product law $\\pi\\otimes s$; started there, it has no entropy production, and every observation through a fixed lens at each time shows no arrow.",
+   "claims": [
+    "protocol-random-scan"
+   ]
+  },
+  {
+   "file": "sec05_certificates.tex",
+   "line": 101,
+   "location": "§5.4",
+   "grade": "†",
+   "text": "For example, take two explicit three-state phase kernels, both reversible for the uniform law. They do not commute.",
+   "claims": [
+    "protocol-canonical-reversibility",
+    "protocol-noncommuting"
+   ]
+  },
+  {
+   "file": "sec05_certificates.tex",
+   "line": 102,
+   "location": "§5.4",
+   "grade": "†",
+   "text": "…ing them in turn and observing every second step, by contrast, gives a chain whose arrow from the uniform start is strictly positive at every positive horizon.",
+   "claims": [
+    "protocol-noncommuting-epr",
+    "protocol-strobe-support"
+   ]
+  },
+  {
+   "file": "sec05_certificates.tex",
+   "line": 106,
+   "location": "§5.4",
+   "grade": "†",
+   "text": "…$\\mathrm{Arr}_T(\\rho,B)\\le\\mathrm{Arr}_{kT}(\\rho C_0,R)$ for every initial law $\\rho$ and every $T$, with no stationarity, reversibility or support assumption;",
+   "claims": [
+    "lay-protocol",
+    "lay-protocol-strictness"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 11,
+   "location": "§6.1",
+   "grade": "†",
+   "text": "…{a,b,c\\}$ let $E_1$ add $b$ to every set containing $a$ and $E_2$ add $c$ to every set containing $b$; then $E_1E_2(\\{a\\})=\\{a,b\\}\\neq\\{a,b,c\\}=E_2E_1(\\{a\\})$,",
+   "claims": [
+    "fiii-noncommuting-completions"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 22,
+   "location": "§6.1",
+   "grade": "†",
+   "text": "The converse fails, already on two substrate states with a single intervention.",
+   "claims": [
+    "fiii-downward-converse"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 34,
+   "location": "§6.2",
+   "grade": "‡",
+   "text": "…t nonconstant law for a declared update that a finer lens lacks, while seeing fewer predicates, as in the four-state example of Section~\\ref{sec:certificates}.",
+   "claims": [
+    "fviii-autonomy-core",
+    "fviii-least-coarsening"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 40,
+   "location": "§6.2",
+   "grade": "‡",
+   "text": "…mber of lost predicates and the number of merged pairs taken together do not determine how many equations are gained, and the gain does not determine the loss,",
+   "claims": [
+    "fviii-exchange"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 53,
+   "location": "§6.2",
+   "grade": "‡",
+   "text": "where the first inequality is checked formally.",
+   "claims": [
+    "fviii-product"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 58,
+   "location": "§6.2",
+   "grade": "‡",
+   "text": "…he local products, each formed from the staged arrival at that rung and the full remaining route to the final readout, so the bounds add without amplification.",
+   "claims": [
+    "fviii-tower"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 61,
+   "location": "§6.2",
+   "grade": "‡",
+   "text": "…l states in each class, not only of the states charged by the current law, agree once pushed through the partition, the same holds at every multiple of $\\tau$.",
+   "claims": [
+    "chart-stage-iteration"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 75,
+   "location": "§6.3",
+   "grade": "†",
+   "text": "Every maximal order reaches the same final list of pending items, and so the same value of any fixed audit of that list,",
+   "claims": [
+    "fvii-admission",
+    "fvii-admission-local"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 78,
+   "location": "§6.3",
+   "grade": "†",
+   "text": "A single disabling guard can therefore break local confluence.",
+   "claims": [
+    "fvii-disabling",
+    "fvii-disabling-terminals"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 89,
+   "location": "§6.4",
+   "grade": "†",
+   "text": "…rce, with any supplied family of packages, compiles internally onto one shared machine on which each package is a composite of two stages of positive duration.",
+   "claims": [
+    "lay-compilation"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 90,
+   "location": "§6.4",
+   "grade": "†",
+   "text": "…achine reproduces each package's equivalence of laws, the refinements among lenses and every operation word, a finite sequence of evolution steps and packages.",
+   "claims": [
+    "lay-compilation"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 91,
+   "location": "§6.4",
+   "grade": "†",
+   "text": "Started from the encoded initial law, it also reproduces the observed history at the boundaries between the operations of each word, with its arrow audit.",
+   "claims": [
+    "lay-compilation"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 97,
+   "location": "§6.4",
+   "grade": "†",
+   "text": "…eir package identifies can represent only countably many distinct equivalences, whereas the probability laws on three states already carry a continuum of them.",
+   "claims": [
+    "lay-compilation-obstructions"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 104,
+   "location": "§6.4",
+   "grade": "†",
+   "text": "…matches both the observed paths and the full hidden audit while realizing the identity package by a positive-time stage that evolves, forgets and reconstructs.",
+   "claims": [
+    "lay-compilation-obstructions"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 111,
+   "location": "§6.5",
+   "grade": "†",
+   "text": "…ocked status $5>2$ accounts for the request but does not deliver budget feasibility, because the feasibility consumer accepts only a within-budget certificate.",
+   "claims": [
+    "aor-budget"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 115,
+   "location": "§6.5",
+   "grade": "‡",
+   "text": "…he least rule-closed ledger containing the original, and it fabricates no evidence, since a certificate lies in the closure exactly when it was already stored.",
+   "claims": [
+    "aor-adjunction-laws",
+    "aor-reflection"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 119,
+   "location": "§6.5",
+   "grade": "‡",
+   "text": "… to deliver a target from the glued and closed ledger traces to an accepted certificate stored in one of the pieces, with the same content and the same record.",
+   "claims": [
+    "aor-gluing"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 127,
+   "location": "§6.6",
+   "grade": "†",
+   "text": "…transports current classes exactly when it preserves current equivalence; the comparison from predictive to current classes then commutes with both transports.",
+   "claims": [
+    "holonomy-predictive-transport",
+    "holonomy-transport"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 129,
+   "location": "§6.6",
+   "grade": "†",
+   "text": "…it then fixes every current class but moves some predictive class, there is a predictive witness: two histories that agree now and differ in what they predict.",
+   "claims": [
+    "holonomy-loop-action",
+    "holonomy-loop-witness"
+   ]
+  },
+  {
+   "file": "sec06_interaction.tex",
+   "line": 136,
+   "location": "§6.6",
+   "grade": "‡",
+   "text": "…bda>0$, then it is optimal and $\\lambda$ is a shadow price: relaxing the budget from $b$ to $b'$ raises the best attainable entropy by at most $\\lambda(b'-b)$.",
+   "claims": [
+    "spend-gibbs-duality"
+   ]
+  },
+  {
+   "file": "items/tab04_law_families.tex",
+   "line": 16,
+   "location": "Table 3",
+   "grade": "†",
+   "text": "…oving maps and local data across quotients; marked: the descent test with its two repairs, for total updates and a surjective source lens (Theorem~\\ref{st:S3})",
+   "claims": [
+    "fiv-surjective-descent"
+   ]
+  },
+  {
+   "file": "items/tab04_law_families.tex",
+   "line": 18,
+   "location": "Table 3",
+   "grade": "‡",
+   "text": "Symmetry — F14, F15a, F15b, F40, F41 — what an involution lets a construction select; marked: the abstract trace squeeze of Section~\\ref{sec:catalog-iv}",
+   "claims": [
+    "fiv-duality-fixity"
+   ]
+  },
+  {
+   "file": "items/tab04_law_families.tex",
+   "line": 24,
+   "location": "Table 3",
+   "grade": "†",
+   "text": "…with its displayed reduct (Proposition~\\ref{st:S11}), and, in the five-check model, that completion leaves a record unchanged exactly when all five checks pass",
+   "claims": [
+    "fiv-cer-direct",
+    "fiv-cer-converse",
+    "fiv-f53-retained"
+   ]
+  },
+  {
+   "file": "items/tab04_law_families.tex",
+   "line": 27,
+   "location": "Table 3",
+   "grade": "†",
+   "text": "… and which parts are maximal and closed under repair, and how repair passes between systems; marked: the two-state repair device of Section~\\ref{sec:catalog-v}",
+   "claims": [
+    "fv-e3"
+   ]
+  },
+  {
+   "file": "items/tab04_law_families.tex",
+   "line": 40,
+   "location": "Table 3",
+   "grade": "†",
+   "text": "…solution and excluded periods, each conditional on an open hypothesis; marked: the Collatz split pairs of Section~\\ref{sec:catalog-vi}, proved inside the first",
+   "claims": [
+    "fvi-collatz-split"
+   ]
+  },
+  {
+   "file": "sec07_laws.tex",
+   "line": 20,
+   "location": "§7.1",
+   "grade": "‡",
+   "text": "…ere, and when the zeros of $\\psi_-$ agree almost everywhere with the fixed points of $J$, this is equivalent to $\\mu$ being concentrated on those fixed points.",
+   "claims": [
+    "sdtc-membrane"
+   ]
+  },
+  {
+   "file": "sec07_laws.tex",
+   "line": 21,
+   "location": "§7.1",
+   "grade": "‡",
+   "text": "The equivalence between small trace bounds and almost-everywhere vanishing also holds in an abstract setting with stated laws for trace, order and integration.",
+   "claims": [
+    "fiv-duality-fixity"
+   ]
+  },
+  {
+   "file": "sec07_laws.tex",
+   "line": 33,
+   "location": "§7.1",
+   "grade": "†",
+   "text": "…that is, extensive, monotone and idempotent, $\\mathcal R$ is stable under this reduct, the first implication fails at $\\{e\\}$, and the second fails at $\\{f\\}$.",
+   "claims": [
+    "fiv-cer-direct",
+    "fiv-cer-converse"
+   ]
+  },
+  {
+   "file": "sec07_laws.tex",
+   "line": 37,
+   "location": "§7.1",
+   "grade": "†",
+   "text": "(ii)",
+   "claims": [
+    "fiv-cer-converse"
+   ]
+  },
+  {
+   "file": "sec07_laws.tex",
+   "line": 50,
+   "location": "§7.2",
+   "grade": "†",
+   "text": "…m $0$ to $1$ and stays there, and the step $0\\to1$ is a lawful repair step whose reinstatement record is linked to the history of the episode that prompted it.",
+   "claims": [
+    "fv-e3"
+   ]
+  },
+  {
+   "file": "sec07_laws.tex",
+   "line": 54,
+   "location": "§7.2",
+   "grade": "†",
+   "text": "… context of the sender lowers the receiver's obstruction in the mapped context by at least $k$, so no such chain is longer than the obstruction it starts from.",
+   "claims": [
+    "fv-e13-transport"
+   ]
+  },
+  {
+   "file": "sec07_laws.tex",
+   "line": 56,
+   "location": "§7.2",
+   "grade": "†",
+   "text": "…nite: in a clocked device on the natural numbers, a lawful repair at each odd time installs a strict refinement, giving infinitely many strict self-extensions.",
+   "claims": [
+    "fv-e1-clock"
+   ]
+  },
+  {
+   "file": "sec07_laws.tex",
+   "line": 67,
+   "location": "§7.3",
+   "grade": "†",
+   "text": "For every $m\\ge1$ an explicit construction gives two numbers, congruent modulo $2^m$, whose division exponents are at least $m+1$ and exactly $m$.",
+   "claims": [
+    "fvi-collatz-split"
+   ]
+  },
+  {
+   "file": "items/tab05_verified.tex",
+   "line": 11,
+   "location": "Table 4",
+   "grade": "†",
+   "text": "…hases — for a verified receipt in the history, no declared source-preserving change of presentation turns a historically purchased item into an unpurchased one",
+   "claims": [
+    "verified-i"
+   ]
+  },
+  {
+   "file": "items/tab05_verified.tex",
+   "line": 13,
+   "location": "Table 4",
+   "grade": "†",
+   "text": "Memory — on finite carriers, interfaces fall into exactly five types, read from the comparison map and the memory monoid together",
+   "claims": [
+    "verified-ii-taxonomy"
+   ]
+  },
+  {
+   "file": "items/tab05_verified.tex",
+   "line": 15,
+   "location": "Table 4",
+   "grade": "†",
+   "text": "…s — a family of candidate changes of interface has a quote, not a price: no natural-number score preserves and reflects the full eight-coordinate profile order",
+   "claims": [
+    "verified-vi-front-calculus",
+    "verified-vi-quote-incomparability"
+   ]
+  },
+  {
+   "file": "items/tab05_verified.tex",
+   "line": 17,
+   "location": "Table 4",
+   "grade": "†",
+   "text": "…independent catalogs of allowed centres and a decidable serving test, an approximate factor exists exactly when every reached class has a common allowed centre",
+   "claims": [
+    "verified-iv"
+   ]
+  },
+  {
+   "file": "items/tab05_verified.tex",
+   "line": 19,
+   "location": "Table 4",
+   "grade": "†",
+   "text": "Cost of access — a finite-cost implementation yields a factor; when the language implements every correct reached factor at finite cost, the two are equivalent",
+   "claims": [
+    "verified-v"
+   ]
+  },
+  {
+   "file": "items/tab05_verified.tex",
+   "line": 21,
+   "location": "Table 4",
+   "grade": "†",
+   "text": "…carrier descends exactly when commands and readings respect fibres, definedness included; agreement in the declared public language does not determine dynamics",
+   "claims": [
+    "verified-vii-descent",
+    "verified-vii-nonidentifiability"
+   ]
+  },
+  {
+   "file": "items/tab05_verified.tex",
+   "line": 23,
+   "location": "Table 4",
+   "grade": "†",
+   "text": "…s on the one-shot stage interface of Section~\\ref{sec:growth}, no width budget for stored configurations serves every stage; enablement is an order, not a time",
+   "claims": [
+    "verified-viii-growth",
+    "verified-viii-host-prefixes",
+    "verified-viii-enablement"
+   ]
+  },
+  {
+   "file": "items/tab05_verified.tex",
+   "line": 25,
+   "location": "Table 4",
+   "grade": "†",
+   "text": "Wholes — a finite controlled whole has a menu and law exactly when admission and pushed rows agree within fibres (Proposition~\\ref{st:S12})",
+   "claims": [
+    "verified-x-law"
+   ]
+  },
+  {
+   "file": "items/tab05_verified.tex",
+   "line": 27,
+   "location": "Table 4",
+   "grade": "†",
+   "text": "Self-carried closure — when rules need their executors, nothing comes from nothing; what a seed carries for ever lies in its sustainable core",
+   "claims": [
+    "verified-xi-empty",
+    "verified-xi-core"
+   ]
+  },
+  {
+   "file": "items/tab05_verified.tex",
+   "line": 29,
+   "location": "Table 4",
+   "grade": "†",
+   "text": "…when the tests separate what it tells apart; two readouts are relabellings of each other exactly when the induced equivalences agree (Proposition~\\ref{st:S13})",
+   "claims": [
+    "verified-xiv-identify",
+    "verified-xiv-transport"
+   ]
+  },
+  {
+   "file": "items/tab05_verified.tex",
+   "line": 31,
+   "location": "Table 4",
+   "grade": "†",
+   "text": "…osure — memory costs time: retention at one time bounds how fast a semigroup with positive self-adjoint generator can erase, when the retained range is nonzero",
+   "claims": [
+    "verified-xvi-retention"
+   ]
+  },
+  {
+   "file": "items/tab05_verified.tex",
+   "line": 35,
+   "location": "Table 4",
+   "grade": "‡",
+   "text": "…tructs every compatible family of local states, each from exactly one state of the whole, exactly when its linear map to them is injective and dimensions match",
+   "claims": [
+    "verified-xii-access"
+   ]
+  },
+  {
+   "file": "items/tab05_verified.tex",
+   "line": 37,
+   "location": "Table 4",
+   "grade": "†",
+   "text": "…s at ports — for $\\dot x=JSx+Bu$ over the rationals, $S$ symmetric and $J$ skew, every unit implicit-midpoint step balances storage exactly against port supply",
+   "claims": [
+    "verified-xiii-ledger"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 16,
+   "location": "§8.1",
+   "grade": "†",
+   "text": "…o longer has to be bought, makes the item free there, while the original purchase, its source and its nonzero historical price stay in the append-only history.",
+   "claims": [
+    "verified-i-capitalization"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 17,
+   "location": "§8.1",
+   "grade": "†",
+   "text": "…chase receipt in the history, with its whole genealogy, so a historically purchased item cannot become an unpurchased one, and there is no purchase laundering.",
+   "claims": [
+    "verified-i"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 18,
+   "location": "§8.1",
+   "grade": "‡",
+   "text": "…ts, such as deleting the source or setting the price to zero, keeps the current view while altering protected receipt data or deleting a historical occurrence,",
+   "claims": [
+    "verified-i",
+    "verified-i-single-defects"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 24,
+   "location": "§8.1",
+   "grade": "†",
+   "text": "…sing transformations (those with the fewest distinct values); and kernel-coherent when some of those most collapsing transformations permute states cyclically.",
+   "claims": [
+    "verified-ii-taxonomy"
+   ]
+  },
+  {
+   "file": "items/fig04_memory.tex",
+   "line": 32,
+   "location": "Figure 4",
+   "grade": "†",
+   "text": "Applying $e$ and then $f$, written $f\\circ e$, swaps $0$ and $1$; the two maps generate a nine-element monoid with a two-element group on $\\{0,1\\}$.",
+   "claims": [
+    "verified-ii-generation"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 27,
+   "location": "§8.1",
+   "grade": "†",
+   "text": "… $f$ that send $0,1,2,3$ to $2,3,2,3$ and to $0,1,1,0$ generate a nine-element monoid (Figure~\\ref{fig:memory}) in which a two-element group swaps $0$ and $1$,",
+   "claims": [
+    "verified-ii-generation"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 28,
+   "location": "§8.1",
+   "grade": "†",
+   "text": "Conversely, every finite monoid of transformations that preserves the fibres of a surjective comparison map is the memory monoid of some finite package.",
+   "claims": [
+    "verified-ii-universality"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 33,
+   "location": "§8.1",
+   "grade": "†",
+   "text": "… nonempty when some candidate is feasible, and because the eight-coordinate order has incomparable profiles, no natural-number score preserves and reflects it.",
+   "claims": [
+    "verified-vi-front-calculus",
+    "verified-vi-quote-incomparability"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 43,
+   "location": "§8.2",
+   "grade": "†",
+   "text": "…her one exists is decided class by class: exactly when every reached class has such a common centre in its catalog, and no metric property of $\\rho$ is needed.",
+   "claims": [
+    "verified-iv"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 44,
+   "location": "§8.2",
+   "grade": "†",
+   "text": "…o outputs in one class are related by $\\rho$, is not enough by itself, but it suffices when the output of some state in each class is itself an allowed centre.",
+   "claims": [
+    "verified-iv-equality",
+    "verified-iv-representative",
+    "verified-iv-squared-necessity"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 45,
+   "location": "§8.2",
+   "grade": "†",
+   "text": "…actor forces pairwise compatibility at $\\rho^2$: any two outputs in one class are both related to a common intermediate value, which may be one of the outputs.",
+   "claims": [
+    "verified-iv-equality",
+    "verified-iv-representative",
+    "verified-iv-squared-necessity"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 46,
+   "location": "§8.2",
+   "grade": "†",
+   "text": "With $\\rho$ equality, a factor exists exactly when the readout descends and every reached output is allowed in its class, and the reached factor is then unique.",
+   "claims": [
+    "verified-iv-equality",
+    "verified-iv-representative",
+    "verified-iv-squared-necessity"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 49,
+   "location": "§8.2",
+   "grade": "†",
+   "text": "…ields a factor through the public input, and when the language can implement every correct factor on the reached inputs at finite cost, the two are equivalent.",
+   "claims": [
+    "verified-v"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 52,
+   "location": "§8.2",
+   "grade": "†",
+   "text": "…ir results, where defined, lie in one fibre, and each reading is constant on fibres; otherwise two states in one fibre are separated by a command or a reading.",
+   "claims": [
+    "verified-vii-descent"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 56,
+   "location": "§8.2",
+   "grade": "†",
+   "text": "…hat the reading shows after them, and on every such formula true at all states, yet no bijection conjugates them, so public theory does not determine dynamics.",
+   "claims": [
+    "verified-vii-nonidentifiability"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 63,
+   "location": "§8.3",
+   "grade": "†",
+   "text": "…yet for any fixed bound on the size of its stored configurations there is a stage at which no implementation of that kind, with any state type, fits the bound.",
+   "claims": [
+    "verified-viii-growth",
+    "verified-viii-host-prefixes"
+   ]
+  },
+  {
+   "file": "items/fig05_enablement.tex",
+   "line": 49,
+   "location": "Figure 5",
+   "grade": "†",
+   "text": "The classes are partially ordered by reachability.",
+   "claims": [
+    "verified-viii-enablement"
+   ]
+  },
+  {
+   "file": "items/fig05_enablement.tex",
+   "line": 50,
+   "location": "Figure 5",
+   "grade": "‡",
+   "text": "(b) With rollback permitted, a priced cycle (thick) puts start and goal in one class, within which zero-budget affordability and history length vary.",
+   "claims": [
+    "verified-viii-cycle",
+    "verified-viii-cycle-charge"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 69,
+   "location": "§8.3",
+   "grade": "†",
+   "text": "Grouping summaries that can reach one another, the groups are partially ordered by which can reach which, so enablement is a matter of what can lead to what.",
+   "claims": [
+    "verified-viii-enablement"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 72,
+   "location": "§8.3",
+   "grade": "‡",
+   "text": "…roup: at the goal the goal is already reached at zero cost, while from the start reaching it costs budget, and histories of different lengths end in the group.",
+   "claims": [
+    "verified-viii-cycle",
+    "verified-viii-cycle-charge"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 79,
+   "location": "§8.3",
+   "grade": "†",
+   "text": "",
+   "claims": [
+    "verified-x-law"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 84,
+   "location": "§8.3",
+   "grade": "†",
+   "text": "When the criterion holds, the pushed initial law loses no mass.",
+   "claims": [
+    "verified-x-admitted-dynamics"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 85,
+   "location": "§8.3",
+   "grade": "†",
+   "text": "…ery source state, the law of the projected state agrees with the whole law along every finite sequence of steps chosen by a scheduler that sees only the whole.",
+   "claims": [
+    "verified-x-admitted-dynamics"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 89,
+   "location": "§8.3",
+   "grade": "†",
+   "text": "…es only when its premises and its executor are present, generation from the empty seed is empty, even when generation that ignores executors yields everything.",
+   "claims": [
+    "verified-xi-empty"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 92,
+   "location": "§8.3",
+   "grade": "†",
+   "text": "…y seed capability lasts at least one round longer than the time needed to generate everything the seed can generate, every capability in the core is sustained.",
+   "claims": [
+    "verified-xi-core"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 94,
+   "location": "§8.3",
+   "grade": "†",
+   "text": "…he pool that reach the target under the declared premises are exactly the inclusion-minimal subsets of the pool that meet every siphon intersecting the target.",
+   "claims": [
+    "verified-xi-realized-siphons",
+    "verified-xi-siphon",
+    "verified-xi-transversal"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 104,
+   "location": "§8.4",
+   "grade": "†",
+   "text": "(i)",
+   "claims": [
+    "verified-xiv-identify"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 106,
+   "location": "§8.4",
+   "grade": "†",
+   "text": "(ii)",
+   "claims": [
+    "verified-xiv-transport"
+   ]
+  },
+  {
+   "file": "items/fig06_erasure.tex",
+   "line": 47,
+   "location": "Figure 6",
+   "grade": "†",
+   "text": "…th $0\\le a<1$, keeps the norm at or above $(1-a)^{t/t_0}$ (solid), so for $0<a<1$ and $0<\\rho<1$ erasing to size $\\rho$ takes at least $t_0\\log\\rho/\\log(1-a)$.",
+   "claims": [
+    "verified-xvi-retention"
+   ]
+  },
+  {
+   "file": "items/fig06_erasure.tex",
+   "line": 48,
+   "location": "Figure 6",
+   "grade": "†",
+   "text": "Two independent spins with flip rates tuned to $a$, on the centred space, meet the bound exactly (markers). Here $a=0.3$, $t_0=1$, and $\\rho=0.1$.",
+   "claims": [
+    "verified-xvi-attainment"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 116,
+   "location": "§8.4",
+   "grade": "†",
+   "text": "…for every $t\\ge0$, with $\\|S_t\\|=1$ for every $t$ when $a=0$, so for $0<a<1$ and $0<\\rho<1$ erasing to $\\|S_t\\|\\le\\rho$ takes at least $t_0\\log\\rho/\\log(1-a)$.",
+   "claims": [
+    "verified-xvi-retention"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 117,
+   "location": "§8.4",
+   "grade": "†",
+   "text": "… mean zero under the uniform measure, with the lens retaining one spin and tuned flip rates, attains the all-time norm bound and the erasure threshold exactly.",
+   "claims": [
+    "verified-xvi-attainment"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 129,
+   "location": "§8.5",
+   "grade": "‡",
+   "text": "…n overlaps then comes from a unique state of the whole if and only if that map is injective and the whole has the same dimension as the space of such families.",
+   "claims": [
+    "verified-xii-access"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 130,
+   "location": "§8.5",
+   "grade": "‡",
+   "text": "…one of four cases: it disagrees on an overlap; it agrees on overlaps but comes from no state of the whole; it comes from several; or it comes from exactly one.",
+   "claims": [
+    "verified-xii-access"
+   ]
+  },
+  {
+   "file": "sec08_verified.tex",
+   "line": 134,
+   "location": "§8.5",
+   "grade": "†",
+   "text": "… an exact algebraic identity: each step changes the storage by exactly the booked supply, so over any finite run the change in storage equals the total supply.",
+   "claims": [
+    "verified-xiii-ledger"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 17,
+   "location": "§9.1",
+   "grade": "‡",
+   "text": "If an instrument accepts usefulness, the six facts hold,",
+   "claims": [
+    "wmew-license",
+    "wmew-permission"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 26,
+   "location": "§9.1",
+   "grade": "†",
+   "text": "",
+   "claims": [
+    "wmew-root",
+    "wmew-root-degree"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 30,
+   "location": "§9.1",
+   "grade": "†",
+   "text": "… neither the surjectivity of $q$ nor the divisibility of the degree by $k$ can be dropped, and a saturated problem without the root structure does not suffice.",
+   "claims": [
+    "wmew-root",
+    "wmew-root-hypotheses"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 31,
+   "location": "§9.1",
+   "grade": "‡",
+   "text": "…sable is different from failing to descend: in one declared audit of provenance, a hidden identity step is indispensable to acceptance even though it descends.",
+   "claims": [
+    "wmew-essential"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 32,
+   "location": "§9.1",
+   "grade": "†",
+   "text": "Complex numbers, dual numbers, Galois roots and graph cohomology each admit exact certificates of this kind,",
+   "claims": [
+    "wmew-four-certificates"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 45,
+   "location": "§9.2",
+   "grade": "†",
+   "text": "(i)",
+   "claims": [
+    "lev-soundness"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 47,
+   "location": "§9.2",
+   "grade": "†",
+   "text": "(ii)",
+   "claims": [
+    "lev-ladder"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 52,
+   "location": "§9.2",
+   "grade": "†",
+   "text": "Certificates compose in sequence, through a proved bridge, and in parallel, on a product of ambients;",
+   "claims": [
+    "lev-composition"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 54,
+   "location": "§9.2",
+   "grade": "†",
+   "text": "Sound moves and audited derivations keep a record free of forbidden dependencies free of them,",
+   "claims": [
+    "lev-accounting",
+    "lev-accounting-composition"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 55,
+   "location": "§9.2",
+   "grade": "†",
+   "text": "…t values of the criterion, is a split pair in the sense of Theorem~\\ref{st:S3}, and it shows that the criterion cannot be computed from the coarse observation.",
+   "claims": [
+    "lev-controls"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 62,
+   "location": "§9.2",
+   "grade": "†",
+   "text": "Every rational weight that sums to zero on all placements is a multiple of it, so within this linear class the colouring is the unique certificate up to scale.",
+   "claims": [
+    "lev-board"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 72,
+   "location": "§9.3",
+   "grade": "†",
+   "text": "Up to any horizon $n$, the number of changes of state is at most one more than the number of package switches,",
+   "claims": [
+    "incompleteness-switch-ledger"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 73,
+   "location": "§9.3",
+   "grade": "†",
+   "text": "…alternating two computable, monotone, inflationary idempotent maps on the natural numbers from $0$, rounding up to an odd number first and then to an even one.",
+   "claims": [
+    "incompleteness-switch-sharpness"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 79,
+   "location": "§9.3",
+   "grade": "†",
+   "text": "The quadratic form of $K_F$ in a direction $y$ is the largest squared response $|y^{*}Fu|^{2}$ at energy $u^{*}Cu\\le1$, and the largest response is attained.",
+   "claims": [
+    "adequacy-measurement-capacity",
+    "adequacy-residual"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 81,
+   "location": "§9.3",
+   "grade": "†",
+   "text": "…s the largest squared response over inputs $u$ with $Lu=0$ and $u^*Cu\\le1$, and the maximum is attained: the part of the target the native family does not see.",
+   "claims": [
+    "adequacy-residual-capacity"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 82,
+   "location": "§9.3",
+   "grade": "†",
+   "text": "It vanishes exactly when the target factors linearly through the native family.",
+   "claims": [
+    "adequacy-residual"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 83,
+   "location": "§9.3",
+   "grade": "†",
+   "text": "…n they are uncoupled from the unexplained part of the target, that is, when their cross-currency with the target vanishes once the native readings are removed.",
+   "claims": [
+    "adequacy-residual"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 84,
+   "location": "§9.3",
+   "grade": "†",
+   "text": "…ded measurements are bounded above by $M$ and, on the unexplained target directions, below by $c>0$, the residual contracts by at least the fraction $(c/M)^2$,",
+   "claims": [
+    "adequacy-residual"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 85,
+   "location": "§9.3",
+   "grade": "†",
+   "text": "and a positive fractional contraction of the whole residual exists exactly when no nonzero unexplained target direction is invisible to them.",
+   "claims": [
+    "adequacy-residual"
+   ]
+  },
+  {
+   "file": "sec09_proofs.tex",
+   "line": 88,
+   "location": "§9.3",
+   "grade": "†",
+   "text": "…lection of the measurement that removes the most trace shrinks the trace of the residual geometrically and makes it vanish within $\\min(m,\\dim\\ker L_0)$ steps;",
+   "claims": [
+    "needle-dictionary-repair"
+   ]
+  },
+  {
+   "file": "sec10_instantiations.tex",
+   "line": 14,
+   "location": "§10.1",
+   "grade": "†",
+   "text": "… a realization certificate, which for a finite task makes validity on a specification equivalent to validity on the nonempty runtime scope pulled back from it.",
+   "claims": [
+    "aor-budget",
+    "lay-compilation",
+    "verified-vii-realization"
+   ]
+  },
+  {
+   "file": "sec10_instantiations.tex",
+   "line": 36,
+   "location": "§10.2",
+   "grade": "†",
+   "text": "…hat plane, and turns each set $S$ of states into an effect $E_S$, so that the probability the calculus assigns to $S$ is $Q_p(S)=\\operatorname{tr}(\\rho_pE_S)$.",
+   "claims": [
+    "born-carrier"
+   ]
+  },
+  {
+   "file": "sec10_instantiations.tex",
+   "line": 38,
+   "location": "§10.2",
+   "grade": "†",
+   "text": "…ry normalized, finitely additive assignment of probabilities to the effects of the real plane equals $\\operatorname{tr}(R\\,\\cdot)$ for exactly one density $R$,",
+   "claims": [
+    "born-trace"
+   ]
+  },
+  {
+   "file": "sec10_instantiations.tex",
+   "line": 40,
+   "location": "§10.2",
+   "grade": "†",
+   "text": "…us, two point preparations share their labels under all three label maps yet receive different encoded densities and different probabilities for one raw label.",
+   "claims": [
+    "born-census-probability",
+    "born-census-state",
+    "born-census-maximum"
+   ]
+  },
+  {
+   "file": "sec10_instantiations.tex",
+   "line": 45,
+   "location": "§10.2",
+   "grade": "†",
+   "text": "…ncluded, and every tiling has no nonzero period and at most $24$ symmetries, so none of infinite order: it is strongly aperiodic in the sense used for the hat.",
+   "claims": [
+    "chair-assembly"
+   ]
+  },
+  {
+   "file": "sec10_instantiations.tex",
+   "line": 46,
+   "location": "§10.2",
+   "grade": "†",
+   "text": "In every tiling all copies have the same handedness,",
+   "claims": [
+    "chair-homochiral"
+   ]
+  },
+  {
+   "file": "sec10_instantiations.tex",
+   "line": 47,
+   "location": "§10.2",
+   "grade": "†",
+   "text": "and each tile lies in a unique infinite hierarchy of supertiles.",
+   "claims": [
+    "chair-hierarchy"
+   ]
+  },
+  {
+   "file": "sec10_instantiations.tex",
+   "line": 68,
+   "location": "§10.3",
+   "grade": "‡",
+   "text": "…ging by the extensional collapse of Mostowski is idempotent, and its fixed points are canonical representatives in bijection with the hereditarily finite sets,",
+   "claims": [
+    "zfc-idempotence"
+   ]
+  },
+  {
+   "file": "sec10_instantiations.tex",
+   "line": 69,
+   "location": "§10.3",
+   "grade": "‡",
+   "text": "which satisfy every axiom of ZFC except Infinity.",
+   "claims": [
+    "zfc-quotient",
+    "zfc-hf-closure"
+   ]
+  },
+  {
+   "file": "items/tab06_instantiations.tex",
+   "line": 18,
+   "location": "Table 5",
+   "grade": "†",
+   "text": "In finite dimensions, pinching preserves trace and deletes only coherence between distinct projective records. Repetition leaves the result unchanged.",
+   "claims": [
+    "quantum-pinching"
+   ]
+  },
+  {
+   "file": "items/tab06_instantiations.tex",
+   "line": 21,
+   "location": "Table 5",
+   "grade": "†",
+   "text": "Given an exact coarse update and a fine representative for each coarse state, evolving then packaging is idempotent exactly when the coarse update is.",
+   "claims": [
+    "become-dynamics"
+   ]
+  },
+  {
+   "file": "items/tab06_instantiations.tex",
+   "line": 39,
+   "location": "Table 5",
+   "grade": "†",
+   "text": "Given a representative for each reading, exact evolution on readings exists iff states with equal readings still agree after evolving.",
+   "claims": [
+    "dark-energy-descent"
+   ]
+  },
+  {
+   "file": "items/tab06_instantiations.tex",
+   "line": 42,
+   "location": "Table 5",
+   "grade": "†",
+   "text": "… optimum is attained at budget \\(B\\) and \\(V\\) is finite nearby with derivative \\(V'(B)<0\\), the budget binds and \\(p=-V'(B)\\) is the unique certificate price.",
+   "claims": [
+    "cosmo-adequacy",
+    "cosmo-allocation-shift",
+    "cosmo-price"
+   ]
+  },
+  {
+   "file": "items/tab06_instantiations.tex",
+   "line": 45,
+   "location": "Table 5",
+   "grade": "†",
+   "text": "At numerical optima, signed contributions that account for data correlations sum exactly to the South Pole Telescope's quadratic share of the disagreement.",
+   "claims": [
+    "neutrino-allocation"
+   ]
+  },
+  {
+   "file": "items/tab06_instantiations.tex",
+   "line": 49,
+   "location": "Table 5",
+   "grade": "†",
+   "text": "…ded energy bounds on every combination of them has normalized cell concentration at most the spread bound times the energy-bound ratio times the channel count.",
+   "claims": [
+    "spt-cellwise-defect",
+    "spt-persistence",
+    "spt-static"
+   ]
+  },
+  {
+   "file": "items/tab06_instantiations.tex",
+   "line": 56,
+   "location": "Table 5",
+   "grade": "†",
+   "text": "For terminating rewrites, rejoining immediate branches gives confluence (Newman's lemma) and unique final forms.",
+   "claims": [
+    "flatten-confluence-why",
+    "flatten-normal-forms"
+   ]
+  },
+  {
+   "file": "items/tab06_instantiations.tex",
+   "line": 59,
+   "location": "Table 5",
+   "grade": "†",
+   "text": "A noiseless controlled-NOT gate is invertible, but the target bit alone does not determine its own next value.",
+   "claims": [
+    "xor-cnot-core"
+   ]
+  },
+  {
+   "file": "items/tab06_instantiations.tex",
+   "line": 62,
+   "location": "Table 5",
+   "grade": "‡",
+   "text": "…rmation if states with the same current reading give the same forecast distribution at that lag. The converse requires full stationary support. — written proof",
+   "claims": [
+    "cast-kl-bridge"
+   ]
+  },
+  {
+   "file": "items/tab06_instantiations.tex",
+   "line": 66,
+   "location": "Table 5",
+   "grade": "†",
+   "text": "If additive offsets sum to a nonzero value around a loop, they cannot all be differences of a single time coordinate.",
+   "claims": [
+    "notch-holonomy"
+   ]
+  },
+  {
+   "file": "items/tab06_instantiations.tex",
+   "line": 69,
+   "location": "Table 5",
+   "grade": "‡",
+   "text": "…nsitions, lag and groups, a single starting state per group suffices to minimize the worst probability of being outside that group at that lag. — written proof",
+   "claims": [
+    "plot-learned-obstruction"
+   ]
+  },
+  {
+   "file": "items/tab06_instantiations.tex",
+   "line": 76,
+   "location": "Table 5",
+   "grade": "†",
+   "text": "A deterministic clock that advances cyclically through three phases preserves a uniform phase law, yet its transitions are irreversible.",
+   "claims": [
+    "wake-clock"
+   ]
+  }
+ ],
+ "declarations": {
+  "adequacy-measurement-capacity": [
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.XiCore.capacity_attained",
+    "module": "SixBirdsNeedles.XiCore.Capacity",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/Capacity.lean#L18"
+   },
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.XiCore.capacity_eq_currency",
+    "module": "SixBirdsNeedles.XiCore.Capacity",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/Capacity.lean#L60"
+   }
+  ],
+  "adequacy-residual": [
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.XiCore.audit_exact_adequacy",
+    "module": "SixBirdsNeedles.XiCore.AuditResidual",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/AuditResidual.lean#L109"
+   },
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.XiCore.audit_extension_contraction",
+    "module": "SixBirdsNeedles.XiCore.QuantitativeRepair",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/QuantitativeRepair.lean#L77"
+   },
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.XiCore.audit_extension_contraction_iff_capture",
+    "module": "SixBirdsNeedles.XiCore.QuantitativeRepair",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/QuantitativeRepair.lean#L202"
+   },
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.XiCore.contraction_ratio_bounds",
+    "module": "SixBirdsNeedles.XiCore.QuantitativeRepair",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/QuantitativeRepair.lean#L68"
+   },
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.XiCore.exists_audit_extension_contraction_iff_kernel_inf_eq_bot",
+    "module": "SixBirdsNeedles.XiCore.QuantitativeRepair",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/QuantitativeRepair.lean#L242"
+   },
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.XiCore.extension_contraction_of_probe_bounds",
+    "module": "SixBirdsNeedles.XiCore.QuantitativeRepair",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/QuantitativeRepair.lean#L60"
+   },
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.XiCore.extension_equality_iff",
+    "module": "SixBirdsNeedles.XiCore.Extension",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/Extension.lean#L113"
+   }
+  ],
+  "adequacy-residual-capacity": [
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.XiCore.audit_residual_capacity",
+    "module": "SixBirdsNeedles.XiCore.ResidualCapacity",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/XiCore/ResidualCapacity.lean#L16"
+   }
+  ],
+  "aor-adjunction-laws": [
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.AOR.PolicyCategory.map_comp",
+    "module": "SixBirdsNeedles.AOR.PolicyCategory",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/PolicyCategory.lean#L80"
+   },
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.AOR.PolicyCategory.map_identity",
+    "module": "SixBirdsNeedles.AOR.PolicyCategory",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/PolicyCategory.lean#L77"
+   },
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.AOR.PolicyCategory.triangle_left",
+    "module": "SixBirdsNeedles.AOR.PolicyCategory",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/PolicyCategory.lean#L89"
+   },
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.AOR.PolicyCategory.triangle_right",
+    "module": "SixBirdsNeedles.AOR.PolicyCategory",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/PolicyCategory.lean#L93"
+   },
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.AOR.PolicyCategory.unit_natural",
+    "module": "SixBirdsNeedles.AOR.PolicyCategory",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/PolicyCategory.lean#L83"
+   }
+  ],
+  "aor-budget": [
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.AOR.BudgetOperations.blocked_is_accounted_not_delivered",
+    "module": "SixBirdsNeedles.AOR.BudgetOperations",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/BudgetOperations.lean#L84"
+   }
+  ],
+  "aor-gluing": [
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.AOR.PolicyColimit.accepted_origin",
+    "module": "SixBirdsNeedles.AOR.PolicyColimit",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/PolicyColimit.lean#L126"
+   },
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.AOR.PolicyColimit.delivery_in_colimit",
+    "module": "SixBirdsNeedles.AOR.PolicyColimit",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/PolicyColimit.lean#L117"
+   }
+  ],
+  "aor-reflection": [
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.AOR.EvidenceAudit.certificate_iff_seed",
+    "module": "SixBirdsNeedles.AOR.EvidenceAudit",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/EvidenceAudit.lean#L178"
+   },
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.AOR.PolicyCategory.reflection_universal",
+    "module": "SixBirdsNeedles.AOR.PolicyCategory",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/AOR/PolicyCategory.lean#L67"
+   }
+  ],
+  "become-dynamics": [
+   {
+    "project": "z18412130-57dccb9e",
+    "declaration": "EmergenceCalc.E_dynamics_idempotent_iff",
+    "module": "EmergenceCalc.Emergence.Completion",
+    "source": "vendor/z18412130-57dccb9e/EmergenceCalc/Emergence/Completion.lean#L41"
+   }
+  ],
+  "born-carrier": [
+   {
+    "project": "z23261472-d1690c4b",
+    "declaration": "BornCalculus.General.carrier_and_trace",
+    "module": "BornCalculus.General.Inherited",
+    "source": "vendor/z23261472-d1690c4b/BornCalculus/General/Inherited.lean#L13"
+   },
+   {
+    "project": "z23261472-d1690c4b",
+    "declaration": "BornCalculus.General.encoding_normalized_projection",
+    "module": "BornCalculus.General.Encoder",
+    "source": "vendor/z23261472-d1690c4b/BornCalculus/General/Encoder.lean#L55"
+   }
+  ],
+  "born-census-maximum": [
+   {
+    "project": "z23261472-d1690c4b",
+    "declaration": "BornCalculus.Census.census_maximizes",
+    "module": "BornCalculus.Census.FullWitness",
+    "source": "vendor/z23261472-d1690c4b/BornCalculus/Census/FullWitness.lean#L109"
+   },
+   {
+    "project": "z23261472-d1690c4b",
+    "declaration": "BornCalculus.Census.census_maximum_lower",
+    "module": "BornCalculus.Census.FullWitness",
+    "source": "vendor/z23261472-d1690c4b/BornCalculus/Census/FullWitness.lean#L122"
+   },
+   {
+    "project": "z23261472-d1690c4b",
+    "declaration": "BornCalculus.Census.census_robust_witness",
+    "module": "BornCalculus.Census.FullWitness",
+    "source": "vendor/z23261472-d1690c4b/BornCalculus/Census/FullWitness.lean#L92"
+   }
+  ],
+  "born-census-probability": [
+   {
+    "project": "z23261472-d1690c4b",
+    "declaration": "BornCalculus.Census.census_initial_no_factor",
+    "module": "BornCalculus.Census.FullWitness",
+    "source": "vendor/z23261472-d1690c4b/BornCalculus/Census/FullWitness.lean#L72"
+   },
+   {
+    "project": "z23261472-d1690c4b",
+    "declaration": "BornCalculus.Census.census_initial_readouts_ne",
+    "module": "BornCalculus.Census.FullWitness",
+    "source": "vendor/z23261472-d1690c4b/BornCalculus/Census/FullWitness.lean#L65"
+   }
+  ],
+  "born-census-state": [
+   {
+    "project": "z23261472-d1690c4b",
+    "declaration": "BornCalculus.Census.census_initial_densities_ne",
+    "module": "BornCalculus.Census.FullWitness",
+    "source": "vendor/z23261472-d1690c4b/BornCalculus/Census/FullWitness.lean#L61"
+   },
+   {
+    "project": "z23261472-d1690c4b",
+    "declaration": "BornCalculus.Census.census_initial_no_factor",
+    "module": "BornCalculus.Census.FullWitness",
+    "source": "vendor/z23261472-d1690c4b/BornCalculus/Census/FullWitness.lean#L72"
+   },
+   {
+    "project": "z23261472-d1690c4b",
+    "declaration": "BornCalculus.Census.census_initial_records_equal",
+    "module": "BornCalculus.Census.FullWitness",
+    "source": "vendor/z23261472-d1690c4b/BornCalculus/Census/FullWitness.lean#L57"
+   }
+  ],
+  "born-trace": [
+   {
+    "project": "z23261472-d1690c4b",
+    "declaration": "BornCalculus.full_interval_trace_unique",
+    "module": "BornCalculus.Valuations",
+    "source": "vendor/z23261472-d1690c4b/BornCalculus/Valuations.lean#L393"
+   }
+  ],
+  "cast-kl-bridge": [
+   {
+    "project": "z18926432-f8e67a50",
+    "declaration": "RandomnessLedgerLean.finite_probability_klDiv_eq_sum_llr",
+    "module": "RandomnessLedgerLean.KLBridge",
+    "source": "vendor/z18926432-f8e67a50/RandomnessLedgerLean/KLBridge.lean#L68"
+   },
+   {
+    "project": "z18926432-f8e67a50",
+    "declaration": "RandomnessLedgerLean.finite_weighted_probability_klDiv_eq_zero_iff",
+    "module": "RandomnessLedgerLean.KLBridge",
+    "source": "vendor/z18926432-f8e67a50/RandomnessLedgerLean/KLBridge.lean#L112"
+   },
+   {
+    "project": "z18926432-f8e67a50",
+    "declaration": "RandomnessLedgerLean.weighted_probability_klDiv_eq_zero_iff",
+    "module": "RandomnessLedgerLean.KLBridge",
+    "source": "vendor/z18926432-f8e67a50/RandomnessLedgerLean/KLBridge.lean#L89"
+   }
+  ],
+  "chair-assembly": [
+   {
+    "project": "z22734467-2d0dbc51",
+    "declaration": "R44.r44_einstein",
+    "module": "R44.LogicalSpine",
+    "source": "vendor/z22734467-2d0dbc51/R44/LogicalSpine.lean#L7231"
+   }
+  ],
+  "chair-atlas": [
+   {
+    "project": "z22734467-2d0dbc51",
+    "declaration": "R44.atlas_44",
+    "module": "R44.Theorems",
+    "source": "vendor/z22734467-2d0dbc51/R44/Theorems.lean#L27"
+   },
+   {
+    "project": "z22734467-2d0dbc51",
+    "declaration": "R44.parent_atlas_eq_fine",
+    "module": "R44.Theorems",
+    "source": "vendor/z22734467-2d0dbc51/R44/Theorems.lean#L48"
+   }
+  ],
+  "chair-hierarchy": [
+   {
+    "project": "z22734467-2d0dbc51",
+    "declaration": "R44.carrierHierarchy_geometric",
+    "module": "R44.LogicalSpine",
+    "source": "vendor/z22734467-2d0dbc51/R44/LogicalSpine.lean#L6797"
+   },
+   {
+    "project": "z22734467-2d0dbc51",
+    "declaration": "R44.geometric_hierarchy_unique",
+    "module": "R44.LogicalSpine",
+    "source": "vendor/z22734467-2d0dbc51/R44/LogicalSpine.lean#L6937"
+   }
+  ],
+  "chair-homochiral": [
+   {
+    "project": "z22734467-2d0dbc51",
+    "declaration": "R44.tiling_homochiral",
+    "module": "R44.LogicalSpine",
+    "source": "vendor/z22734467-2d0dbc51/R44/LogicalSpine.lean#L7157"
+   }
+  ],
+  "chart-stage-iteration": [
+   {
+    "project": "z19038291-p2chart",
+    "declaration": "Atlaslab.iterate_descent_compatibility",
+    "module": "Atlaslab.Basic",
+    "source": "vendor/z19038291-p2chart/Atlaslab/Basic.lean#L44"
+   }
+  ],
+  "cosmo-adequacy": [
+   {
+    "project": "z20713254-1de47970",
+    "declaration": "SbtCosmo.Adequacy.Support.optimal_residual_identity",
+    "module": "SbtCosmo.Adequacy.Support",
+    "source": "vendor/z20713254-1de47970/SbtCosmo/Adequacy/Support.lean#L270"
+   },
+   {
+    "project": "z20713254-1de47970",
+    "declaration": "SbtCosmo.Adequacy.Support.optimal_residual_loewner",
+    "module": "SbtCosmo.Adequacy.Support",
+    "source": "vendor/z20713254-1de47970/SbtCosmo/Adequacy/Support.lean#L298"
+   },
+   {
+    "project": "z20713254-1de47970",
+    "declaration": "SbtCosmo.Adequacy.Support.residual_zero_iff_factor",
+    "module": "SbtCosmo.Adequacy.Support",
+    "source": "vendor/z20713254-1de47970/SbtCosmo/Adequacy/Support.lean#L234"
+   },
+   {
+    "project": "z20713254-1de47970",
+    "declaration": "SbtCosmo.Adequacy.Support.residual_zero_iff_kernel",
+    "module": "SbtCosmo.Adequacy.Support",
+    "source": "vendor/z20713254-1de47970/SbtCosmo/Adequacy/Support.lean#L216"
+   },
+   {
+    "project": "z20713254-1de47970",
+    "declaration": "SbtCosmo.Derivation.MatrixClosurePrice.affine_residual_loewner_convex",
+    "module": "SbtCosmo.Derivation.MatrixClosurePrice",
+    "source": "vendor/z20713254-1de47970/SbtCosmo/Derivation/MatrixClosurePrice.lean#L61"
+   },
+   {
+    "project": "z20713254-1de47970",
+    "declaration": "SbtCosmo.Derivation.SchurDifferential.fderiv_residual",
+    "module": "SbtCosmo.Derivation.SchurDifferential",
+    "source": "vendor/z20713254-1de47970/SbtCosmo/Derivation/SchurDifferential.lean#L45"
+   }
+  ],
+  "cosmo-allocation-shift": [
+   {
+    "project": "z20713254-1de47970",
+    "declaration": "SbtCosmo.Derivation.AllocationPrice.active_offset_kkt",
+    "module": "SbtCosmo.Derivation.AllocationPrice",
+    "source": "vendor/z20713254-1de47970/SbtCosmo/Derivation/AllocationPrice.lean#L415"
+   },
+   {
+    "project": "z20713254-1de47970",
+    "declaration": "SbtCosmo.Derivation.AllocationPrice.kkt_unique_optimizer",
+    "module": "SbtCosmo.Derivation.AllocationPrice",
+    "source": "vendor/z20713254-1de47970/SbtCosmo/Derivation/AllocationPrice.lean#L290"
+   }
+  ],
+  "cosmo-price": [
+   {
+    "project": "z20713254-1de47970",
+    "declaration": "SbtCosmo.Derivation.ConvexClosurePrice.positive_price_certificate",
+    "module": "SbtCosmo.Derivation.ConvexClosurePrice",
+    "source": "vendor/z20713254-1de47970/SbtCosmo/Derivation/ConvexClosurePrice.lean#L133"
+   },
+   {
+    "project": "z20713254-1de47970",
+    "declaration": "SbtCosmo.Derivation.ConvexClosurePrice.strict_sensitivity_forces_activity",
+    "module": "SbtCosmo.Derivation.ConvexClosurePrice",
+    "source": "vendor/z20713254-1de47970/SbtCosmo/Derivation/ConvexClosurePrice.lean#L123"
+   }
+  ],
+  "dark-energy-descent": [
+   {
+    "project": "z18494479-42825136",
+    "declaration": "fiberCompatible_iff_packaged_evolution",
+    "module": "SixBirds.Lemmas",
+    "source": "vendor/z18494479-42825136/SixBirds/Lemmas.lean#L77"
+   },
+   {
+    "project": "z18494479-42825136",
+    "declaration": "macroDescends_iff_fiberCompatible",
+    "module": "SixBirds.Lemmas",
+    "source": "vendor/z18494479-42825136/SixBirds/Lemmas.lean#L55"
+   },
+   {
+    "project": "z18494479-42825136",
+    "declaration": "no_macroDescends_of_fiber_witness",
+    "module": "SixBirds.Lemmas",
+    "source": "vendor/z18494479-42825136/SixBirds/Lemmas.lean#L68"
+   }
+  ],
+  "fi-splitting": [
+   {
+    "project": "z18365948-76fa333b",
+    "declaration": "ClosureLadder.IdempotentEndo.incl_retract",
+    "module": "ClosureLadder.IdempotentEndo",
+    "source": "vendor/z18365948-76fa333b/ClosureLadder/IdempotentEndo.lean#L24"
+   },
+   {
+    "project": "z18365948-76fa333b",
+    "declaration": "ClosureLadder.IdempotentEndo.retract_incl",
+    "module": "ClosureLadder.IdempotentEndo",
+    "source": "vendor/z18365948-76fa333b/ClosureLadder/IdempotentEndo.lean#L26"
+   }
+  ],
+  "fii-six-edits": [
+   {
+    "project": "z19672277-1c282b2c",
+    "declaration": "MovingProjection.Example.single_edit_requires_all_six",
+    "module": "MovingProjection.Example",
+    "source": "vendor/z19672277-1c282b2c/MovingProjection/Example.lean#L552"
+   },
+   {
+    "project": "z19672277-1c282b2c",
+    "declaration": "MovingProjection.Example.six_indispensable_on_one_source",
+    "module": "MovingProjection.Example",
+    "source": "vendor/z19672277-1c282b2c/MovingProjection/Example.lean#L548"
+   }
+  ],
+  "fiii-downward-converse": [
+   {
+    "project": "z20124594-438aaaf6",
+    "declaration": "SixBirdsIII.structural_downward_influence_not_top_down_channel",
+    "module": "SixBirdsIII.TopDownChannel",
+    "source": "vendor/z20124594-438aaaf6/SixBirdsIII/TopDownChannel.lean#L115"
+   }
+  ],
+  "fiii-drive": [
+   {
+    "project": "z20124594-438aaaf6",
+    "declaration": "SixBirdsIII.finite_graph_nonzero_affinity_equivalence",
+    "module": "SixBirdsIII.FiniteGraph",
+    "source": "vendor/z20124594-438aaaf6/SixBirdsIII/FiniteGraph.lean#L51"
+   }
+  ],
+  "fiii-noncommuting-completions": [
+   {
+    "project": "z20124594-438aaaf6",
+    "declaration": "SixBirdsIII.noncommuting_completions",
+    "module": "SixBirdsIII.CompletionExamples",
+    "source": "vendor/z20124594-438aaaf6/SixBirdsIII/CompletionExamples.lean#L40"
+   }
+  ],
+  "fiii-saturation": [
+   {
+    "project": "z20124594-438aaaf6",
+    "declaration": "SixBirdsIII.idempotent_saturation",
+    "module": "SixBirdsIII.Completion",
+    "source": "vendor/z20124594-438aaaf6/SixBirdsIII/Completion.lean#L7"
+   }
+  ],
+  "fiii-strict-extension": [
+   {
+    "project": "z20124594-438aaaf6",
+    "declaration": "SixBirdsIII.factorization_defect_equivalence",
+    "module": "SixBirdsIII.Defects",
+    "source": "vendor/z20124594-438aaaf6/SixBirdsIII/Defects.lean#L31"
+   },
+   {
+    "project": "z20124594-438aaaf6",
+    "declaration": "SixBirdsIII.strict_extension_nonfactorization",
+    "module": "SixBirdsIII.Strictness",
+    "source": "vendor/z20124594-438aaaf6/SixBirdsIII/Strictness.lean#L11"
+   }
+  ],
+  "fiv-cer-converse": [
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_converse_closed_witness",
+    "module": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/ClosureRealityBoundary.lean#L449"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_converse_failure_iff_closed_not_bare",
+    "module": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/ClosureRealityBoundary.lean#L287"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_no_go_iff_nonidentity_extensive_operator",
+    "module": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/ClosureRealityBoundary.lean#L588"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_no_go_of_nonidentity_closure",
+    "module": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/ClosureRealityBoundary.lean#L331"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_no_go_of_nonidentity_extensive_operator",
+    "module": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/ClosureRealityBoundary.lean#L495"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.finite_cer_converse_instance",
+    "module": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/ClosureRealityBoundary.lean#L465"
+   }
+  ],
+  "fiv-cer-direct": [
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_direct_failure_iff_nonidentity_operator",
+    "module": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/ClosureRealityBoundary.lean#L627"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_direct_no_go_of_nonidentity_operator",
+    "module": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/ClosureRealityBoundary.lean#L606"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_direct_reduct_witness",
+    "module": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/ClosureRealityBoundary.lean#L440"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.finite_cer_direct_instance",
+    "module": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/ClosureRealityBoundary.lean#L457"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.finite_cer_paper_bundle",
+    "module": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/ClosureRealityBoundary.lean#L474"
+   }
+  ],
+  "fiv-duality-fixity": [
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.duality_fixity_direct",
+    "module": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/Symmetry/DualityFixity.lean#L59"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.duality_fixity_direct_without_anti_invariance",
+    "module": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/Symmetry/DualityFixity.lean#L766"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.duality_fixity_identity_involution",
+    "module": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/Symmetry/DualityFixity.lean#L463"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.duality_fixity_minus_one_eigen_counterexample",
+    "module": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/Symmetry/DualityFixity.lean#L622"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.duality_fixity_no_minus_one_eigen",
+    "module": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/Symmetry/DualityFixity.lean#L566"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.duality_ladder_exists_iff_readout_vanishes",
+    "module": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/Symmetry/DualityFixity.lean#L698"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.finite_duality_fixity_identity_involution",
+    "module": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/Symmetry/DualityFixity.lean#L493"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.rational_psd_duality_fixity",
+    "module": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/Symmetry/DualityFixity.lean#L397"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.rational_psd_ledger_nonzero",
+    "module": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/Symmetry/DualityFixity.lean#L385"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.rational_trace_weighted_rank_one",
+    "module": "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/Symmetry/DualityFixity.lean#L279"
+   }
+  ],
+  "fiv-f53-retained": [
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.aor_realisability_unique_fixed_point_predicate",
+    "module": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/ClosureRealityBoundary.lean#L657"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.aor_saturation_cer_both_fail",
+    "module": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/ClosureRealityBoundary.lean#L741"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_both_implications_iff_fixed_point_predicate",
+    "module": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/ClosureRealityBoundary.lean#L646"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.clSB_fixed_iff_structural_defect_zero",
+    "module": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/ClosureRealityBoundary.lean#L160"
+   },
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.closed_iff_aor",
+    "module": "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/ClosureRealityBoundary.lean#L191"
+   }
+  ],
+  "fiv-surjective-descent": [
+   {
+    "project": "z20713186-p2fiv",
+    "declaration": "SixBirdsMetaMath.FoundationsIV.Transport.DescentRepair.paper_descent_repair_normal_form_maps",
+    "module": "SixBirdsMetaMath.FoundationsIV.Transport.DescentRepair",
+    "source": "vendor/z20713186-p2fiv/SixBirdsMetaMath/FoundationsIV/Transport/DescentRepair.lean#L359"
+   }
+  ],
+  "flatten-confluence-why": [
+   {
+    "project": "z19061344-11a384d9",
+    "declaration": "ConfluenceFlat.FiniteARS.confluent_iff_elementaryFlat_of_terminating",
+    "module": "ConfluenceFlat.Termination",
+    "source": "vendor/z19061344-11a384d9/ConfluenceFlat/Termination.lean#L41"
+   },
+   {
+    "project": "z19061344-11a384d9",
+    "declaration": "ConfluenceFlat.FiniteARS.confluent_iff_uniqueNormalForms_of_normalizing",
+    "module": "ConfluenceFlat.Termination",
+    "source": "vendor/z19061344-11a384d9/ConfluenceFlat/Termination.lean#L61"
+   },
+   {
+    "project": "z19061344-11a384d9",
+    "declaration": "ConfluenceFlat.FiniteARS.confluent_of_terminating_localConfluent",
+    "module": "ConfluenceFlat.Termination",
+    "source": "vendor/z19061344-11a384d9/ConfluenceFlat/Termination.lean#L24"
+   },
+   {
+    "project": "z19061344-11a384d9",
+    "declaration": "ConfluenceFlat.FiniteARS.elementaryFlat_of_localConfluent",
+    "module": "ConfluenceFlat.Core",
+    "source": "vendor/z19061344-11a384d9/ConfluenceFlat/Core.lean#L47"
+   },
+   {
+    "project": "z19061344-11a384d9",
+    "declaration": "ConfluenceFlat.FiniteARS.existsUniqueNormalFormFrom_of_terminating_elementaryFlat",
+    "module": "ConfluenceFlat.Termination",
+    "source": "vendor/z19061344-11a384d9/ConfluenceFlat/Termination.lean#L66"
+   },
+   {
+    "project": "z19061344-11a384d9",
+    "declaration": "ConfluenceFlat.FiniteARS.localConfluent_of_elementaryFlat",
+    "module": "ConfluenceFlat.Core",
+    "source": "vendor/z19061344-11a384d9/ConfluenceFlat/Core.lean#L52"
+   }
+  ],
+  "flatten-normal-forms": [
+   {
+    "project": "z19061344-11a384d9",
+    "declaration": "ConfluenceFlat.FiniteARS.confluent_iff_elementaryFlat_of_terminating",
+    "module": "ConfluenceFlat.Termination",
+    "source": "vendor/z19061344-11a384d9/ConfluenceFlat/Termination.lean#L41"
+   },
+   {
+    "project": "z19061344-11a384d9",
+    "declaration": "ConfluenceFlat.FiniteARS.confluent_iff_uniqueNormalForms_of_normalizing",
+    "module": "ConfluenceFlat.Termination",
+    "source": "vendor/z19061344-11a384d9/ConfluenceFlat/Termination.lean#L61"
+   },
+   {
+    "project": "z19061344-11a384d9",
+    "declaration": "ConfluenceFlat.FiniteARS.confluent_of_terminating_localConfluent",
+    "module": "ConfluenceFlat.Termination",
+    "source": "vendor/z19061344-11a384d9/ConfluenceFlat/Termination.lean#L24"
+   },
+   {
+    "project": "z19061344-11a384d9",
+    "declaration": "ConfluenceFlat.FiniteARS.existsUniqueNormalFormFrom_of_terminating_elementaryFlat",
+    "module": "ConfluenceFlat.Termination",
+    "source": "vendor/z19061344-11a384d9/ConfluenceFlat/Termination.lean#L66"
+   }
+  ],
+  "fv-e1-clock": [
+   {
+    "project": "z22248766-e9ec6abf",
+    "declaration": "SixBirdsFoundationsV.Instances.clockedStrictExtensions",
+    "module": "SixBirdsFoundationsV.Instances.E1Periodic",
+    "source": "vendor/z22248766-e9ec6abf/SixBirdsFoundationsV/Instances/E1Periodic.lean#L380"
+   },
+   {
+    "project": "z22248766-e9ec6abf",
+    "declaration": "SixBirdsFoundationsV.Instances.clockedTrajectory",
+    "module": "SixBirdsFoundationsV.Instances.E1Periodic",
+    "source": "vendor/z22248766-e9ec6abf/SixBirdsFoundationsV/Instances/E1Periodic.lean#L139"
+   },
+   {
+    "project": "z22248766-e9ec6abf",
+    "declaration": "SixBirdsFoundationsV.Instances.clockedUnbounded",
+    "module": "SixBirdsFoundationsV.Instances.E1Periodic",
+    "source": "vendor/z22248766-e9ec6abf/SixBirdsFoundationsV/Instances/E1Periodic.lean#L363"
+   },
+   {
+    "project": "z22248766-e9ec6abf",
+    "declaration": "SixBirdsFoundationsV.Instances.clockedUnitCarried",
+    "module": "SixBirdsFoundationsV.Instances.E1Periodic",
+    "source": "vendor/z22248766-e9ec6abf/SixBirdsFoundationsV/Instances/E1Periodic.lean#L155"
+   }
+  ],
+  "fv-e13-transport": [
+   {
+    "project": "z22248766-e9ec6abf",
+    "declaration": "SixBirdsFoundationsV.Instances.E13Semantic.chain_length_bound",
+    "module": "SixBirdsFoundationsV.Instances.E13Semantic",
+    "source": "vendor/z22248766-e9ec6abf/SixBirdsFoundationsV/Instances/E13Semantic.lean#L170"
+   },
+   {
+    "project": "z22248766-e9ec6abf",
+    "declaration": "SixBirdsFoundationsV.Instances.E13Semantic.chain_obstruction_bound",
+    "module": "SixBirdsFoundationsV.Instances.E13Semantic",
+    "source": "vendor/z22248766-e9ec6abf/SixBirdsFoundationsV/Instances/E13Semantic.lean#L159"
+   },
+   {
+    "project": "z22248766-e9ec6abf",
+    "declaration": "SixBirdsFoundationsV.Instances.E13Semantic.compose_payment",
+    "module": "SixBirdsFoundationsV.Instances.E13Semantic",
+    "source": "vendor/z22248766-e9ec6abf/SixBirdsFoundationsV/Instances/E13Semantic.lean#L49"
+   }
+  ],
+  "fv-e3": [
+   {
+    "project": "z22248766-e9ec6abf",
+    "declaration": "SixBirdsFoundationsV.Instances.eventExecutedReinstatement",
+    "module": "SixBirdsFoundationsV.Instances.E3Executed",
+    "source": "vendor/z22248766-e9ec6abf/SixBirdsFoundationsV/Instances/E3Executed.lean#L187"
+   },
+   {
+    "project": "z22248766-e9ec6abf",
+    "declaration": "SixBirdsFoundationsV.Instances.eventHistoryAgrees",
+    "module": "SixBirdsFoundationsV.Instances.E3Executed",
+    "source": "vendor/z22248766-e9ec6abf/SixBirdsFoundationsV/Instances/E3Executed.lean#L162"
+   },
+   {
+    "project": "z22248766-e9ec6abf",
+    "declaration": "SixBirdsFoundationsV.Instances.eventRepair",
+    "module": "SixBirdsFoundationsV.Instances.E3Executed",
+    "source": "vendor/z22248766-e9ec6abf/SixBirdsFoundationsV/Instances/E3Executed.lean#L81"
+   }
+  ],
+  "fvi-collatz-split": [
+   {
+    "project": "z22254288-624b7f17",
+    "declaration": "SixBirdsFoundationsVI.Instances.Collatz.first_formula",
+    "module": "SixBirdsFoundationsVI.Instances.Collatz",
+    "source": "vendor/z22254288-624b7f17/SixBirdsFoundationsVI/Instances/Collatz.lean#L129"
+   },
+   {
+    "project": "z22254288-624b7f17",
+    "declaration": "SixBirdsFoundationsVI.Instances.Collatz.split_pair",
+    "module": "SixBirdsFoundationsVI.Instances.Collatz",
+    "source": "vendor/z22254288-624b7f17/SixBirdsFoundationsVI/Instances/Collatz.lean#L151"
+   },
+   {
+    "project": "z22254288-624b7f17",
+    "declaration": "SixBirdsFoundationsVI.Instances.Collatz.split_pair_next_exponent",
+    "module": "SixBirdsFoundationsVI.Instances.Collatz",
+    "source": "vendor/z22254288-624b7f17/SixBirdsFoundationsVI/Instances/Collatz.lean#L177"
+   },
+   {
+    "project": "z22254288-624b7f17",
+    "declaration": "SixBirdsFoundationsVI.Instances.Collatz.split_pair_prior_exponent",
+    "module": "SixBirdsFoundationsVI.Instances.Collatz",
+    "source": "vendor/z22254288-624b7f17/SixBirdsFoundationsVI/Instances/Collatz.lean#L183"
+   }
+  ],
+  "fvii-admission": [
+   {
+    "project": "z22254856-741e8f35",
+    "declaration": "FoundationsVII.Semantics.AdmissionRules.confluent",
+    "module": "FoundationsVII.Semantics.Admission",
+    "source": "vendor/z22254856-741e8f35/FoundationsVII/Semantics/Admission.lean#L69"
+   },
+   {
+    "project": "z22254856-741e8f35",
+    "declaration": "FoundationsVII.Semantics.AdmissionRules.unique_fixed_point",
+    "module": "FoundationsVII.Semantics.Admission",
+    "source": "vendor/z22254856-741e8f35/FoundationsVII/Semantics/Admission.lean#L72"
+   }
+  ],
+  "fvii-admission-local": [
+   {
+    "project": "z22254856-741e8f35",
+    "declaration": "FoundationsVII.Semantics.AdmissionRules.locallyConfluent",
+    "module": "FoundationsVII.Semantics.Admission",
+    "source": "vendor/z22254856-741e8f35/FoundationsVII/Semantics/Admission.lean#L62"
+   },
+   {
+    "project": "z22254856-741e8f35",
+    "declaration": "FoundationsVII.Semantics.AdmissionRules.terminates",
+    "module": "FoundationsVII.Semantics.Admission",
+    "source": "vendor/z22254856-741e8f35/FoundationsVII/Semantics/Admission.lean#L32"
+   }
+  ],
+  "fvii-disabling": [
+   {
+    "project": "z22254856-741e8f35",
+    "declaration": "FoundationsVII.Semantics.disabling_not_local",
+    "module": "FoundationsVII.Semantics.Admission",
+    "source": "vendor/z22254856-741e8f35/FoundationsVII/Semantics/Admission.lean#L116"
+   }
+  ],
+  "fvii-disabling-terminals": [
+   {
+    "project": "z22254856-741e8f35",
+    "declaration": "FoundationsVII.Semantics.disabling_two_fixed_points",
+    "module": "FoundationsVII.Semantics.Admission",
+    "source": "vendor/z22254856-741e8f35/FoundationsVII/Semantics/Admission.lean#L152"
+   }
+  ],
+  "fvii-strict-join": [
+   {
+    "project": "z22254856-741e8f35",
+    "declaration": "FoundationsVII.Semantics.strict_iff_split_pairs",
+    "module": "FoundationsVII.Semantics.Join",
+    "source": "vendor/z22254856-741e8f35/FoundationsVII/Semantics/Join.lean#L99"
+   }
+  ],
+  "fviii-autonomy-core": [
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.Dynamics.autonomy_of_genuine_merge",
+    "module": "LessMore.Dynamics.Autonomy",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Dynamics/Autonomy.lean#L32"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.Toys.AutonomyByForgetting.autonomy_by_forgetting",
+    "module": "LessMore.Toys.AutonomyByForgetting",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Toys/AutonomyByForgetting.lean#L86"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.Toys.AutonomyByForgetting.coarse_lawful",
+    "module": "LessMore.Toys.AutonomyByForgetting",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Toys/AutonomyByForgetting.lean#L70"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.Toys.AutonomyByForgetting.coarse_macro_nonconstant",
+    "module": "LessMore.Toys.AutonomyByForgetting",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Toys/AutonomyByForgetting.lean#L76"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.Toys.AutonomyByForgetting.fine_not_lawful",
+    "module": "LessMore.Toys.AutonomyByForgetting",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Toys/AutonomyByForgetting.lean#L61"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.Toys.AutonomyByForgetting.genuine_merge",
+    "module": "LessMore.Toys.AutonomyByForgetting",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Toys/AutonomyByForgetting.lean#L81"
+   }
+  ],
+  "fviii-descent": [
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.descended_law_unique_on_image",
+    "module": "LessMore.Descent",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Descent.lean#L116"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.lawDescends_iff_noSplitPair",
+    "module": "LessMore.Descent",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Descent.lean#L71"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.noSplitPair_iff_obstructionEmpty",
+    "module": "LessMore.Descent",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Descent.lean#L42"
+   }
+  ],
+  "fviii-exchange": [
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.Toys.ExchangeCountermodels.no_gain_only_inverse_rate",
+    "module": "LessMore.Toys.ExchangeCountermodels",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Toys/ExchangeCountermodels.lean#L134"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.Toys.ExchangeCountermodels.no_loss_added_exchange_rate",
+    "module": "LessMore.Toys.ExchangeCountermodels",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Toys/ExchangeCountermodels.lean#L121"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.Toys.ExchangeCountermodels.no_loss_only_exchange_rate",
+    "module": "LessMore.Toys.ExchangeCountermodels",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Toys/ExchangeCountermodels.lean#L115"
+   }
+  ],
+  "fviii-least-coarsening": [
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.Toys.AutonomyByForgetting.stable_closure_shape",
+    "module": "LessMore.Toys.AutonomyByForgetting",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Toys/AutonomyByForgetting.lean#L139"
+   }
+  ],
+  "fviii-product": [
+   {
+    "project": "z23097904-392c3828",
+    "declaration": "LadderCompose.ReachedTower.DLC_T4_sharp_product_law_proved",
+    "module": "LadderCompose.ProductBound",
+    "source": "vendor/z23097904-392c3828/LadderCompose/ProductBound.lean#L150"
+   },
+   {
+    "project": "z23097904-392c3828",
+    "declaration": "LadderCompose.Toys.ProductSharp.LCM_07_sharp_constant_one",
+    "module": "LadderCompose.Toys.ProductSharp",
+    "source": "vendor/z23097904-392c3828/LadderCompose/Toys/ProductSharp.lean#L171"
+   }
+  ],
+  "fviii-repairs": [
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.source_repair_lawful",
+    "module": "LessMore.Repair",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Repair.lean#L35"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.source_repair_minimal",
+    "module": "LessMore.Repair",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Repair.lean#L69"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.source_repair_retains",
+    "module": "LessMore.Repair",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Repair.lean#L27"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.source_repair_split_iff_hasSplitPair",
+    "module": "LessMore.Repair",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Repair.lean#L54"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.source_repair_strict_of_split",
+    "module": "LessMore.Repair",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Repair.lean#L43"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.target_repair_factor_unique",
+    "module": "LessMore.Repair",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Repair.lean#L173"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.target_repair_lawful",
+    "module": "LessMore.Repair",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Repair.lean#L115"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.target_repair_minimal",
+    "module": "LessMore.Repair",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Repair.lean#L185"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.target_repair_rel_eq_of_noSplitPair",
+    "module": "LessMore.Repair",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Repair.lean#L147"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.target_repair_strict_of_split",
+    "module": "LessMore.Repair",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Repair.lean#L208"
+   },
+   {
+    "project": "z23097904-f8f0a5ad",
+    "declaration": "LessMore.target_repair_universal",
+    "module": "LessMore.Repair",
+    "source": "vendor/z23097904-f8f0a5ad/LessMore/Repair.lean#L160"
+   }
+  ],
+  "fviii-tower": [
+   {
+    "project": "z23097904-392c3828",
+    "declaration": "LadderCompose.MultiRungPrefix.DLC_T10_multirung_accumulation_of_rungData",
+    "module": "LadderCompose.MultiRung",
+    "source": "vendor/z23097904-392c3828/LadderCompose/MultiRung.lean#L361"
+   },
+   {
+    "project": "z23097904-392c3828",
+    "declaration": "LadderCompose.MultiRungPrefix.DLC_T10_multirung_telescoping_and_accumulation",
+    "module": "LadderCompose.MultiRung",
+    "source": "vendor/z23097904-392c3828/LadderCompose/MultiRung.lean#L334"
+   }
+  ],
+  "holonomy-loop-action": [
+   {
+    "project": "z22335922-572d6018",
+    "declaration": "HolonomyMemory.loopAsymmetry_exhibits_movedPredictive_fixedCurrent",
+    "module": "HolonomyMemory.Asymmetry",
+    "source": "vendor/z22335922-572d6018/HolonomyMemory/Asymmetry.lean#L36"
+   },
+   {
+    "project": "z22335922-572d6018",
+    "declaration": "HolonomyMemory.predictiveToCurrent_commutes_with_loopAction",
+    "module": "HolonomyMemory.Loops",
+    "source": "vendor/z22335922-572d6018/HolonomyMemory/Loops.lean#L36"
+   }
+  ],
+  "holonomy-loop-witness": [
+   {
+    "project": "z22335922-572d6018",
+    "declaration": "HolonomyMemory.loopAsymmetry_implies_predictiveWitness",
+    "module": "HolonomyMemory.Asymmetry",
+    "source": "vendor/z22335922-572d6018/HolonomyMemory/Asymmetry.lean#L74"
+   },
+   {
+    "project": "z22335922-572d6018",
+    "declaration": "HolonomyMemory.loopAsymmetry_implies_strictRefinement",
+    "module": "HolonomyMemory.Asymmetry",
+    "source": "vendor/z22335922-572d6018/HolonomyMemory/Asymmetry.lean#L66"
+   }
+  ],
+  "holonomy-predictive-transport": [
+   {
+    "project": "z22335922-572d6018",
+    "declaration": "HolonomyMemory.futurePredictiveEquiv_push",
+    "module": "HolonomyMemory.Transport",
+    "source": "vendor/z22335922-572d6018/HolonomyMemory/Transport.lean#L25"
+   },
+   {
+    "project": "z22335922-572d6018",
+    "declaration": "HolonomyMemory.predictiveToCurrent_commutes_with_transport",
+    "module": "HolonomyMemory.Transport",
+    "source": "vendor/z22335922-572d6018/HolonomyMemory/Transport.lean#L92"
+   },
+   {
+    "project": "z22335922-572d6018",
+    "declaration": "HolonomyMemory.predictiveTransport_compose",
+    "module": "HolonomyMemory.Transport",
+    "source": "vendor/z22335922-572d6018/HolonomyMemory/Transport.lean#L111"
+   },
+   {
+    "project": "z22335922-572d6018",
+    "declaration": "HolonomyMemory.predictiveTransport_id",
+    "module": "HolonomyMemory.Transport",
+    "source": "vendor/z22335922-572d6018/HolonomyMemory/Transport.lean#L105"
+   }
+  ],
+  "holonomy-transport": [
+   {
+    "project": "z22335922-572d6018",
+    "declaration": "HolonomyMemory.currentCompatible_iff_transport_exists",
+    "module": "HolonomyMemory.Transport",
+    "source": "vendor/z22335922-572d6018/HolonomyMemory/Transport.lean#L151"
+   }
+  ],
+  "holonomy-witness": [
+   {
+    "project": "z22335922-572d6018",
+    "declaration": "HolonomyMemory.strictRefinement_iff_nonempty_predictiveWitness",
+    "module": "HolonomyMemory.Witnesses",
+    "source": "vendor/z22335922-572d6018/HolonomyMemory/Witnesses.lean#L59"
+   }
+  ],
+  "incompleteness-switch-ledger": [
+   {
+    "project": "z19201834-d022a572",
+    "declaration": "ClosureFrontier.TheoremTrack.package_switch_budget",
+    "module": "ClosureFrontier.TheoremTrack.Dynamics",
+    "source": "vendor/z19201834-d022a572/ClosureFrontier/TheoremTrack/Dynamics.lean#L39"
+   }
+  ],
+  "incompleteness-switch-sharpness": [
+   {
+    "project": "z19201834-d022a572",
+    "declaration": "ClosureFrontier.TheoremTrack.alternating_budget_sharp",
+    "module": "ClosureFrontier.TheoremTrack.Dynamics",
+    "source": "vendor/z19201834-d022a572/ClosureFrontier/TheoremTrack/Dynamics.lean#L164"
+   }
+  ],
+  "lay-affinity-walk": [
+   {
+    "project": "z23131874-d3d6b326",
+    "declaration": "SPT.hiddenDrive_arrow_zero",
+    "module": "SPT.AffinityBoundary",
+    "source": "vendor/z23131874-d3d6b326/SPT/AffinityBoundary.lean#L40"
+   },
+   {
+    "project": "z23131874-d3d6b326",
+    "declaration": "SPT.nonzero_stationary_arrow_requires_affinity_walk",
+    "module": "SPT.ReversibleStationary",
+    "source": "vendor/z23131874-d3d6b326/SPT/ReversibleStationary.lean#L125"
+   },
+   {
+    "project": "z23131874-d3d6b326",
+    "declaration": "SPT.positive_stationary_all_arrows_zero_iff",
+    "module": "SPT.ReversibleStationary",
+    "source": "vendor/z23131874-d3d6b326/SPT/ReversibleStationary.lean#L138"
+   }
+  ],
+  "lay-compilation": [
+   {
+    "project": "z23131874-d3d6b326",
+    "declaration": "SPT.finite_markov_composite_compilation",
+    "module": "SPT.MainCompilation",
+    "source": "vendor/z23131874-d3d6b326/SPT/MainCompilation.lean#L89"
+   }
+  ],
+  "lay-compilation-obstructions": [
+   {
+    "project": "z23131874-d3d6b326",
+    "declaration": "SPT.no_faithful_compilation_after_collision",
+    "module": "SPT.CompilationBoundary",
+    "source": "vendor/z23131874-d3d6b326/SPT/CompilationBoundary.lean#L68"
+   },
+   {
+    "project": "z23131874-d3d6b326",
+    "declaration": "SPT.no_full_audit_observed_path_identity_compilation",
+    "module": "SPT.LagTwoAuditBoundary",
+    "source": "vendor/z23131874-d3d6b326/SPT/LagTwoAuditBoundary.lean#L218"
+   },
+   {
+    "project": "z23131874-d3d6b326",
+    "declaration": "SPT.reflected_empirical_package_family_countable",
+    "module": "SPT.PackageFamilyBoundary",
+    "source": "vendor/z23131874-d3d6b326/SPT/PackageFamilyBoundary.lean#L72"
+   }
+  ],
+  "lay-protocol": [
+   {
+    "project": "z23131874-d3d6b326",
+    "declaration": "SPT.periodicProtocol_physical_path_arrow",
+    "module": "SPT.ScheduledProtocolPath",
+    "source": "vendor/z23131874-d3d6b326/SPT/ScheduledProtocolPath.lean#L84"
+   },
+   {
+    "project": "z23131874-d3d6b326",
+    "declaration": "SPT.periodicProtocol_physical_path_law",
+    "module": "SPT.ScheduledProtocolPath",
+    "source": "vendor/z23131874-d3d6b326/SPT/ScheduledProtocolPath.lean#L73"
+   }
+  ],
+  "lay-protocol-strictness": [
+   {
+    "project": "z23131874-d3d6b326",
+    "declaration": "SPT.identity_three_phase_observed_arrow_zero",
+    "module": "SPT.ScheduledProtocolControl",
+    "source": "vendor/z23131874-d3d6b326/SPT/ScheduledProtocolControl.lean#L44"
+   },
+   {
+    "project": "z23131874-d3d6b326",
+    "declaration": "SPT.identity_three_phase_physical_arrow_infinite",
+    "module": "SPT.ScheduledProtocolControl",
+    "source": "vendor/z23131874-d3d6b326/SPT/ScheduledProtocolControl.lean#L24"
+   }
+  ],
+  "lev-accounting": [
+   {
+    "project": "z23097946-3c123283",
+    "declaration": "LeverageLayers.derivation_preserves",
+    "module": "LeverageLayers.Dependency",
+    "source": "vendor/z23097946-3c123283/LeverageLayers/Dependency.lean#L38"
+   },
+   {
+    "project": "z23097946-3c123283",
+    "declaration": "LeverageLayers.sound_move_preserves",
+    "module": "LeverageLayers.Dependency",
+    "source": "vendor/z23097946-3c123283/LeverageLayers/Dependency.lean#L21"
+   }
+  ],
+  "lev-accounting-composition": [
+   {
+    "project": "z23097946-3c123283",
+    "declaration": "LeverageLayers.conjunctive_oracleFree",
+    "module": "LeverageLayers.Dependency",
+    "source": "vendor/z23097946-3c123283/LeverageLayers/Dependency.lean#L65"
+   },
+   {
+    "project": "z23097946-3c123283",
+    "declaration": "LeverageLayers.sequential_oracleFree",
+    "module": "LeverageLayers.Dependency",
+    "source": "vendor/z23097946-3c123283/LeverageLayers/Dependency.lean#L57"
+   }
+  ],
+  "lev-board": [
+   {
+    "project": "z23097946-3c123283",
+    "declaration": "LeverageLayers.Chessboard.kernel_finrank",
+    "module": "LeverageLayers.Witnesses.ChessboardUniqueness",
+    "source": "vendor/z23097946-3c123283/LeverageLayers/Witnesses/ChessboardUniqueness.lean#L93"
+   },
+   {
+    "project": "z23097946-3c123283",
+    "declaration": "LeverageLayers.Chessboard.kernel_unique",
+    "module": "LeverageLayers.Witnesses.ChessboardUniqueness",
+    "source": "vendor/z23097946-3c123283/LeverageLayers/Witnesses/ChessboardUniqueness.lean#L67"
+   }
+  ],
+  "lev-composition": [
+   {
+    "project": "z23097946-3c123283",
+    "declaration": "LeverageLayers.Certificate.conjunctive",
+    "module": "LeverageLayers.Certificate",
+    "source": "vendor/z23097946-3c123283/LeverageLayers/Certificate.lean#L50"
+   },
+   {
+    "project": "z23097946-3c123283",
+    "declaration": "LeverageLayers.Certificate.sequential",
+    "module": "LeverageLayers.Certificate",
+    "source": "vendor/z23097946-3c123283/LeverageLayers/Certificate.lean#L36"
+   }
+  ],
+  "lev-controls": [
+   {
+    "project": "z23097946-3c123283",
+    "declaration": "LeverageLayers.controls_force_distinctions",
+    "module": "LeverageLayers.Controls",
+    "source": "vendor/z23097946-3c123283/LeverageLayers/Controls.lean#L13"
+   }
+  ],
+  "lev-ladder": [
+   {
+    "project": "z23097946-3c123283",
+    "declaration": "LeverageLayers.ObligationLadder.sound",
+    "module": "LeverageLayers.Ladder",
+    "source": "vendor/z23097946-3c123283/LeverageLayers/Ladder.lean#L16"
+   }
+  ],
+  "lev-soundness": [
+   {
+    "project": "z23097946-3c123283",
+    "declaration": "LeverageLayers.Certificate.conclusion",
+    "module": "LeverageLayers.Certificate",
+    "source": "vendor/z23097946-3c123283/LeverageLayers/Certificate.lean#L26"
+   },
+   {
+    "project": "z23097946-3c123283",
+    "declaration": "LeverageLayers.certificate_soundness",
+    "module": "LeverageLayers.Certificate",
+    "source": "vendor/z23097946-3c123283/LeverageLayers/Certificate.lean#L31"
+   }
+  ],
+  "needle-dictionary-repair": [
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.MainCore.greedy_repair_from_dictionary_frame",
+    "module": "SixBirdsNeedles.MainCore.DictionaryRepair",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/MainCore/DictionaryRepair.lean#L62"
+   },
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.MainCore.greedy_termination_from_dictionary_frame",
+    "module": "SixBirdsNeedles.MainCore.DictionaryRepair",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/MainCore/DictionaryRepair.lean#L170"
+   },
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.MainCore.greedy_termination_from_dictionary_frame_finrank",
+    "module": "SixBirdsNeedles.MainCore.DictionaryRepair",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/MainCore/DictionaryRepair.lean#L227"
+   },
+   {
+    "project": "z20713663-5790d619",
+    "declaration": "SixBirdsNeedles.MainCore.greedy_termination_from_dictionary_frame_min",
+    "module": "SixBirdsNeedles.MainCore.DictionaryRepair",
+    "source": "vendor/z20713663-5790d619/SixBirdsNeedles/MainCore/DictionaryRepair.lean#L259"
+   }
+  ],
+  "neutrino-allocation": [
+   {
+    "project": "z23161612-9700f800",
+    "declaration": "TruncGaussProof.covariance_solve_allocation_sum",
+    "module": "TruncGaussProof.CovarianceLedger",
+    "source": "vendor/z23161612-9700f800/TruncGaussProof/CovarianceLedger.lean#L42"
+   },
+   {
+    "project": "z23161612-9700f800",
+    "declaration": "TruncGaussProof.covariance_solve_eq_inverse",
+    "module": "TruncGaussProof.CovarianceLedger",
+    "source": "vendor/z23161612-9700f800/TruncGaussProof/CovarianceLedger.lean#L23"
+   },
+   {
+    "project": "z23161612-9700f800",
+    "declaration": "TruncGaussProof.groupedQuadraticDifference_with_remainder",
+    "module": "TruncGaussProof.CovarianceLedger",
+    "source": "vendor/z23161612-9700f800/TruncGaussProof/CovarianceLedger.lean#L67"
+   }
+  ],
+  "ng-affinity": [
+   {
+    "project": "z19187776-cdf5e225",
+    "declaration": "SixBirdsNoGo.RealGraph.exact_closedWalk_zero",
+    "module": "SixBirdsNoGo.RealGraphExactness",
+    "source": "vendor/z19187776-cdf5e225/SixBirdsNoGo/RealGraphExactness.lean#L34"
+   }
+  ],
+  "ng-bounded-interface": [
+   {
+    "project": "z19187776-cdf5e225",
+    "declaration": "SixBirdsNoGo.FiniteImage.definable_cardinality",
+    "module": "SixBirdsNoGo.FiniteImageDefinability",
+    "source": "vendor/z19187776-cdf5e225/SixBirdsNoGo/FiniteImageDefinability.lean#L50"
+   },
+   {
+    "project": "z19187776-cdf5e225",
+    "declaration": "SixBirdsNoGo.FiniteImage.no_infinite_distinct_sequence",
+    "module": "SixBirdsNoGo.FiniteImageDefinability",
+    "source": "vendor/z19187776-cdf5e225/SixBirdsNoGo/FiniteImageDefinability.lean#L56"
+   }
+  ],
+  "ng-contraction": [
+   {
+    "project": "z19187776-cdf5e225",
+    "declaration": "SixBirdsNoGo.RealProbability.contractive_separation",
+    "module": "SixBirdsNoGo.RealTVContraction",
+    "source": "vendor/z19187776-cdf5e225/SixBirdsNoGo/RealTVContraction.lean#L144"
+   },
+   {
+    "project": "z19187776-cdf5e225",
+    "declaration": "SixBirdsNoGo.RealProbability.contractive_stationary_unique",
+    "module": "SixBirdsNoGo.RealTVContraction",
+    "source": "vendor/z19187776-cdf5e225/SixBirdsNoGo/RealTVContraction.lean#L155"
+   },
+   {
+    "project": "z19187776-cdf5e225",
+    "declaration": "SixBirdsNoGo.RealProbability.dobrushin_contraction",
+    "module": "SixBirdsNoGo.RealTVContraction",
+    "source": "vendor/z19187776-cdf5e225/SixBirdsNoGo/RealTVContraction.lean#L138"
+   }
+  ],
+  "ng-deficit": [
+   {
+    "project": "z19187776-cdf5e225",
+    "declaration": "SixBirdsNoGo.RealProbability.closureTheorem",
+    "module": "SixBirdsNoGo.RealClosure",
+    "source": "vendor/z19187776-cdf5e225/SixBirdsNoGo/RealClosure.lean#L278"
+   },
+   {
+    "project": "z19187776-cdf5e225",
+    "declaration": "SixBirdsNoGo.RealProbability.closure_variational_minimum",
+    "module": "SixBirdsNoGo.RealClosure",
+    "source": "vendor/z19187776-cdf5e225/SixBirdsNoGo/RealClosure.lean#L199"
+   },
+   {
+    "project": "z19187776-cdf5e225",
+    "declaration": "SixBirdsNoGo.RealProbability.conditionalInfo_eq_bestObjective",
+    "module": "SixBirdsNoGo.RealClosure",
+    "source": "vendor/z19187776-cdf5e225/SixBirdsNoGo/RealClosure.lean#L94"
+   },
+   {
+    "project": "z19187776-cdf5e225",
+    "declaration": "SixBirdsNoGo.RealProbability.conditionalInfo_positive_of_distinct_fiber_rows",
+    "module": "SixBirdsNoGo.RealClosure",
+    "source": "vendor/z19187776-cdf5e225/SixBirdsNoGo/RealClosure.lean#L251"
+   },
+   {
+    "project": "z19187776-cdf5e225",
+    "declaration": "SixBirdsNoGo.RealProbability.finiteObjective_eq_zero_iff",
+    "module": "SixBirdsNoGo.RealClosure",
+    "source": "vendor/z19187776-cdf5e225/SixBirdsNoGo/RealClosure.lean#L222"
+   }
+  ],
+  "ng-dpi": [
+   {
+    "project": "z19187776-cdf5e225",
+    "declaration": "SixBirdsNoGo.RealProbability.KL_pushforward_le",
+    "module": "SixBirdsNoGo.RealFiniteKL",
+    "source": "vendor/z19187776-cdf5e225/SixBirdsNoGo/RealFiniteKL.lean#L265"
+   },
+   {
+    "project": "z19187776-cdf5e225",
+    "declaration": "SixBirdsNoGo.RealProbability.markovArrowDPI",
+    "module": "SixBirdsNoGo.RealMarkovPaths",
+    "source": "vendor/z19187776-cdf5e225/SixBirdsNoGo/RealMarkovPaths.lean#L37"
+   }
+  ],
+  "ng-forest": [
+   {
+    "project": "z19187776-cdf5e225",
+    "declaration": "SixBirdsNoGo.RealGraph.forest_exact",
+    "module": "SixBirdsNoGo.RealGraphExactness",
+    "source": "vendor/z19187776-cdf5e225/SixBirdsNoGo/RealGraphExactness.lean#L66"
+   }
+  ],
+  "ng-idempotence": [
+   {
+    "project": "z19187776-cdf5e225",
+    "declaration": "SixBirdsNoGo.iterate_stabilizes_ext",
+    "module": "SixBirdsNoGo.Idempotence",
+    "source": "vendor/z19187776-cdf5e225/SixBirdsNoGo/Idempotence.lean#L31"
+   }
+  ],
+  "ng-protocol": [
+   {
+    "project": "z19187776-cdf5e225",
+    "declaration": "SixBirdsNoGo.RealProbability.detailedBalance_pathLaw_reversible",
+    "module": "SixBirdsNoGo.RealMarkovPaths",
+    "source": "vendor/z19187776-cdf5e225/SixBirdsNoGo/RealMarkovPaths.lean#L162"
+   },
+   {
+    "project": "z19187776-cdf5e225",
+    "declaration": "SixBirdsNoGo.RealProbability.protocolTrap",
+    "module": "SixBirdsNoGo.RealMarkovPaths",
+    "source": "vendor/z19187776-cdf5e225/SixBirdsNoGo/RealMarkovPaths.lean#L172"
+   }
+  ],
+  "notch-holonomy": [
+   {
+    "project": "z18495362-30cc59a8",
+    "declaration": "TimeWorld.example_holonomy",
+    "module": "TimeWorld.HolonomyNoGlobalTime",
+    "source": "vendor/z18495362-30cc59a8/TimeWorld/HolonomyNoGlobalTime.lean#L61"
+   },
+   {
+    "project": "z18495362-30cc59a8",
+    "declaration": "TimeWorld.example_no_global_potential",
+    "module": "TimeWorld.HolonomyNoGlobalTime",
+    "source": "vendor/z18495362-30cc59a8/TimeWorld/HolonomyNoGlobalTime.lean#L65"
+   },
+   {
+    "project": "z18495362-30cc59a8",
+    "declaration": "TimeWorld.no_global_potential_of_nonzero_closed_path",
+    "module": "TimeWorld.HolonomyNoGlobalTime",
+    "source": "vendor/z18495362-30cc59a8/TimeWorld/HolonomyNoGlobalTime.lean#L43"
+   },
+   {
+    "project": "z18495362-30cc59a8",
+    "declaration": "TimeWorld.no_global_potential_of_nonzero_triangle_holonomy",
+    "module": "TimeWorld.HolonomyNoGlobalTime",
+    "source": "vendor/z18495362-30cc59a8/TimeWorld/HolonomyNoGlobalTime.lean#L14"
+   }
+  ],
+  "plot-learned-obstruction": [
+   {
+    "project": "z18494974-d5089eec",
+    "declaration": "GeoSBT.macro_return_le_fiber_bound",
+    "module": "GeoSBT.PrototypeObstruction",
+    "source": "vendor/z18494974-d5089eec/GeoSBT/PrototypeObstruction.lean#L10"
+   },
+   {
+    "project": "z18494974-d5089eec",
+    "declaration": "GeoSBT.prototype_defect_ge_fiber_escape",
+    "module": "GeoSBT.PrototypeObstruction",
+    "source": "vendor/z18494974-d5089eec/GeoSBT/PrototypeObstruction.lean#L26"
+   }
+  ],
+  "protocol-canonical-reversibility": [
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.detailedBalance_canonicalK0",
+    "module": "SixBirds.Canonical",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/Canonical.lean#L33"
+   },
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.detailedBalance_canonicalK1",
+    "module": "SixBirds.Canonical",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/Canonical.lean#L36"
+   }
+  ],
+  "protocol-noncommuting": [
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.canonical_commutator_bound",
+    "module": "SixBirds.Canonical",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/Canonical.lean#L51"
+   },
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.canonical_commutator_entry",
+    "module": "SixBirds.Canonical",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/Canonical.lean#L39"
+   },
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.canonical_noncommuting",
+    "module": "SixBirds.Canonical",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/Canonical.lean#L43"
+   }
+  ],
+  "protocol-noncommuting-epr": [
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.canonical_strobe_path_rate",
+    "module": "SixBirds.PathAudit",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/PathAudit.lean#L22"
+   },
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.finiteEPR_canonical_strobe_formula",
+    "module": "SixBirds.Canonical",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/Canonical.lean#L93"
+   },
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.finiteEPR_canonical_strobe_gt_one_twentieth",
+    "module": "SixBirds.Canonical",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/Canonical.lean#L106"
+   }
+  ],
+  "protocol-path-rate": [
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.extendedPathKL_eq_mul_extendedEPR",
+    "module": "SixBirds.ExtendedEntropy",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/ExtendedEntropy.lean#L164"
+   },
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.stationary_reversalKL_rate",
+    "module": "SixBirds.ExtendedEntropy",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/ExtendedEntropy.lean#L189"
+   }
+  ],
+  "protocol-path-rate-consequences": [
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.extendedPathKL_eq_ofReal",
+    "module": "SixBirds.ExtendedEntropy",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/ExtendedEntropy.lean#L101"
+   },
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.extendedPathKL_eq_top_of_nonreciprocal",
+    "module": "SixBirds.ExtendedEntropy",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/ExtendedEntropy.lean#L116"
+   },
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.finitePathKL_zero_iff_detailedBalance",
+    "module": "SixBirds.PathAudit",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/PathAudit.lean#L30"
+   },
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.reciprocalSupport_of_detailedBalance",
+    "module": "SixBirds.Entropy",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/Entropy.lean#L37"
+   }
+  ],
+  "protocol-random-scan": [
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.observed_path_null_audit",
+    "module": "SixBirds.PathObservation",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/PathObservation.lean#L64"
+   },
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.protocol_trap",
+    "module": "SixBirds.Markov",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/Markov.lean#L99"
+   },
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.protocol_trap_entropy",
+    "module": "SixBirds.Entropy",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/Entropy.lean#L227"
+   }
+  ],
+  "protocol-strobe-support": [
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.reciprocalSupport_canonical_strobe",
+    "module": "SixBirds.Canonical",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/Canonical.lean#L78"
+   },
+   {
+    "project": "z18906901-2bf8c1a5",
+    "declaration": "SixBirds.stationary_canonical_strobe",
+    "module": "SixBirds.Canonical",
+    "source": "vendor/z18906901-2bf8c1a5/SixBirds/Canonical.lean#L74"
+   }
+  ],
+  "quantum-pinching": [
+   {
+    "project": "z18608832-3046d7f5",
+    "declaration": "Sbtq.recordPinch_eq_sum",
+    "module": "Sbtq.QuantumChannel",
+    "source": "vendor/z18608832-3046d7f5/Sbtq/QuantumChannel.lean#L36"
+   },
+   {
+    "project": "z18608832-3046d7f5",
+    "declaration": "Sbtq.recordPinch_fixed_iff",
+    "module": "Sbtq.QuantumChannel",
+    "source": "vendor/z18608832-3046d7f5/Sbtq/QuantumChannel.lean#L94"
+   },
+   {
+    "project": "z18608832-3046d7f5",
+    "declaration": "Sbtq.recordPinch_idem",
+    "module": "Sbtq.QuantumChannel",
+    "source": "vendor/z18608832-3046d7f5/Sbtq/QuantumChannel.lean#L87"
+   },
+   {
+    "project": "z18608832-3046d7f5",
+    "declaration": "Sbtq.recordPinch_posSemidef",
+    "module": "Sbtq.QuantumChannel",
+    "source": "vendor/z18608832-3046d7f5/Sbtq/QuantumChannel.lean#L47"
+   },
+   {
+    "project": "z18608832-3046d7f5",
+    "declaration": "Sbtq.trace_recordPinch",
+    "module": "Sbtq.QuantumChannel",
+    "source": "vendor/z18608832-3046d7f5/Sbtq/QuantumChannel.lean#L56"
+   }
+  ],
+  "sdtc-membrane": [
+   {
+    "project": "z20713516-89195a59",
+    "declaration": "SixBirdsDualityConfinement.DualityConfinement.ConcreteHilbert.ledger_master",
+    "module": "SixBirdsDualityConfinement.DualityConfinement.ConcreteHilbert",
+    "source": "vendor/z20713516-89195a59/SixBirdsDualityConfinement/DualityConfinement/ConcreteHilbert.lean#L163"
+   },
+   {
+    "project": "z20713516-89195a59",
+    "declaration": "SixBirdsDualityConfinement.DualityConfinement.ConcreteHilbert.ledger_master_fixed",
+    "module": "SixBirdsDualityConfinement.DualityConfinement.ConcreteHilbert",
+    "source": "vendor/z20713516-89195a59/SixBirdsDualityConfinement/DualityConfinement/ConcreteHilbert.lean#L174"
+   },
+   {
+    "project": "z20713516-89195a59",
+    "declaration": "SixBirdsDualityConfinement.DualityConfinement.ConcreteHilbert.ledger_records_iff",
+    "module": "SixBirdsDualityConfinement.DualityConfinement.ConcreteHilbert",
+    "source": "vendor/z20713516-89195a59/SixBirdsDualityConfinement/DualityConfinement/ConcreteHilbert.lean#L210"
+   }
+  ],
+  "spend-gibbs-duality": [
+   {
+    "project": "z18926770-p2spend",
+    "declaration": "CurrencyMorphism.gibbs_KL_identity",
+    "module": "CurrencyMorphism.Duality",
+    "source": "vendor/z18926770-p2spend/CurrencyMorphism/Duality.lean#L62"
+   },
+   {
+    "project": "z18926770-p2spend",
+    "declaration": "CurrencyMorphism.gibbs_budget_optimal",
+    "module": "CurrencyMorphism.Duality",
+    "source": "vendor/z18926770-p2spend/CurrencyMorphism/Duality.lean#L94"
+   },
+   {
+    "project": "z18926770-p2spend",
+    "declaration": "CurrencyMorphism.gibbs_budget_shadow_bound",
+    "module": "CurrencyMorphism.Duality",
+    "source": "vendor/z18926770-p2spend/CurrencyMorphism/Duality.lean#L107"
+   },
+   {
+    "project": "z18926770-p2spend",
+    "declaration": "CurrencyMorphism.gibbs_penalized_optimal",
+    "module": "CurrencyMorphism.Duality",
+    "source": "vendor/z18926770-p2spend/CurrencyMorphism/Duality.lean#L82"
+   },
+   {
+    "project": "z18926770-p2spend",
+    "declaration": "CurrencyMorphism.maxent_budget_optimal",
+    "module": "CurrencyMorphism.Duality",
+    "source": "vendor/z18926770-p2spend/CurrencyMorphism/Duality.lean#L119"
+   }
+  ],
+  "spt-cellwise-defect": [
+   {
+    "project": "z23118446-a5b79346",
+    "declaration": "SPT.T_SPT_02",
+    "module": "SPT.Statements",
+    "source": "vendor/z23118446-a5b79346/SPT/Statements.lean#L244"
+   },
+   {
+    "project": "z23118446-a5b79346",
+    "declaration": "SPT.T_SPT_02_band",
+    "module": "SPT.Statements",
+    "source": "vendor/z23118446-a5b79346/SPT/Statements.lean#L198"
+   },
+   {
+    "project": "z23118446-a5b79346",
+    "declaration": "SPT.T_SPT_02_bandwise",
+    "module": "SPT.Statements",
+    "source": "vendor/z23118446-a5b79346/SPT/Statements.lean#L316"
+   }
+  ],
+  "spt-persistence": [
+   {
+    "project": "z23118446-a5b79346",
+    "declaration": "SPT.T_SPT_01",
+    "module": "SPT.Statements",
+    "source": "vendor/z23118446-a5b79346/SPT/Statements.lean#L130"
+   },
+   {
+    "project": "z23118446-a5b79346",
+    "declaration": "SPT.T_SPT_01_bandwise",
+    "module": "SPT.Statements",
+    "source": "vendor/z23118446-a5b79346/SPT/Statements.lean#L290"
+   },
+   {
+    "project": "z23118446-a5b79346",
+    "declaration": "SPT.T_SPT_01_from_artifacts",
+    "module": "SPT.Statements",
+    "source": "vendor/z23118446-a5b79346/SPT/Statements.lean#L143"
+   }
+  ],
+  "spt-static": [
+   {
+    "project": "z23118446-a5b79346",
+    "declaration": "SPT.T_SPT_00",
+    "module": "SPT.Statements",
+    "source": "vendor/z23118446-a5b79346/SPT/Statements.lean#L67"
+   },
+   {
+    "project": "z23118446-a5b79346",
+    "declaration": "SPT.T_SPT_00_band",
+    "module": "SPT.Statements",
+    "source": "vendor/z23118446-a5b79346/SPT/Statements.lean#L111"
+   }
+  ],
+  "verified-i": [
+   {
+    "project": "z23097907-2398c847",
+    "declaration": "BeforeBirds.BBR_T7_no_purchase_laundering",
+    "module": "BeforeBirds.Laundering",
+    "source": "vendor/z23097907-2398c847/BeforeBirds/Laundering.lean#L222"
+   }
+  ],
+  "verified-i-capitalization": [
+   {
+    "project": "z23097907-2398c847",
+    "declaration": "BeforeBirds.PurchaseCompilation.BBR_T3_purchase_compilation_capitalization",
+    "module": "BeforeBirds.Compilation",
+    "source": "vendor/z23097907-2398c847/BeforeBirds/Compilation.lean#L434"
+   }
+  ],
+  "verified-i-single-defects": [
+   {
+    "project": "z23097907-2398c847",
+    "declaration": "BeforeBirds.Toys.PresentationLaundering.BBR_M14_same_current_content_different_history",
+    "module": "BeforeBirds.Toys.PresentationLaundering",
+    "source": "vendor/z23097907-2398c847/BeforeBirds/Toys/PresentationLaundering.lean#L278"
+   },
+   {
+    "project": "z23097907-2398c847",
+    "declaration": "BeforeBirds.Toys.PresentationLaundering.deleted_history_loses_occurrence",
+    "module": "BeforeBirds.Toys.PresentationLaundering",
+    "source": "vendor/z23097907-2398c847/BeforeBirds/Toys/PresentationLaundering.lean#L272"
+   },
+   {
+    "project": "z23097907-2398c847",
+    "declaration": "BeforeBirds.Toys.PresentationLaundering.price_genealogy_changed",
+    "module": "BeforeBirds.Toys.PresentationLaundering",
+    "source": "vendor/z23097907-2398c847/BeforeBirds/Toys/PresentationLaundering.lean#L184"
+   },
+   {
+    "project": "z23097907-2398c847",
+    "declaration": "BeforeBirds.Toys.PresentationLaundering.price_same_current",
+    "module": "BeforeBirds.Toys.PresentationLaundering",
+    "source": "vendor/z23097907-2398c847/BeforeBirds/Toys/PresentationLaundering.lean#L154"
+   }
+  ],
+  "verified-ii-generation": [
+   {
+    "project": "z23097911-dba75e79",
+    "declaration": "MemoryMonoid.MM_T8_idempotent_generated_emergent_coherence",
+    "module": "MemoryMonoid.Phase4",
+    "source": "vendor/z23097911-dba75e79/MemoryMonoid/Phase4.lean#L29"
+   },
+   {
+    "project": "z23097911-dba75e79",
+    "declaration": "MemoryMonoid.Toys.all_three_state_idempotent_pairs_aperiodic",
+    "module": "MemoryMonoid.Toys.ThreeStateReflected",
+    "source": "vendor/z23097911-dba75e79/MemoryMonoid/Toys/ThreeStateReflected.lean#L149"
+   },
+   {
+    "project": "z23097911-dba75e79",
+    "declaration": "MemoryMonoid.generated_local_group_unit_is_proper",
+    "module": "MemoryMonoid.EmergentCoherence",
+    "source": "vendor/z23097911-dba75e79/MemoryMonoid/EmergentCoherence.lean#L273"
+   }
+  ],
+  "verified-ii-taxonomy": [
+   {
+    "project": "z23097911-dba75e79",
+    "declaration": "MemoryMonoid.aperiodic_iff_concrete_fiberwise",
+    "module": "MemoryMonoid.Aperiodicity",
+    "source": "vendor/z23097911-dba75e79/MemoryMonoid/Aperiodicity.lean#L346"
+   },
+   {
+    "project": "z23097911-dba75e79",
+    "declaration": "MemoryMonoid.derivedMemoryClass_unique",
+    "module": "MemoryMonoid.Classification",
+    "source": "vendor/z23097911-dba75e79/MemoryMonoid/Classification.lean#L238"
+   }
+  ],
+  "verified-ii-universality": [
+   {
+    "project": "z23097911-dba75e79",
+    "declaration": "MemoryMonoid.MM_T9_fiber_preserving_universality",
+    "module": "MemoryMonoid.Universality",
+    "source": "vendor/z23097911-dba75e79/MemoryMonoid/Universality.lean#L290"
+   },
+   {
+    "project": "z23097911-dba75e79",
+    "declaration": "MemoryMonoid.MM_T9_singleton_current_universality",
+    "module": "MemoryMonoid.Universality",
+    "source": "vendor/z23097911-dba75e79/MemoryMonoid/Universality.lean#L345"
+   }
+  ],
+  "verified-iii": [
+   {
+    "project": "z23097913-252c1810",
+    "declaration": "ConditioningClosure.CC_T6_unrestricted_collapse_no_exact_multiplicity",
+    "module": "ConditioningClosure.Multiplicity",
+    "source": "vendor/z23097913-252c1810/ConditioningClosure/Multiplicity.lean#L739"
+   }
+  ],
+  "verified-iii-support": [
+   {
+    "project": "z23097913-252c1810",
+    "declaration": "ConditioningClosure.CC_T6_support_graph_preserving_persistence",
+    "module": "ConditioningClosure.Multiplicity",
+    "source": "vendor/z23097913-252c1810/ConditioningClosure/Multiplicity.lean#L312"
+   }
+  ],
+  "verified-iv": [
+   {
+    "project": "z23097916-da79ff88",
+    "declaration": "ToleranceDescent.TDR_T1_common_center_iff",
+    "module": "ToleranceDescent.RelationalDescent",
+    "source": "vendor/z23097916-da79ff88/ToleranceDescent/RelationalDescent.lean#L55"
+   }
+  ],
+  "verified-iv-equality": [
+   {
+    "project": "z23097916-da79ff88",
+    "declaration": "ToleranceDescent.TDR_T1_equality_recovery",
+    "module": "ToleranceDescent.ExactAnchor",
+    "source": "vendor/z23097916-da79ff88/ToleranceDescent/ExactAnchor.lean#L36"
+   }
+  ],
+  "verified-iv-representative": [
+   {
+    "project": "z23097916-da79ff88",
+    "declaration": "ToleranceDescent.TDR_T1_pairwise_sufficient",
+    "module": "ToleranceDescent.RelationalDescent",
+    "source": "vendor/z23097916-da79ff88/ToleranceDescent/RelationalDescent.lean#L84"
+   }
+  ],
+  "verified-iv-squared-necessity": [
+   {
+    "project": "z23097916-da79ff88",
+    "declaration": "ToleranceDescent.TDR_T1_squared_necessary",
+    "module": "ToleranceDescent.RelationalDescent",
+    "source": "vendor/z23097916-da79ff88/ToleranceDescent/RelationalDescent.lean#L91"
+   }
+  ],
+  "verified-v": [
+   {
+    "project": "z23097918-90807fa6",
+    "declaration": "ResourceAccessibility.Cost.RGA_T2_finite_cost_recovery_boundary",
+    "module": "ResourceAccessibility.Cost.Recovery",
+    "source": "vendor/z23097918-90807fa6/ResourceAccessibility/Cost/Recovery.lean#L28"
+   },
+   {
+    "project": "z23097918-90807fa6",
+    "declaration": "ResourceAccessibility.Cost.finite_implementation_implies_factor",
+    "module": "ResourceAccessibility.Cost.Recovery",
+    "source": "vendor/z23097918-90807fa6/ResourceAccessibility/Cost/Recovery.lean#L9"
+   }
+  ],
+  "verified-vi-front-calculus": [
+   {
+    "project": "z23097921-65f42534",
+    "declaration": "InterfacePrice.IP_T1_finite_structural_interface_quote_and_pareto_front",
+    "module": "InterfacePrice.Quote.Pareto",
+    "source": "vendor/z23097921-65f42534/InterfacePrice/Quote/Pareto.lean#L179"
+   },
+   {
+    "project": "z23097921-65f42534",
+    "declaration": "InterfacePrice.IP_T1_no_nat_scalar_preserves_and_reflects_structural_order",
+    "module": "InterfacePrice.Quote.Scalarization",
+    "source": "vendor/z23097921-65f42534/InterfacePrice/Quote/Scalarization.lean#L13"
+   },
+   {
+    "project": "z23097921-p2pareto",
+    "declaration": "ParetoGeometry.Front.PG_T0_budgets",
+    "module": "ParetoGeometry.Front.Budgets",
+    "source": "vendor/z23097921-p2pareto/ParetoGeometry/Front/Budgets.lean#L36"
+   },
+   {
+    "project": "z23097921-p2pareto",
+    "declaration": "ParetoGeometry.Front.PG_T0_cofinal",
+    "module": "ParetoGeometry.Front.Completeness",
+    "source": "vendor/z23097921-p2pareto/ParetoGeometry/Front/Completeness.lean#L70"
+   },
+   {
+    "project": "z23097921-p2pareto",
+    "declaration": "ParetoGeometry.Front.PG_T0_complete",
+    "module": "ParetoGeometry.Front.Completeness",
+    "source": "vendor/z23097921-p2pareto/ParetoGeometry/Front/Completeness.lean#L9"
+   },
+   {
+    "project": "z23097921-p2pareto",
+    "declaration": "ParetoGeometry.Front.PG_T0_min",
+    "module": "ParetoGeometry.Front.Finite",
+    "source": "vendor/z23097921-p2pareto/ParetoGeometry/Front/Finite.lean#L49"
+   },
+   {
+    "project": "z23097921-p2pareto",
+    "declaration": "ParetoGeometry.Front.PG_T0_relax",
+    "module": "ParetoGeometry.Front.Transport",
+    "source": "vendor/z23097921-p2pareto/ParetoGeometry/Front/Transport.lean#L20"
+   },
+   {
+    "project": "z23097921-p2pareto",
+    "declaration": "ParetoGeometry.Front.frontBelow_iff_budget_reverse",
+    "module": "ParetoGeometry.Front.Budgets",
+    "source": "vendor/z23097921-p2pareto/ParetoGeometry/Front/Budgets.lean#L57"
+   }
+  ],
+  "verified-vi-quote-incomparability": [
+   {
+    "project": "z23097921-65f42534",
+    "declaration": "InterfacePrice.structuralQuote_distinct_costs_incomparable",
+    "module": "InterfacePrice.Quote.Pareto",
+    "source": "vendor/z23097921-65f42534/InterfacePrice/Quote/Pareto.lean#L169"
+   }
+  ],
+  "verified-vii-descent": [
+   {
+    "project": "z23097927-169d9d73",
+    "declaration": "B2.Induction.B2_T1_failure",
+    "module": "B2.Induce",
+    "source": "vendor/z23097927-169d9d73/B2/Induce.lean#L209"
+   },
+   {
+    "project": "z23097927-169d9d73",
+    "declaration": "B2.Induction.B2_T1_induce",
+    "module": "B2.Induce",
+    "source": "vendor/z23097927-169d9d73/B2/Induce.lean#L206"
+   },
+   {
+    "project": "z23097927-169d9d73",
+    "declaration": "B2.Induction.B2_T1_unique",
+    "module": "B2.Induce",
+    "source": "vendor/z23097927-169d9d73/B2/Induce.lean#L99"
+   }
+  ],
+  "verified-vii-nonidentifiability": [
+   {
+    "project": "z23097927-169d9d73",
+    "declaration": "B2.NonIdentifiability.B2_T9_allState",
+    "module": "B2.NonIdentifiability",
+    "source": "vendor/z23097927-169d9d73/B2/NonIdentifiability.lean#L52"
+   },
+   {
+    "project": "z23097927-169d9d73",
+    "declaration": "B2.NonIdentifiability.B2_T9_closure_strict",
+    "module": "B2.NonIdentifiability",
+    "source": "vendor/z23097927-169d9d73/B2/NonIdentifiability.lean#L135"
+   },
+   {
+    "project": "z23097927-169d9d73",
+    "declaration": "B2.NonIdentifiability.B2_T9_language",
+    "module": "B2.NonIdentifiability",
+    "source": "vendor/z23097927-169d9d73/B2/NonIdentifiability.lean#L47"
+   },
+   {
+    "project": "z23097927-169d9d73",
+    "declaration": "B2.NonIdentifiability.B2_T9_nonconjugate",
+    "module": "B2.NonIdentifiability",
+    "source": "vendor/z23097927-169d9d73/B2/NonIdentifiability.lean#L99"
+   },
+   {
+    "project": "z23097927-169d9d73",
+    "declaration": "B2.NonIdentifiability.B2_T9_words",
+    "module": "B2.NonIdentifiability",
+    "source": "vendor/z23097927-169d9d73/B2/NonIdentifiability.lean#L40"
+   }
+  ],
+  "verified-vii-realization": [
+   {
+    "project": "z23097927-169d9d73",
+    "declaration": "B2.CertificateAtlas.B2_T8_application_iff",
+    "module": "B2.CertificateAtlas",
+    "source": "vendor/z23097927-169d9d73/B2/CertificateAtlas.lean#L96"
+   },
+   {
+    "project": "z23097927-169d9d73",
+    "declaration": "B2.CertificateAtlas.B2_T8_validity_iff",
+    "module": "B2.CertificateAtlas",
+    "source": "vendor/z23097927-169d9d73/B2/CertificateAtlas.lean#L36"
+   },
+   {
+    "project": "z23097927-169d9d73",
+    "declaration": "B2.Examples.Atlas.B2_T8_conjunctive_atlas",
+    "module": "B2.Examples.AtlasControls",
+    "source": "vendor/z23097927-169d9d73/B2/Examples/AtlasControls.lean#L178"
+   }
+  ],
+  "verified-viii-cycle": [
+   {
+    "project": "z23097929-f4d54cba",
+    "declaration": "B4.OrderCosts.B4_T2_cost_not_on_order_quotient",
+    "module": "B4.Examples.QuotientBoundaries",
+    "source": "vendor/z23097929-f4d54cba/B4/Examples/QuotientBoundaries.lean#L60"
+   },
+   {
+    "project": "z23097929-f4d54cba",
+    "declaration": "B4.OrderCosts.B4_T2_cycle",
+    "module": "B4.Examples.OrderCosts",
+    "source": "vendor/z23097929-f4d54cba/B4/Examples/OrderCosts.lean#L46"
+   },
+   {
+    "project": "z23097929-f4d54cba",
+    "declaration": "B4.OrderCosts.B4_T2_history_not_on_quotient",
+    "module": "B4.Examples.QuotientBoundaries",
+    "source": "vendor/z23097929-f4d54cba/B4/Examples/QuotientBoundaries.lean#L72"
+   },
+   {
+    "project": "z23097929-f4d54cba",
+    "declaration": "B4.OrderCosts.B4_T2_not_antisymmetric",
+    "module": "B4.Examples.OrderCosts",
+    "source": "vendor/z23097929-f4d54cba/B4/Examples/OrderCosts.lean#L60"
+   },
+   {
+    "project": "z23097929-f4d54cba",
+    "declaration": "B4.OrderCosts.B4_T2_oneshot_no_return",
+    "module": "B4.Examples.OrderCosts",
+    "source": "vendor/z23097929-f4d54cba/B4/Examples/OrderCosts.lean#L67"
+   }
+  ],
+  "verified-viii-cycle-charge": [
+   {
+    "project": "z23097929-f4d54cba",
+    "declaration": "B4.OrderCosts.positive_cycle_cost",
+    "module": "B4.Examples.OrderCosts",
+    "source": "vendor/z23097929-f4d54cba/B4/Examples/OrderCosts.lean#L56"
+   }
+  ],
+  "verified-viii-enablement": [
+   {
+    "project": "z23097929-f4d54cba",
+    "declaration": "B4.Enablement.B4_T2_quotient",
+    "module": "B4.Order",
+    "source": "vendor/z23097929-f4d54cba/B4/Order.lean#L86"
+   },
+   {
+    "project": "z23097929-f4d54cba",
+    "declaration": "B4.Enablement.classLe_antisymm",
+    "module": "B4.Order",
+    "source": "vendor/z23097929-f4d54cba/B4/Order.lean#L72"
+   },
+   {
+    "project": "z23097929-f4d54cba",
+    "declaration": "B4.Enablement.classLe_refl",
+    "module": "B4.Order",
+    "source": "vendor/z23097929-f4d54cba/B4/Order.lean#L60"
+   },
+   {
+    "project": "z23097929-f4d54cba",
+    "declaration": "B4.Enablement.classLe_trans",
+    "module": "B4.Order",
+    "source": "vendor/z23097929-f4d54cba/B4/Order.lean#L65"
+   },
+   {
+    "project": "z23097929-f4d54cba",
+    "declaration": "B4.Enablement.representatives",
+    "module": "B4.Order",
+    "source": "vendor/z23097929-f4d54cba/B4/Order.lean#L45"
+   },
+   {
+    "project": "z23097929-f4d54cba",
+    "declaration": "B4.Stationary.B4_T2_reach_lift",
+    "module": "B4.PathRealization",
+    "source": "vendor/z23097929-f4d54cba/B4/PathRealization.lean#L105"
+   },
+   {
+    "project": "z23097929-f4d54cba",
+    "declaration": "B4.Stationary.B4_T2_reach_project",
+    "module": "B4.PathRealization",
+    "source": "vendor/z23097929-f4d54cba/B4/PathRealization.lean#L113"
+   }
+  ],
+  "verified-viii-growth": [
+   {
+    "project": "z23097929-8f7e5537",
+    "declaration": "B3.Capacity.GrowingInstance.B3_T5_actual_endpoint",
+    "module": "B3.Capacity.GrowingInstance",
+    "source": "vendor/z23097929-8f7e5537/B3/Capacity/GrowingInstance.lean#L85"
+   },
+   {
+    "project": "z23097929-8f7e5537",
+    "declaration": "B3.Uniform.B3_T5_bounded_impossible",
+    "module": "B3.UniformObstruction",
+    "source": "vendor/z23097929-8f7e5537/B3/UniformObstruction.lean#L24"
+   }
+  ],
+  "verified-viii-host-prefixes": [
+   {
+    "project": "z23097929-8f7e5537",
+    "declaration": "B3.AcquiredPrefixes.B3_T3_all_acquisition_prefixes",
+    "module": "B3.AcquiredPrefixes",
+    "source": "vendor/z23097929-8f7e5537/B3/AcquiredPrefixes.lean#L72"
+   },
+   {
+    "project": "z23097929-8f7e5537",
+    "declaration": "B3.Acquisition.B3_T3_actual",
+    "module": "B3.Acquisition",
+    "source": "vendor/z23097929-8f7e5537/B3/Acquisition.lean#L192"
+   }
+  ],
+  "verified-x-admitted-dynamics": [
+   {
+    "project": "z23097933-cfeeceb0",
+    "declaration": "C3.Dynamics.C3_T3_finite_word",
+    "module": "C3.Dynamics.Descent",
+    "source": "vendor/z23097933-cfeeceb0/C3/Dynamics/Descent.lean#L103"
+   },
+   {
+    "project": "z23097933-cfeeceb0",
+    "declaration": "C3.Dynamics.C3_T3_push_mass",
+    "module": "C3.Dynamics.Descent",
+    "source": "vendor/z23097933-cfeeceb0/C3/Dynamics/Descent.lean#L19"
+   },
+   {
+    "project": "z23097933-cfeeceb0",
+    "declaration": "C3.Dynamics.C3_T3_push_nonnegative",
+    "module": "C3.Dynamics.Descent",
+    "source": "vendor/z23097933-cfeeceb0/C3/Dynamics/Descent.lean#L23"
+   },
+   {
+    "project": "z23097933-cfeeceb0",
+    "declaration": "C3.Dynamics.C3_T3_push_step",
+    "module": "C3.Dynamics.Descent",
+    "source": "vendor/z23097933-cfeeceb0/C3/Dynamics/Descent.lean#L85"
+   },
+   {
+    "project": "z23097933-cfeeceb0",
+    "declaration": "C3.Dynamics.C3_T3_selected_square",
+    "module": "C3.Dynamics.Descent",
+    "source": "vendor/z23097933-cfeeceb0/C3/Dynamics/Descent.lean#L121"
+   }
+  ],
+  "verified-x-law": [
+   {
+    "project": "z23097933-cfeeceb0",
+    "declaration": "C3.Dynamics.C3_T3_admission_obstruction",
+    "module": "C3.Dynamics.Descent",
+    "source": "vendor/z23097933-cfeeceb0/C3/Dynamics/Descent.lean#L68"
+   },
+   {
+    "project": "z23097933-cfeeceb0",
+    "declaration": "C3.Dynamics.C3_T3_descent_iff",
+    "module": "C3.Dynamics.Descent",
+    "source": "vendor/z23097933-cfeeceb0/C3/Dynamics/Descent.lean#L127"
+   },
+   {
+    "project": "z23097933-cfeeceb0",
+    "declaration": "C3.Dynamics.C3_T3_law_obstruction",
+    "module": "C3.Dynamics.Descent",
+    "source": "vendor/z23097933-cfeeceb0/C3/Dynamics/Descent.lean#L72"
+   }
+  ],
+  "verified-xi-core": [
+   {
+    "project": "z23097935-c424f92b",
+    "declaration": "SelfCarried.Operational.selfCarried_implies_sstar",
+    "module": "SelfCarried.General.Carriage",
+    "source": "vendor/z23097935-c424f92b/SelfCarried/General/Carriage.lean#L22"
+   },
+   {
+    "project": "z23097935-c424f92b",
+    "declaration": "SelfCarried.Operational.sstar_implies_selfCarried",
+    "module": "SelfCarried.General.Carriage",
+    "source": "vendor/z23097935-c424f92b/SelfCarried/General/Carriage.lean#L198"
+   }
+  ],
+  "verified-xi-empty": [
+   {
+    "project": "z23097935-c424f92b",
+    "declaration": "SelfCarried.Rules.reachPlus_empty",
+    "module": "SelfCarried.General.Support",
+    "source": "vendor/z23097935-c424f92b/SelfCarried/General/Support.lean#L103"
+   }
+  ],
+  "verified-xi-realized-siphons": [
+   {
+    "project": "z23097935-c424f92b",
+    "declaration": "SelfCarried.Rules.mem_reachPlus_iff_meets_realizedSiphons",
+    "module": "SelfCarried.General.Siphon",
+    "source": "vendor/z23097935-c424f92b/SelfCarried/General/Siphon.lean#L144"
+   },
+   {
+    "project": "z23097935-c424f92b",
+    "declaration": "SelfCarried.Rules.realizedSiphon_iff_compl_closed",
+    "module": "SelfCarried.General.Strengthening",
+    "source": "vendor/z23097935-c424f92b/SelfCarried/General/Strengthening.lean#L108"
+   },
+   {
+    "project": "z23097935-c424f92b",
+    "declaration": "SelfCarried.Rules.siphon_iff_compl_closed",
+    "module": "SelfCarried.General.Strengthening",
+    "source": "vendor/z23097935-c424f92b/SelfCarried/General/Strengthening.lean#L86"
+   }
+  ],
+  "verified-xi-siphon": [
+   {
+    "project": "z23097935-c424f92b",
+    "declaration": "SelfCarried.Rules.mem_reach_iff_meets_siphons",
+    "module": "SelfCarried.General.Siphon",
+    "source": "vendor/z23097935-c424f92b/SelfCarried/General/Siphon.lean#L118"
+   }
+  ],
+  "verified-xi-transversal": [
+   {
+    "project": "z23097935-c424f92b",
+    "declaration": "SelfCarried.Rules.minimalSeeds_eq_minimalTransversals",
+    "module": "SelfCarried.General.Provision",
+    "source": "vendor/z23097935-c424f92b/SelfCarried/General/Provision.lean#L147"
+   }
+  ],
+  "verified-xii-access": [
+   {
+    "project": "z23097937-bf88d3b6",
+    "declaration": "AccessRank.General.compatibleNonGlobal_iff",
+    "module": "AccessRank.General.Gluing",
+    "source": "vendor/z23097937-bf88d3b6/AccessRank/General/Gluing.lean#L94"
+   },
+   {
+    "project": "z23097937-bf88d3b6",
+    "declaration": "AccessRank.General.connecting_eq_zero_iff_lift",
+    "module": "AccessRank.General.PaperAdditions5",
+    "source": "vendor/z23097937-bf88d3b6/AccessRank/General/PaperAdditions5.lean#L268"
+   },
+   {
+    "project": "z23097937-bf88d3b6",
+    "declaration": "AccessRank.General.globalAmbiguous_iff",
+    "module": "AccessRank.General.Gluing",
+    "source": "vendor/z23097937-bf88d3b6/AccessRank/General/Gluing.lean#L111"
+   },
+   {
+    "project": "z23097937-bf88d3b6",
+    "declaration": "AccessRank.General.globalExact_iff",
+    "module": "AccessRank.General.Gluing",
+    "source": "vendor/z23097937-bf88d3b6/AccessRank/General/Gluing.lean#L102"
+   },
+   {
+    "project": "z23097937-bf88d3b6",
+    "declaration": "AccessRank.General.overlapInconsistent_iff",
+    "module": "AccessRank.General.Gluing",
+    "source": "vendor/z23097937-bf88d3b6/AccessRank/General/Gluing.lean#L87"
+   },
+   {
+    "project": "z23097937-bf88d3b6",
+    "declaration": "AccessRank.General.reconstruction_iso_iff",
+    "module": "AccessRank.General.Gluing",
+    "source": "vendor/z23097937-bf88d3b6/AccessRank/General/Gluing.lean#L37"
+   },
+   {
+    "project": "z23097937-bf88d3b6",
+    "declaration": "AccessRank.General.status_normal_form",
+    "module": "AccessRank.General.Gluing",
+    "source": "vendor/z23097937-bf88d3b6/AccessRank/General/Gluing.lean#L74"
+   }
+  ],
+  "verified-xiii-ledger": [
+   {
+    "project": "z23097941-f794d9c1",
+    "declaration": "GeneratorCurrency.T3_2_finite_ledger",
+    "module": "GeneratorCurrency.General.Balance",
+    "source": "vendor/z23097941-f794d9c1/GeneratorCurrency/General/Balance.lean#L108"
+   },
+   {
+    "project": "z23097941-f794d9c1",
+    "declaration": "GeneratorCurrency.T3_2_midpoint_balance",
+    "module": "GeneratorCurrency.General.Balance",
+    "source": "vendor/z23097941-f794d9c1/GeneratorCurrency/General/Balance.lean#L72"
+   },
+   {
+    "project": "z23097941-f794d9c1",
+    "declaration": "GeneratorCurrency.Witnesses.W_D3_1_constant",
+    "module": "GeneratorCurrency.Witnesses.Finite",
+    "source": "vendor/z23097941-f794d9c1/GeneratorCurrency/Witnesses/Finite.lean#L134"
+   },
+   {
+    "project": "z23097941-f794d9c1",
+    "declaration": "GeneratorCurrency.Witnesses.W_D3_1_nontrivial",
+    "module": "GeneratorCurrency.Witnesses.Finite",
+    "source": "vendor/z23097941-f794d9c1/GeneratorCurrency/Witnesses/Finite.lean#L127"
+   },
+   {
+    "project": "z23097941-f794d9c1",
+    "declaration": "GeneratorCurrency.Witnesses.W_D3_2_no_transfer",
+    "module": "GeneratorCurrency.Witnesses.Finite",
+    "source": "vendor/z23097941-f794d9c1/GeneratorCurrency/Witnesses/Finite.lean#L164"
+   },
+   {
+    "project": "z23097941-f794d9c1",
+    "declaration": "GeneratorCurrency.Witnesses.W_D3_3_nonexact_via_C2",
+    "module": "GeneratorCurrency.Witnesses.Finite",
+    "source": "vendor/z23097941-f794d9c1/GeneratorCurrency/Witnesses/Finite.lean#L274"
+   },
+   {
+    "project": "z23097941-f794d9c1",
+    "declaration": "GeneratorCurrency.Witnesses.W_D3_4_not_conserved",
+    "module": "GeneratorCurrency.Witnesses.Algebra",
+    "source": "vendor/z23097941-f794d9c1/GeneratorCurrency/Witnesses/Algebra.lean#L18"
+   },
+   {
+    "project": "z23097941-f794d9c1",
+    "declaration": "GeneratorCurrency.Witnesses.W_D3_5_resonant_dimension",
+    "module": "GeneratorCurrency.Witnesses.Forms4",
+    "source": "vendor/z23097941-f794d9c1/GeneratorCurrency/Witnesses/Forms4.lean#L144"
+   },
+   {
+    "project": "z23097941-f794d9c1",
+    "declaration": "GeneratorCurrency.Witnesses.W_D3_6_no_hamiltonian",
+    "module": "GeneratorCurrency.Witnesses.Algebra",
+    "source": "vendor/z23097941-f794d9c1/GeneratorCurrency/Witnesses/Algebra.lean#L33"
+   },
+   {
+    "project": "z23097941-f794d9c1",
+    "declaration": "GeneratorCurrency.cayley_quadraticStorage_iff",
+    "module": "GeneratorCurrency.General.PaperAdditions2",
+    "source": "vendor/z23097941-f794d9c1/GeneratorCurrency/General/PaperAdditions2.lean#L211"
+   },
+   {
+    "project": "z23097941-f794d9c1",
+    "declaration": "GeneratorCurrency.dissipative_midpoint_balance",
+    "module": "GeneratorCurrency.General.PaperAdditions3",
+    "source": "vendor/z23097941-f794d9c1/GeneratorCurrency/General/PaperAdditions3.lean#L84"
+   },
+   {
+    "project": "z23097941-f794d9c1",
+    "declaration": "GeneratorCurrency.dissipative_persistence_floor",
+    "module": "GeneratorCurrency.General.PaperAdditions3",
+    "source": "vendor/z23097941-f794d9c1/GeneratorCurrency/General/PaperAdditions3.lean#L137"
+   }
+  ],
+  "verified-xiv-identify": [
+   {
+    "project": "z23097944-e65b2a3c",
+    "declaration": "PublicObjectivity.General.T0_1_identifiable_iff_separators",
+    "module": "PublicObjectivity.General.Access",
+    "source": "vendor/z23097944-e65b2a3c/PublicObjectivity/General/Access.lean#L20"
+   },
+   {
+    "project": "z23097944-e65b2a3c",
+    "declaration": "PublicObjectivity.General.T0_1_unique_factor",
+    "module": "PublicObjectivity.General.Access",
+    "source": "vendor/z23097944-e65b2a3c/PublicObjectivity/General/Access.lean#L42"
+   }
+  ],
+  "verified-xiv-transport": [
+   {
+    "project": "z23097944-e65b2a3c",
+    "declaration": "PublicObjectivity.General.T4_1_transport_explicit",
+    "module": "PublicObjectivity.General.Transport",
+    "source": "vendor/z23097944-e65b2a3c/PublicObjectivity/General/Transport.lean#L9"
+   },
+   {
+    "project": "z23097944-e65b2a3c",
+    "declaration": "PublicObjectivity.General.T4_1_transport_iff_kernel",
+    "module": "PublicObjectivity.General.Transport",
+    "source": "vendor/z23097944-e65b2a3c/PublicObjectivity/General/Transport.lean#L39"
+   },
+   {
+    "project": "z23097944-e65b2a3c",
+    "declaration": "PublicObjectivity.General.T4_1_transport_subsingleton",
+    "module": "PublicObjectivity.General.Transport",
+    "source": "vendor/z23097944-e65b2a3c/PublicObjectivity/General/Transport.lean#L17"
+   }
+  ],
+  "verified-xvi-attainment": [
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosuresPaper2.Sharpness.erasure_equality",
+    "module": "QuantitativeClosuresPaper2.Sharpness",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosuresPaper2/Sharpness.lean#L74"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosuresPaper2.Sharpness.erasure_threshold_iff",
+    "module": "QuantitativeClosuresPaper2.Sharpness",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosuresPaper2/Sharpness.lean#L91"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosuresPaper2.Sharpness.sharp_all_eta",
+    "module": "QuantitativeClosuresPaper2.Sharpness",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosuresPaper2/Sharpness.lean#L52"
+   }
+  ],
+  "verified-xvi-retention": [
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosures.Completion.Unbounded.closure_retention_all_time",
+    "module": "QuantitativeClosures.Completion.Unbounded.RetentionCorrelation",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosures/Completion/Unbounded/RetentionCorrelation.lean#L79"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosures.Completion.Unbounded.closure_retention_early",
+    "module": "QuantitativeClosures.Completion.Unbounded.RetentionCorrelation",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosures/Completion/Unbounded/RetentionCorrelation.lean#L90"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosures.Completion.Unbounded.real_closure_retention_all_time",
+    "module": "QuantitativeClosures.Completion.Unbounded.RealRetentionReturn",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosures/Completion/Unbounded/RealRetentionReturn.lean#L19"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosures.Completion.Unbounded.real_closure_retention_early",
+    "module": "QuantitativeClosures.Completion.Unbounded.RealRetentionReturn",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosures/Completion/Unbounded/RealRetentionReturn.lean#L35"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosuresPaper2.Retention.correlation_early",
+    "module": "QuantitativeClosuresPaper2.Retention",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosuresPaper2/Retention.lean#L45"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosuresPaper2.Retention.correlation_late",
+    "module": "QuantitativeClosuresPaper2.Retention",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosuresPaper2/Retention.lean#L35"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosuresPaper2.Retention.erasure_time",
+    "module": "QuantitativeClosuresPaper2.Retention",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosuresPaper2/Retention.lean#L95"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosuresPaper2.Retention.norm_all_time",
+    "module": "QuantitativeClosuresPaper2.Retention",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosuresPaper2/Retention.lean#L63"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosuresPaper2.Retention.real_correlation_early",
+    "module": "QuantitativeClosuresPaper2.RealRetention",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosuresPaper2/RealRetention.lean#L25"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosuresPaper2.Retention.real_correlation_late",
+    "module": "QuantitativeClosuresPaper2.RealRetention",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosuresPaper2/RealRetention.lean#L9"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosuresPaper2.Retention.real_erasure_time",
+    "module": "QuantitativeClosuresPaper2.RealRetention",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosuresPaper2/RealRetention.lean#L73"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosuresPaper2.Retention.real_norm_all_time",
+    "module": "QuantitativeClosuresPaper2.RealRetention",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosuresPaper2/RealRetention.lean#L48"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosuresPaper3.Retention.closure_erasure_time",
+    "module": "QuantitativeClosuresPaper3.Retention",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosuresPaper3/Retention.lean#L38"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosuresPaper3.Retention.closure_norm_all_time",
+    "module": "QuantitativeClosuresPaper3.Retention",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosuresPaper3/Retention.lean#L26"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosuresPaper3.Retention.real_closure_erasure_time",
+    "module": "QuantitativeClosuresPaper3.Retention",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosuresPaper3/Retention.lean#L73"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosuresPaper3.Retention.real_closure_norm_all_time",
+    "module": "QuantitativeClosuresPaper3.Retention",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosuresPaper3/Retention.lean#L59"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosuresPaper3.Retention.real_zero_retention_norm",
+    "module": "QuantitativeClosuresPaper3.Retention",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosuresPaper3/Retention.lean#L82"
+   },
+   {
+    "project": "z23589069-1b9244b3",
+    "declaration": "QuantitativeClosuresPaper3.Retention.zero_retention_norm",
+    "module": "QuantitativeClosuresPaper3.Retention",
+    "source": "vendor/z23589069-1b9244b3/QuantitativeClosuresPaper3/Retention.lean#L47"
+   }
+  ],
+  "wake-clock": [
+   {
+    "project": "z18394535-196c69f7",
+    "declaration": "LifeReview.clock_has_uniform_marginals",
+    "module": "LifeReview",
+    "source": "vendor/z18394535-196c69f7/LifeReview.lean#L23"
+   },
+   {
+    "project": "z18394535-196c69f7",
+    "declaration": "LifeReview.clock_not_reversible",
+    "module": "LifeReview",
+    "source": "vendor/z18394535-196c69f7/LifeReview.lean#L26"
+   }
+  ],
+  "wmew-essential": [
+   {
+    "project": "z20712760-7bfe579a",
+    "declaration": "SixBirdsSAU.Domain.PureLowerCopyCases.pure_lower_audit_essentiality",
+    "module": "SixBirdsSAU.Domain.PureLowerCopyCases",
+    "source": "vendor/z20712760-7bfe579a/SixBirdsSAU/Domain/PureLowerCopyCases.lean#L747"
+   }
+  ],
+  "wmew-four-certificates": [
+   {
+    "project": "z20712760-7bfe579a",
+    "declaration": "SixBirdsSAU.Domain.GraphCohomology.exact_instance_has_no_strict_certificate",
+    "module": "SixBirdsSAU.Domain.GraphCertificate",
+    "source": "vendor/z20712760-7bfe579a/SixBirdsSAU/Domain/GraphCertificate.lean#L138"
+   },
+   {
+    "project": "z20712760-7bfe579a",
+    "declaration": "SixBirdsSAU.Domain.GraphCohomology.graph_obstruction_sau",
+    "module": "SixBirdsSAU.Domain.GraphCertificate",
+    "source": "vendor/z20712760-7bfe579a/SixBirdsSAU/Domain/GraphCertificate.lean#L127"
+   },
+   {
+    "project": "z20712760-7bfe579a",
+    "declaration": "SixBirdsSAU.Domain.GraphCohomology.obstructionCertificate",
+    "module": "SixBirdsSAU.Domain.GraphCertificate",
+    "source": "vendor/z20712760-7bfe579a/SixBirdsSAU/Domain/GraphCertificate.lean#L116"
+   },
+   {
+    "project": "z20712760-7bfe579a",
+    "declaration": "SixBirdsSAU.Domain.ImaginaryDefinitions.imaginary_sau_certificate",
+    "module": "SixBirdsSAU.Domain.ImaginaryDefinitions",
+    "source": "vendor/z20712760-7bfe579a/SixBirdsSAU/Domain/ImaginaryDefinitions.lean#L426"
+   },
+   {
+    "project": "z20712760-7bfe579a",
+    "declaration": "SixBirdsSAU.Domain.NativeGaloisOutputCases.certificate",
+    "module": "SixBirdsSAU.Domain.NativeGaloisOutputCases",
+    "source": "vendor/z20712760-7bfe579a/SixBirdsSAU/Domain/NativeGaloisOutputCases.lean#L131"
+   },
+   {
+    "project": "z20712760-7bfe579a",
+    "declaration": "SixBirdsSAU.Domain.PolynomialJets.jet_sau",
+    "module": "SixBirdsSAU.Domain.JetCertificate",
+    "source": "vendor/z20712760-7bfe579a/SixBirdsSAU/Domain/JetCertificate.lean#L104"
+   },
+   {
+    "project": "z20712760-7bfe579a",
+    "declaration": "SixBirdsSAU.Domain.PolynomialJets.zero_direction_has_no_certificate",
+    "module": "SixBirdsSAU.Domain.JetCertificate",
+    "source": "vendor/z20712760-7bfe579a/SixBirdsSAU/Domain/JetCertificate.lean#L119"
+   }
+  ],
+  "wmew-license": [
+   {
+    "project": "z20712760-7bfe579a",
+    "declaration": "SixBirdsSAU.Framework.DeclaredInstrumentJudgment.licensed_soundness",
+    "module": "SixBirdsSAU.Framework.DeclaredInstrumentJudgment",
+    "source": "vendor/z20712760-7bfe579a/SixBirdsSAU/Framework/DeclaredInstrumentJudgment.lean#L87"
+   }
+  ],
+  "wmew-permission": [
+   {
+    "project": "z20712760-7bfe579a",
+    "declaration": "SixBirdsSAU.Framework.DeclaredInstrumentJudgment.canonical_license_iff_certificate",
+    "module": "SixBirdsSAU.Framework.DeclaredInstrumentJudgment",
+    "source": "vendor/z20712760-7bfe579a/SixBirdsSAU/Framework/DeclaredInstrumentJudgment.lean#L167"
+   },
+   {
+    "project": "z20712760-7bfe579a",
+    "declaration": "SixBirdsSAU.Framework.DeclaredInstrumentJudgment.licensed_soundness",
+    "module": "SixBirdsSAU.Framework.DeclaredInstrumentJudgment",
+    "source": "vendor/z20712760-7bfe579a/SixBirdsSAU/Framework/DeclaredInstrumentJudgment.lean#L87"
+   }
+  ],
+  "wmew-root": [
+   {
+    "project": "z20712760-7bfe579a",
+    "declaration": "SixBirdsSAU.Framework.RootSaturation.saturation_forces_non_descent",
+    "module": "SixBirdsSAU.Framework.RootSaturation",
+    "source": "vendor/z20712760-7bfe579a/SixBirdsSAU/Framework/RootSaturation.lean#L87"
+   }
+  ],
+  "wmew-root-degree": [
+   {
+    "project": "z20712760-7bfe579a",
+    "declaration": "SixBirdsSAU.Framework.RootSaturation.saturation_excludes_zero_degree",
+    "module": "SixBirdsSAU.Framework.RootSaturation",
+    "source": "vendor/z20712760-7bfe579a/SixBirdsSAU/Framework/RootSaturation.lean#L104"
+   },
+   {
+    "project": "z20712760-7bfe579a",
+    "declaration": "SixBirdsSAU.Framework.RootSaturation.saturation_forces_exponent_bound",
+    "module": "SixBirdsSAU.Framework.RootSaturation",
+    "source": "vendor/z20712760-7bfe579a/SixBirdsSAU/Framework/RootSaturation.lean#L122"
+   }
+  ],
+  "wmew-root-hypotheses": [
+   {
+    "project": "z20712760-7bfe579a",
+    "declaration": "SixBirdsSAU.Domain.RootSaturationCases.collapsed_control",
+    "module": "SixBirdsSAU.Domain.RootSaturationCases",
+    "source": "vendor/z20712760-7bfe579a/SixBirdsSAU/Domain/RootSaturationCases.lean#L332"
+   },
+   {
+    "project": "z20712760-7bfe579a",
+    "declaration": "SixBirdsSAU.Domain.RootSaturationCases.one_step_control",
+    "module": "SixBirdsSAU.Domain.RootSaturationCases",
+    "source": "vendor/z20712760-7bfe579a/SixBirdsSAU/Domain/RootSaturationCases.lean#L387"
+   },
+   {
+    "project": "z20712760-7bfe579a",
+    "declaration": "SixBirdsSAU.Domain.RootSaturationCases.restricted_identity_audited_return",
+    "module": "SixBirdsSAU.Domain.RootSaturationCases",
+    "source": "vendor/z20712760-7bfe579a/SixBirdsSAU/Domain/RootSaturationCases.lean#L248"
+   },
+   {
+    "project": "z20712760-7bfe579a",
+    "declaration": "SixBirdsSAU.Domain.RootSaturationCases.restricted_profile_has_no_endomap_binding",
+    "module": "SixBirdsSAU.Domain.RootSaturationCases",
+    "source": "vendor/z20712760-7bfe579a/SixBirdsSAU/Domain/RootSaturationCases.lean#L270"
+   }
+  ],
+  "xor-cnot-core": [
+   {
+    "project": "z18919369-343cb0b8",
+    "declaration": "LogicClosure.cnotUpdate_involutive",
+    "module": "LogicClosure.GateExamples",
+    "source": "vendor/z18919369-343cb0b8/LogicClosure/GateExamples.lean#L24"
+   },
+   {
+    "project": "z18919369-343cb0b8",
+    "declaration": "LogicClosure.cnotUpdate_target_no_macroMap",
+    "module": "LogicClosure.GateExamples",
+    "source": "vendor/z18919369-343cb0b8/LogicClosure/GateExamples.lean#L43"
+   }
+  ],
+  "zfc-hf-closure": [
+   {
+    "project": "z20712822-8055f6f5",
+    "declaration": "SetStone.HFClosure.closed_contains_all",
+    "module": "SetStone.HFClosure",
+    "source": "vendor/z20712822-8055f6f5/SetStone/HFClosure.lean#L468"
+   },
+   {
+    "project": "z20712822-8055f6f5",
+    "declaration": "SetStone.HFClosure.not_inductiveHF",
+    "module": "SetStone.HFClosure",
+    "source": "vendor/z20712822-8055f6f5/SetStone/HFClosure.lean#L514"
+   }
+  ],
+  "zfc-idempotence": [
+   {
+    "project": "z20712822-8055f6f5",
+    "declaration": "SetStone.Packaging.fix_iff_image",
+    "module": "SetStone.Packaging",
+    "source": "vendor/z20712822-8055f6f5/SetStone/Packaging.lean#L23"
+   },
+   {
+    "project": "z20712822-8055f6f5",
+    "declaration": "SetStone.Packaging.i_r_eq_e",
+    "module": "SetStone.Packaging",
+    "source": "vendor/z20712822-8055f6f5/SetStone/Packaging.lean#L47"
+   },
+   {
+    "project": "z20712822-8055f6f5",
+    "declaration": "SetStone.Packaging.r_i_id",
+    "module": "SetStone.Packaging",
+    "source": "vendor/z20712822-8055f6f5/SetStone/Packaging.lean#L41"
+   }
+  ],
+  "zfc-quotient": [
+   {
+    "project": "z20712822-8055f6f5",
+    "declaration": "SetStone.HFSets.ext",
+    "module": "SetStone.HFSets",
+    "source": "vendor/z20712822-8055f6f5/SetStone/HFSets.lean#L30"
+   },
+   {
+    "project": "z20712822-8055f6f5",
+    "declaration": "SetStone.HFSets.mem_rank_lt",
+    "module": "SetStone.HFSets",
+    "source": "vendor/z20712822-8055f6f5/SetStone/HFSets.lean#L105"
+   },
+   {
+    "project": "z20712822-8055f6f5",
+    "declaration": "SetStone.HFSets.mem_separate",
+    "module": "SetStone.HFSets",
+    "source": "vendor/z20712822-8055f6f5/SetStone/HFSets.lean#L95"
+   },
+   {
+    "project": "z20712822-8055f6f5",
+    "declaration": "SetStone.HFSets.no_inductive_set",
+    "module": "SetStone.HFSets",
+    "source": "vendor/z20712822-8055f6f5/SetStone/HFSets.lean#L119"
+   }
+  ]
+ }
+}

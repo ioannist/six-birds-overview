@@ -10,43 +10,43 @@
   \path[use as bounding box] (0,0) rectangle (16,5.48);
   \draw[black!50,line width=.4pt] (7.97,0) -- (7.97,5.48);
   \node[anchor=north west,font=\footnotesize\bfseries] at (0,5.39)
-    {(a) Without rollback};
+    {(a) Without rollback}; % L:verified-viii-enablement
   \node[anchor=north west,font=\footnotesize\bfseries] at (8.18,5.39)
-    {(b) With rollback};
-  \path[sb fibre] (8.2,1.14) rectangle (15.98,4.87);
-  \node[font=\scriptsize] at (12.07,4.64) {one class};
+    {(b) With rollback}; % L:verified-viii-cycle L:verified-viii-cycle-charge
+  \path[sb fibre] (8.2,1.14) rectangle (15.98,4.87); % L:verified-viii-cycle L:verified-viii-cycle-charge
+  \node[font=\scriptsize] at (12.07,4.64) {one class}; % L:verified-viii-cycle L:verified-viii-cycle-charge
 
   \foreach \side/\offset in {a/0,b/8.18} {
     \begin{scope}[xshift=\offset\unitlength]
       \node[font=\scriptsize] at (2.12,4.34) {install};
       \node[font=\scriptsize] at (5.66,4.34) {decide};
-      \node[sb summary] (\side-base) at (.7,2.97) {base};
-      \node[sb summary] (\side-goal) at (7.09,2.97) {goal};
+      \node[sb summary] (\side-base) at (.7,2.97) {base}; % L:verified-viii-enablement L:verified-viii-cycle L:verified-viii-cycle-charge
+      \node[sb summary] (\side-goal) at (7.09,2.97) {goal}; % L:verified-viii-enablement L:verified-viii-cycle L:verified-viii-cycle-charge
       \foreach \stage/\stageLabel/\y in
           {sensor1/sensor 1/4.02,sensor2/sensor 2/2.97,inference/inference/1.92} {
-        \node[sb summary] (\side-\stage) at (3.89,\y) {\stageLabel};
+        \node[sb summary] (\side-\stage) at (3.89,\y) {\stageLabel}; % L:verified-viii-enablement L:verified-viii-cycle L:verified-viii-cycle-charge
       }
       \foreach \stage in {sensor2,inference} {
-        \draw[sb update] (\side-base) -- (\side-\stage);
-        \draw[sb update] (\side-\stage) -- (\side-goal);
+        \draw[sb update] (\side-base) -- (\side-\stage); % L:verified-viii-enablement L:verified-viii-cycle L:verified-viii-cycle-charge
+        \draw[sb update] (\side-\stage) -- (\side-goal); % L:verified-viii-enablement L:verified-viii-cycle L:verified-viii-cycle-charge
       }
     \end{scope}
   }
-  \draw[sb update] (a-base) -- (a-sensor1);
-  \draw[sb update] (a-sensor1) -- (a-goal);
-  \draw[sb cycle] (b-base) -- (b-sensor1);
-  \draw[sb cycle] (b-sensor1) -- (b-goal);
+  \draw[sb update] (a-base) -- (a-sensor1); % L:verified-viii-enablement
+  \draw[sb update] (a-sensor1) -- (a-goal); % L:verified-viii-enablement
+  \draw[sb cycle] (b-base) -- (b-sensor1); % L:verified-viii-cycle L:verified-viii-cycle-charge
+  \draw[sb cycle] (b-sensor1) -- (b-goal); % L:verified-viii-cycle L:verified-viii-cycle-charge
   \draw[sb cycle,dashed,rounded corners=2.3mm] (b-goal.south) -- (15.27,1.27)
     -- node[pos=.73,above=1.6mm,font=\scriptsize] {roll back} (8.88,1.27)
-    -- (b-base.south);
+    -- (b-base.south); % L:verified-viii-cycle L:verified-viii-cycle-charge
 
-  \node[font=\scriptsize] at (3.89,1.28) {each summary is its own class};
+  \node[font=\scriptsize] at (3.89,1.28) {each summary is its own class}; % L:verified-viii-enablement
   \node[anchor=north west,align=left,font=\scriptsize] at (8.2,.95)
-    {at base: history length $0$, and reaching the goal needs budget\\at goal: the goal is affordable at zero budget (empty path)\\back at base after rollback: history length $3$};
+    {at base: history length $0$, and reaching the goal needs budget\\at goal: the goal is affordable at zero budget (empty path)\\back at base after rollback: history length $3$}; % L:verified-viii-cycle L:verified-viii-cycle-charge
 \end{tikzpicture}
 \caption[Enablement is an order, not a time]{Enablement is an order, not a time. Summaries reachable from the initial state of a staged-installation model with reusable sources, in an example where the three modules give the same correct decision.
-(a) Without rollback, each summary is its own class.
-The classes are partially ordered by reachability.\Lf{}
-(b) With rollback permitted, a priced cycle (thick) puts start and goal in one class, within which zero-budget affordability and history length vary~\cite{Z23097929}.\Lr{}}
+(a) Without rollback, each summary is its own class. % L:verified-viii-enablement
+The classes are partially ordered by reachability.\Lf{} % L:verified-viii-enablement
+(b) With rollback permitted, a priced cycle (thick) puts start and goal in one class, within which zero-budget affordability and history length vary~\cite{Z23097929}.\Lr{}} % L:verified-viii-cycle L:verified-viii-cycle-charge
 \label{fig:enablement}
 \end{figure}

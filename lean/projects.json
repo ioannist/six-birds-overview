@@ -3561,13 +3561,18 @@
         "LessMore.Toys.ExchangeCountermodels.no_loss_only_exchange_rate": "LessMore.Toys.ExchangeCountermodels",
         "LessMore.descended_law_unique_on_image": "LessMore.Descent",
         "LessMore.lawDescends_iff_noSplitPair": "LessMore.Descent",
+        "LessMore.noSplitPair_iff_obstructionEmpty": "LessMore.Descent",
+        "LessMore.source_repair_lawful": "LessMore.Repair",
         "LessMore.source_repair_minimal": "LessMore.Repair",
+        "LessMore.source_repair_retains": "LessMore.Repair",
         "LessMore.source_repair_split_iff_hasSplitPair": "LessMore.Repair",
         "LessMore.source_repair_strict_of_split": "LessMore.Repair",
         "LessMore.target_repair_factor_unique": "LessMore.Repair",
+        "LessMore.target_repair_lawful": "LessMore.Repair",
         "LessMore.target_repair_minimal": "LessMore.Repair",
         "LessMore.target_repair_rel_eq_of_noSplitPair": "LessMore.Repair",
-        "LessMore.target_repair_strict_of_split": "LessMore.Repair"
+        "LessMore.target_repair_strict_of_split": "LessMore.Repair",
+        "LessMore.target_repair_universal": "LessMore.Repair"
       },
       "blocked": [],
       "configs": {
@@ -3674,9 +3679,39 @@
           "kind": "L2 historical",
           "release_manifest_sha256": "1830dc9a990242a741fd85607a33939904de78b1d760eaccf644dd3eae69d87c"
         },
+        "LessMore.noSplitPair_iff_obstructionEmpty": {
+          "kind": "offline L4 build and axiom sweep",
+          "receipt": "lean/receipts/20261204T155054.734533Z/receipt.json",
+          "receipt_sha256": "b0e0608c01fdba1c17641e09fb4946445f9ed90c98acc562f70bfb0bd585e88e",
+          "log": "lean/receipts/20261204T155054.734533Z/z23097904-f8f0a5ad/axioms.log",
+          "log_sha256": "0df0c7d68553aceae391678867fbc4d5622fff3454b53d9196b87e5b0757a931",
+          "query_sha256": "b5f2b4afd5b1b66bb6d14677ffeda6cb5deb248effbc9c94a83bcf572556f266",
+          "declaration_source_sha256": "2c433ce9469fd4aa26fffb7b6cbf928de8cd4977bf5bd177a850ff97d654a490",
+          "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+        },
+        "LessMore.source_repair_lawful": {
+          "kind": "offline L4 build and axiom sweep",
+          "receipt": "lean/receipts/20261204T155054.734533Z/receipt.json",
+          "receipt_sha256": "b0e0608c01fdba1c17641e09fb4946445f9ed90c98acc562f70bfb0bd585e88e",
+          "log": "lean/receipts/20261204T155054.734533Z/z23097904-f8f0a5ad/axioms.log",
+          "log_sha256": "0df0c7d68553aceae391678867fbc4d5622fff3454b53d9196b87e5b0757a931",
+          "query_sha256": "b5f2b4afd5b1b66bb6d14677ffeda6cb5deb248effbc9c94a83bcf572556f266",
+          "declaration_source_sha256": "b9c5fbc9df1481b26281dff608d7a07319023ee28ff0c3a5a61a630652f217fc",
+          "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+        },
         "LessMore.source_repair_minimal": {
           "kind": "L2 historical",
           "release_manifest_sha256": "1830dc9a990242a741fd85607a33939904de78b1d760eaccf644dd3eae69d87c"
+        },
+        "LessMore.source_repair_retains": {
+          "kind": "offline L4 build and axiom sweep",
+          "receipt": "lean/receipts/20261204T155054.734533Z/receipt.json",
+          "receipt_sha256": "b0e0608c01fdba1c17641e09fb4946445f9ed90c98acc562f70bfb0bd585e88e",
+          "log": "lean/receipts/20261204T155054.734533Z/z23097904-f8f0a5ad/axioms.log",
+          "log_sha256": "0df0c7d68553aceae391678867fbc4d5622fff3454b53d9196b87e5b0757a931",
+          "query_sha256": "b5f2b4afd5b1b66bb6d14677ffeda6cb5deb248effbc9c94a83bcf572556f266",
+          "declaration_source_sha256": "b9c5fbc9df1481b26281dff608d7a07319023ee28ff0c3a5a61a630652f217fc",
+          "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
         },
         "LessMore.source_repair_split_iff_hasSplitPair": {
           "kind": "offline L4 build and axiom sweep",
@@ -3708,6 +3743,16 @@
           "declaration_source_sha256": "b9c5fbc9df1481b26281dff608d7a07319023ee28ff0c3a5a61a630652f217fc",
           "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
         },
+        "LessMore.target_repair_lawful": {
+          "kind": "offline L4 build and axiom sweep",
+          "receipt": "lean/receipts/20261204T155054.734533Z/receipt.json",
+          "receipt_sha256": "b0e0608c01fdba1c17641e09fb4946445f9ed90c98acc562f70bfb0bd585e88e",
+          "log": "lean/receipts/20261204T155054.734533Z/z23097904-f8f0a5ad/axioms.log",
+          "log_sha256": "0df0c7d68553aceae391678867fbc4d5622fff3454b53d9196b87e5b0757a931",
+          "query_sha256": "b5f2b4afd5b1b66bb6d14677ffeda6cb5deb248effbc9c94a83bcf572556f266",
+          "declaration_source_sha256": "b9c5fbc9df1481b26281dff608d7a07319023ee28ff0c3a5a61a630652f217fc",
+          "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+        },
         "LessMore.target_repair_minimal": {
           "kind": "L2 historical",
           "release_manifest_sha256": "1830dc9a990242a741fd85607a33939904de78b1d760eaccf644dd3eae69d87c"
@@ -3729,6 +3774,16 @@
           "log": "lean/receipts/20261130T081128.625757Z/z23097904-f8f0a5ad/axioms.log",
           "log_sha256": "f38550b601a9553184de29c6f50a737c2f86cf9609e94239f3ea7c9a414adea5",
           "query_sha256": "8fbc9a0c416187df2d985606bce82642f857625a03f5dae6d5927c0da2d72a99",
+          "declaration_source_sha256": "b9c5fbc9df1481b26281dff608d7a07319023ee28ff0c3a5a61a630652f217fc",
+          "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+        },
+        "LessMore.target_repair_universal": {
+          "kind": "offline L4 build and axiom sweep",
+          "receipt": "lean/receipts/20261204T155054.734533Z/receipt.json",
+          "receipt_sha256": "b0e0608c01fdba1c17641e09fb4946445f9ed90c98acc562f70bfb0bd585e88e",
+          "log": "lean/receipts/20261204T155054.734533Z/z23097904-f8f0a5ad/axioms.log",
+          "log_sha256": "0df0c7d68553aceae391678867fbc4d5622fff3454b53d9196b87e5b0757a931",
+          "query_sha256": "b5f2b4afd5b1b66bb6d14677ffeda6cb5deb248effbc9c94a83bcf572556f266",
           "declaration_source_sha256": "b9c5fbc9df1481b26281dff608d7a07319023ee28ff0c3a5a61a630652f217fc",
           "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
         }
@@ -7615,6 +7670,10 @@
         [
           "z23097904-f8f0a5ad",
           "LessMore.lawDescends_iff_noSplitPair"
+        ],
+        [
+          "z23097904-f8f0a5ad",
+          "LessMore.noSplitPair_iff_obstructionEmpty"
         ]
       ]
     },
@@ -7662,7 +7721,15 @@
       "bindings": [
         [
           "z23097904-f8f0a5ad",
+          "LessMore.source_repair_lawful"
+        ],
+        [
+          "z23097904-f8f0a5ad",
           "LessMore.source_repair_minimal"
+        ],
+        [
+          "z23097904-f8f0a5ad",
+          "LessMore.source_repair_retains"
         ],
         [
           "z23097904-f8f0a5ad",
@@ -7678,6 +7745,10 @@
         ],
         [
           "z23097904-f8f0a5ad",
+          "LessMore.target_repair_lawful"
+        ],
+        [
+          "z23097904-f8f0a5ad",
           "LessMore.target_repair_minimal"
         ],
         [
@@ -7687,6 +7758,10 @@
         [
           "z23097904-f8f0a5ad",
           "LessMore.target_repair_strict_of_split"
+        ],
+        [
+          "z23097904-f8f0a5ad",
+          "LessMore.target_repair_universal"
         ]
       ]
     },
@@ -10062,5 +10137,5 @@
       ]
     }
   },
-  "ledger_bindings_sha256": "b69ea0216539f4703aa0691e1a05715c61e0befe6ba9f3e89943ff805fa2a7c9"
+  "ledger_bindings_sha256": "7a2b8c2cfd7389eba2f981c7292f235a075854948891279d30aa67abf7e7814f"
 }

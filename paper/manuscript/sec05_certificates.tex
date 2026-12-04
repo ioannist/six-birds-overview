@@ -3,107 +3,107 @@
 
 A claim that something has emerged usually asserts one or more of three features: a stable object, something genuinely new, or a preferred direction of time.
 Each feature needs its own certificate, and the three families of certificates are designed to be independent: each tests its own condition, and apart from a few designed interactions none is meant to imply another~\cite{Z18365948}.
-Small finite examples show specific separations.
-A route mismatch can occur without any drive or arrow of time: as Section~\ref{sec:protocol} shows, two reversible kernels with a common equilibrium need not commute, yet with a reversible clock, a system that randomly interleaves clock and state updates while tracking which kernel is active has no arrow when started at its product equilibrium~\cite{Z18906901}; a separate finite example has route mismatch alongside a symmetric walk with no net drive around any cycle~\cite{Z20124594}.
-A lens can be declared while an update fails to descend through it, and forgetting more can restore an exact law: on four states, the permutation $0\mapsto2$, $1\mapsto3$, $2\mapsto0$, $3\mapsto1$ does not descend through the lens $\{0,1\}\mid\{2\}\mid\{3\}$ but descends through the coarser $\{0,1\}\mid\{2,3\}$ as a two-state swap~\cite{Z23097904}.\Lr{}
+Small finite examples show specific separations. % L:protocol-noncommuting L:protocol-random-scan L:fviii-autonomy-core
+A route mismatch can occur without any drive or arrow of time: as Section~\ref{sec:protocol} shows, two reversible kernels with a common equilibrium need not commute, yet with a reversible clock, a system that randomly interleaves clock and state updates while tracking which kernel is active has no arrow when started at its product equilibrium~\cite{Z18906901}; a separate finite example has route mismatch alongside a symmetric walk with no net drive around any cycle~\cite{Z20124594}. % L:protocol-noncommuting L:protocol-random-scan
+A lens can be declared while an update fails to descend through it, and forgetting more can restore an exact law: on four states, the permutation $0\mapsto2$, $1\mapsto3$, $2\mapsto0$, $3\mapsto1$ does not descend through the lens $\{0,1\}\mid\{2\}\mid\{3\}$ but descends through the coarser $\{0,1\}\mid\{2,3\}$ as a two-state swap~\cite{Z23097904}.\Lr{} % L:fviii-autonomy-core
 A finer lens is not always better either: refining can lose an exact law, and it can increase the route mismatch of a fixed route~\cite{Z23097904}.
 The results of this section turn these separations into a checklist for any emergence claim, collected in Table~\ref{tab:no-go}.
 
 \subsection{Stability}
 \label{sec:stability}
 
-In Section~\ref{sec:setting} the objects of a layer were the fixed points of a declared packaging.
-Here the objects in question are the stationary, or nearly stationary, probability laws of a given Markov kernel (a map that evolves and reconstructs a law is an exact packaging only once its idempotence is checked).
-A law $\nu$ on a finite set $X$ is \emph{$\varepsilon$-stable} for a kernel $P$ when $d_{\mathrm{TV}}(\nu,\nu P)\le\varepsilon$, and the \emph{Dobrushin coefficient} $\lambda(P)$ is the largest total-variation distance between two rows of $P$~\cite{dobrushin1956}.
+In Section~\ref{sec:setting} the objects of a layer were the fixed points of a declared packaging. % L:ng-contraction
+Here the objects in question are the stationary, or nearly stationary, probability laws of a given Markov kernel (a map that evolves and reconstructs a law is an exact packaging only once its idempotence is checked). % L:ng-contraction
+A law $\nu$ on a finite set $X$ is \emph{$\varepsilon$-stable} for a kernel $P$ when $d_{\mathrm{TV}}(\nu,\nu P)\le\varepsilon$, and the \emph{Dobrushin coefficient} $\lambda(P)$ is the largest total-variation distance between two rows of $P$~\cite{dobrushin1956}. % L:ng-contraction
 
 \begin{proposition}[Contractive objecthood~\cite{Z19187776}]\Lf\label{st:S7}
-Let $P$ be a Markov kernel on a nonempty finite set $X$ with $\lambda(P)<1$, and let $\varepsilon\ge0$.
-If $\nu$ and $\nu'$ are $\varepsilon$-stable, then
+Let $P$ be a Markov kernel on a nonempty finite set $X$ with $\lambda(P)<1$, and let $\varepsilon\ge0$. % L:ng-contraction
+If $\nu$ and $\nu'$ are $\varepsilon$-stable, then % L:ng-contraction
 \[
 d_{\mathrm{TV}}(\nu,\nu')\le\frac{2\varepsilon}{1-\lambda(P)}.
 \]
-In particular, $P$ has at most one stationary law.
+In particular, $P$ has at most one stationary law. % L:ng-contraction
 \end{proposition}
 
-\noindent Under the same hypothesis a stationary law $\pi$ exists, the iterates converge to it geometrically, and every $\varepsilon$-stable law lies within $\varepsilon/(1-\lambda(P))$ of it, by the classical contraction argument~\cite{banach1922,Z19187776}.
+\noindent Under the same hypothesis a stationary law $\pi$ exists, the iterates converge to it geometrically, and every $\varepsilon$-stable law lies within $\varepsilon/(1-\lambda(P))$ of it, by the classical contraction argument~\cite{banach1922,Z19187776}. % L:ng-contraction
 A positive tolerance therefore admits many candidates but only one object: for $\varepsilon>0$ on at least two states, every law within $\varepsilon/(1+\lambda(P))$ of $\pi$ is $\varepsilon$-stable, so there are infinitely many $\varepsilon$-stable laws, and all of them crowd within the diameter of Proposition~\ref{st:S7}.
 Two stationary objects need $\lambda(P)=1$, although $\lambda(P)=1$ alone does not produce them.
 
 Saying that an object is \emph{robust} is ambiguous until the question asked and the perturbations allowed are named; robustness splits into four such questions, about how tightly the approximate objects of a fixed packaging map cluster, how its operators, audits and objects respond to perturbation, whether the exact or well-separated approximate number of objects persists, and whether a selected package or family of acceptable packages persists~\cite{Z23097913}.
-The count shows why the perturbation class matters.
-For a finite kernel with more than one stationary law, the \emph{exact multiplicity}, its number of extreme stationary laws, has radius zero under unrestricted perturbation, since mixing in a small amount of a full-support reset leaves a unique stationary law;\Lf{}
-yet it survives every perturbation that keeps the positive-support graph, because such perturbations keep the closed communication classes,\Lf{} although the stationary laws themselves can move~\cite{Z23097913}.
+The count shows why the perturbation class matters. % L:verified-iii L:verified-iii-support
+For a finite kernel with more than one stationary law, the \emph{exact multiplicity}, its number of extreme stationary laws, has radius zero under unrestricted perturbation, since mixing in a small amount of a full-support reset leaves a unique stationary law;\Lf{} % L:verified-iii
+yet it survives every perturbation that keeps the positive-support graph, because such perturbations keep the closed communication classes,\Lf{} although the stationary laws themselves can move~\cite{Z23097913}. % L:verified-iii-support
 
 \subsection{Novelty}
 \label{sec:novelty}
 
-A theory is genuinely new relative to an older one when the new description does not factor through the old: some distinction the new theory draws cannot be computed from what the old one sees.
-This is exactly the descent question of Section~\ref{sec:descent}, asked of two lenses on the same states, and a split pair decides it.
-Write $\mathrm{Rep}(q)$ for the set of predicates $h\colon X\to\{0,1\}$ that factor through a lens $q$, the predicates representable at $q$.
+A theory is genuinely new relative to an older one when the new description does not factor through the old: some distinction the new theory draws cannot be computed from what the old one sees. % L:fiii-strict-extension
+This is exactly the descent question of Section~\ref{sec:descent}, asked of two lenses on the same states, and a split pair decides it. % L:fiii-strict-extension
+Write $\mathrm{Rep}(q)$ for the set of predicates $h\colon X\to\{0,1\}$ that factor through a lens $q$, the predicates representable at $q$. % L:ng-bounded-interface
 
 \begin{theorem}[Strict extension and the bounded interface~\cite{Z20124594,Z19187776,Z18365948}]\label{st:S8}
-\textbf{(a)}\Lf{} For any set $X$ and maps $q_0\colon X\to Q_0$ and $q_1\colon X\to Q_1$, no map $\varphi\colon\operatorname{im}q_0\to Q_1$ has $q_1=\varphi\circ q_0$ if and only if some $x,x'$ have $q_0(x)=q_0(x')$ and $q_1(x)\neq q_1(x')$.
-\textbf{(b)}\Lf{} If $q$ has finite image, then $|\mathrm{Rep}(q)|=2^{|\operatorname{im}q|}$, and there is no infinite sequence of pairwise distinct predicates in $\mathrm{Rep}(q)$.
+\textbf{(a)}\Lf{} For any set $X$ and maps $q_0\colon X\to Q_0$ and $q_1\colon X\to Q_1$, no map $\varphi\colon\operatorname{im}q_0\to Q_1$ has $q_1=\varphi\circ q_0$ if and only if some $x,x'$ have $q_0(x)=q_0(x')$ and $q_1(x)\neq q_1(x')$. % L:fiii-strict-extension
+\textbf{(b)}\Lf{} If $q$ has finite image, then $|\mathrm{Rep}(q)|=2^{|\operatorname{im}q|}$, and there is no infinite sequence of pairwise distinct predicates in $\mathrm{Rep}(q)$. % L:ng-bounded-interface
 \textbf{(c)} If $X$ is finite and $h$ is drawn uniformly from $\{0,1\}^X$, then $h\notin\mathrm{Rep}(q)$ with probability $1-2^{|\operatorname{im}q|-|X|}$.
 \end{theorem}
 
-\noindent Novelty is thus cheap to witness and plentiful: one split pair certifies it, and for a lens with few classes on many states almost every predicate is new.
-A fixed lens with finite image, however, supplies only finitely many distinctions, so an endless ladder of novelty must change the packaging or the interface, and along successive refinements the number of classes must grow without bound~\cite{Z19187776}.
-Strictness implies neither closure nor drive~\cite{Z20124594}.
-The same test governs the combination of two theories: an observable is strictly new relative to two parent lenses taken together exactly when a single pair of states agrees on both parents and disagrees on the observable,\Lf{} and strictness is tested only against the parents and their pairing~\cite{Z22254856}.
+\noindent Novelty is thus cheap to witness and plentiful: one split pair certifies it, and for a lens with few classes on many states almost every predicate is new. % L:fiii-strict-extension
+A fixed lens with finite image, however, supplies only finitely many distinctions, so an endless ladder of novelty must change the packaging or the interface, and along successive refinements the number of classes must grow without bound~\cite{Z19187776}. % L:ng-bounded-interface
+Strictness implies neither closure nor drive~\cite{Z20124594}. % L:fiii-strict-extension
+The same test governs the combination of two theories: an observable is strictly new relative to two parent lenses taken together exactly when a single pair of states agrees on both parents and disagrees on the observable,\Lf{} and strictness is tested only against the parents and their pairing~\cite{Z22254856}. % L:fvii-strict-join
 Novelty in this sense recalls the emergence of new observables~\cite{cariani1989} and innovation in a model class~\cite{crutchfield1994}, and the finite partition-pair test for machines is a classical instance of the criterion~\cite{stearns1961}.
 
-Strict extension can also be invisible to growth rates: in a controlled system of changing kernels on a twenty-state carrier, two states of the system can agree on a declared description of growth, and on every growth rate computed from it along every admissible future they can both follow, yet have different fixed-point objects, so adding those objects strictly extends the description~\cite{Z19189352}.
+Strict extension can also be invisible to growth rates: in a controlled system of changing kernels on a twenty-state carrier, two states of the system can agree on a declared description of growth, and on every growth rate computed from it along every admissible future they can both follow, yet have different fixed-point objects, so adding those objects strictly extends the description~\cite{Z19189352}. % L:cantor-strict-extension L:cantor-growth-blindness
 
 \subsection{Directionality}
 \label{sec:directionality}
 
-The arrow of a finite Markov chain is measured on its paths.
-Let $\mathbb P^{\mu,P}_T$ be the law of the path $(X_0,\dots,X_T)$ of a kernel $P$ started from a law $\mu$, and $\mathrm{rev}$ the reversal of paths.
-The \emph{arrow} $\mathrm{Arr}_T(\mu,P)$ is the Kullback--Leibler divergence of the path law from its own reversal, with value $+\infty$ when the reversal misses a path the process takes, and $\mathrm{Arr}_T(\mu,P;q)$ is the same quantity for the path observed through a lens $q$ applied at every time.
-On the bidirected support, the pairs $(x,y)$ with $P(x,y)>0$ and $P(y,x)>0$, the sum of the log-ratio field $a(x,y)=\log(P(x,y)/P(y,x))$ around a cycle is a \emph{cycle affinity}.
+The arrow of a finite Markov chain is measured on its paths. % L:ng-dpi
+Let $\mathbb P^{\mu,P}_T$ be the law of the path $(X_0,\dots,X_T)$ of a kernel $P$ started from a law $\mu$, and $\mathrm{rev}$ the reversal of paths. % L:ng-dpi
+The \emph{arrow} $\mathrm{Arr}_T(\mu,P)$ is the Kullback--Leibler divergence of the path law from its own reversal, with value $+\infty$ when the reversal misses a path the process takes, and $\mathrm{Arr}_T(\mu,P;q)$ is the same quantity for the path observed through a lens $q$ applied at every time. % L:ng-dpi
+On the bidirected support, the pairs $(x,y)$ with $P(x,y)>0$ and $P(y,x)>0$, the sum of the log-ratio field $a(x,y)=\log(P(x,y)/P(y,x))$ around a cycle is a \emph{cycle affinity}. % L:fiii-drive
 
 \begin{theorem}[Directionality~\cite{Z19187776,Z20124594}]\label{st:S9}
-\textbf{(a)}\Lf{} For finite $X$ and $Q$, any initial law $\mu$, any kernel $P$, any lens $q\colon X\to Q$ applied at every time and any horizon $T\ge0$,
+\textbf{(a)}\Lf{} For finite $X$ and $Q$, any initial law $\mu$, any kernel $P$, any lens $q\colon X\to Q$ applied at every time and any horizon $T\ge0$, % L:ng-dpi
 \[
 \mathrm{Arr}_T(\mu,P;q)\le\mathrm{Arr}_T(\mu,P)\quad\text{in }[0,\infty].
 \]
-\textbf{(b)} For a finite graph $G$ and an antisymmetric edge function $a$ on it (a 1-cochain), there is no potential $\phi$ with $a(x,y)=\phi(y)-\phi(x)$ if and only if the sum of $a$ around some cycle is nonzero.\Lr{} For any spanning forest, it suffices to test the cycles that its missing edges close.
+\textbf{(b)} For a finite graph $G$ and an antisymmetric edge function $a$ on it (a 1-cochain), there is no potential $\phi$ with $a(x,y)=\phi(y)-\phi(x)$ if and only if the sum of $a$ around some cycle is nonzero.\Lr{} For any spanning forest, it suffices to test the cycles that its missing edges close. % L:fiii-drive
 \end{theorem}
 
-\noindent Part~(a) says that observation through one fixed lens can only hide an arrow, never create one~\cite{kullback1951,Z18365948};
+\noindent Part~(a) says that observation through one fixed lens can only hide an arrow, never create one~\cite{kullback1951,Z18365948}; % L:ng-dpi
 the same holds when every state is observed through one noisy channel independently at each time~\cite{csiszar1963}.
 It says nothing about an observation that changes with time, which can manufacture an arrow from a clock in the observer, nor about a Markov chain fitted to the observed process, which is a third object.
-A positive observed arrow therefore implies a positive microscopic one, but that can come from the start rather than from a drive: on two states with all transition probabilities $1/2$, the uniform start gives no arrow, while a start concentrated on one state gives $\mathrm{Arr}_1=\infty$.
+A positive observed arrow therefore implies a positive microscopic one, but that can come from the start rather than from a drive: on two states with all transition probabilities $1/2$, the uniform start gives no arrow, while a start concentrated on one state gives $\mathrm{Arr}_1=\infty$. % L:ng-dpi L:ng-protocol
 The same-start comparison has an endpoint correction: $\mathrm{Arr}_T(\mu,P)=\Sigma_T(\mu,P)+D_{\mathrm{KL}}(\mu P^T\,\|\,\mu)$, where the entropy production $\Sigma_T$ compares the forward path law with the reversal of the path law started from the final law $\mu P^T$~\cite{Z19187776}.
-At a stationary start the two coincide, and the arrow grows exactly as $T$ times its rate, in $[0,\infty]$ with $0\cdot\infty=0$~\cite{Z18906901,gaspard2004}.\Lf{}\footnote{Path-ratio comparisons of driven forward and reverse processes go back to Crooks~\cite{crooks1998,crooks1999}; for stationary jump paths see Lebowitz and Spohn~\cite{lebowitz1998}.}
+At a stationary start the two coincide, and the arrow grows exactly as $T$ times its rate, in $[0,\infty]$ with $0\cdot\infty=0$~\cite{Z18906901,gaspard2004}.\Lf{}\footnote{Path-ratio comparisons of driven forward and reverse processes go back to Crooks~\cite{crooks1998,crooks1999}; for stationary jump paths see Lebowitz and Spohn~\cite{lebowitz1998}.} % L:protocol-path-rate L:protocol-path-rate-consequences
 
-Part~(b) supplies the drive witness: applied to the log-ratio field, a nonzero cycle affinity is the mathematical core of a drive certificate, which a full audit then records with its checks.
+Part~(b) supplies the drive witness: applied to the log-ratio field, a nonzero cycle affinity is the mathematical core of a drive certificate, which a full audit then records with its checks. % L:fiii-drive
 The criterion is classical: reversibility is decided by products of transition probabilities around cycles~\cite{kolmogoroff1936}, and cycle affinities pair with steady-state cycle currents in the entropy production~\cite{schnakenberg1976}.
-On a forest every antisymmetric edge field is a gradient, and a gradient field sums to zero around every closed walk, so a nonzero cycle affinity needs both a cycle in the support and a log-ratio field that is not a gradient.\Lf{}
+On a forest every antisymmetric edge field is a gradient, and a gradient field sums to zero around every closed walk, so a nonzero cycle affinity needs both a cycle in the support and a log-ratio field that is not a gradient.\Lf{} % L:ng-affinity L:ng-forest
 For example, the walk on a cycle of three states that steps forward with probability $p$, backward with probability $p'$ and stays with probability $s$, all positive, has cycle integral $3\log(p/p')$, so its log-ratio field is not a gradient whenever $p\neq p'$~\cite{Z18365948}.
-If every positive transition has a positive reverse and the start is stationary, a nonzero arrow requires a nonzero cycle affinity, and with a positive stationary law the arrow vanishes at every horizon exactly when every closed walk has zero affinity~\cite{Z23131874}.\Lf{}
+If every positive transition has a positive reverse and the start is stationary, a nonzero arrow requires a nonzero cycle affinity, and with a positive stationary law the arrow vanishes at every horizon exactly when every closed walk has zero affinity~\cite{Z23131874}.\Lf{} % L:lay-affinity-walk
 
 \subsection{The protocol trap}
 \label{sec:protocol}
 \input{items/tab03_no_go}
 
-A tempting mistake is to think that a hidden clock or a time-dependent protocol supplies an arrow of time by itself; whether it does depends on the process, in particular on whether phase and state updates follow a fixed schedule or are interleaved at random.
-A law $\mu$ is in \emph{detailed balance} with a kernel $P$ when $\mu(x)P(x,y)=\mu(y)P(y,x)$ for all states $x,y$.
-If the initial law is in detailed balance with the kernel, the path law is reversal-invariant and every lens shows zero arrow at every horizon, even for laws with zeros; the hypothesis concerns the pair of law and kernel, not the kernel alone~\cite{Z19187776}.\Lf{}
+A tempting mistake is to think that a hidden clock or a time-dependent protocol supplies an arrow of time by itself; whether it does depends on the process, in particular on whether phase and state updates follow a fixed schedule or are interleaved at random. % L:lay-protocol L:lay-protocol-strictness L:ng-protocol
+A law $\mu$ is in \emph{detailed balance} with a kernel $P$ when $\mu(x)P(x,y)=\mu(y)P(y,x)$ for all states $x,y$. % L:ng-protocol
+If the initial law is in detailed balance with the kernel, the path law is reversal-invariant and every lens shows zero arrow at every horizon, even for laws with zeros; the hypothesis concerns the pair of law and kernel, not the kernel alone~\cite{Z19187776}.\Lf{} % L:ng-protocol
 
-The protocol trap applies this to clocks.
-Consider a system with a finite clock whose phase $\varphi$, updated by a clock kernel $S$, selects which of several transition kernels $K_\varphi$ acts on the state, and include the phase in the state, so that the joint system of phase and state is a single Markov chain.
-Let $S$ be in detailed balance with a law $s$ on the phases, and every phase kernel in detailed balance with one common law $\pi$.
-In the \emph{random-scan lift}, at each step, with probability $\alpha$ the clock is updated by $S$ while the state is held fixed, and otherwise the state is updated by the current phase kernel while the phase is held fixed.
-For every $\alpha\in[0,1]$ this lift is in detailed balance with the product law $\pi\otimes s$; started there, it has no entropy production, and every observation through a fixed lens at each time shows no arrow~\cite{Z18365948,Z18906901}.\Lf{}
+The protocol trap applies this to clocks. % L:protocol-random-scan
+Consider a system with a finite clock whose phase $\varphi$, updated by a clock kernel $S$, selects which of several transition kernels $K_\varphi$ acts on the state, and include the phase in the state, so that the joint system of phase and state is a single Markov chain. % L:protocol-random-scan
+Let $S$ be in detailed balance with a law $s$ on the phases, and every phase kernel in detailed balance with one common law $\pi$. % L:protocol-random-scan
+In the \emph{random-scan lift}, at each step, with probability $\alpha$ the clock is updated by $S$ while the state is held fixed, and otherwise the state is updated by the current phase kernel while the phase is held fixed. % L:protocol-random-scan
+For every $\alpha\in[0,1]$ this lift is in detailed balance with the product law $\pi\otimes s$; started there, it has no entropy production, and every observation through a fixed lens at each time shows no arrow~\cite{Z18365948,Z18906901}.\Lf{} % L:protocol-random-scan
 
-For example, take two explicit three-state phase kernels, both reversible for the uniform law. They do not commute.\Lf{} With a reversible clock, the lift therefore has route mismatch and, from its product start, no arrow.
-Applying them in turn and observing every second step, by contrast, gives a chain whose arrow from the uniform start is strictly positive at every positive horizon.\Lf{} That arrow comes from the order of application.
-The common equilibrium cannot be dropped: with each phase kernel reversible for its own law, the lift can carry an arrow.
+For example, take two explicit three-state phase kernels, both reversible for the uniform law. They do not commute.\Lf{} With a reversible clock, the lift therefore has route mismatch and, from its product start, no arrow. % L:protocol-canonical-reversibility L:protocol-noncommuting
+Applying them in turn and observing every second step, by contrast, gives a chain whose arrow from the uniform start is strictly positive at every positive horizon.\Lf{} That arrow comes from the order of application. % L:protocol-noncommuting-epr L:protocol-strobe-support
+The common equilibrium cannot be dropped: with each phase kernel reversible for its own law, the lift can carry an arrow. % L:protocol-random-scan
 
-The random scan is not the scheduled process: a faithful cyclic lift instead runs a cyclic clock on $k$ phases: its kernel $R$ applies the current phase's kernel $K_\varphi$ to the state and advances the phase by one, so that one period applies $B=K_0K_1\cdots K_{k-1}$, the scheduled one-period kernel; a law $\rho$ on the states is lifted to $\rho C_0$ by starting the clock at phase $0$.
-It reproduces the scheduled path law at period boundaries, so it bounds the scheduled arrow from above, $\mathrm{Arr}_T(\rho,B)\le\mathrm{Arr}_{kT}(\rho C_0,R)$ for every initial law $\rho$ and every $T$, with no stationarity, reversibility or support assumption~\cite{Z23131874};\Lf{} the inequality can be strict, even infinite.
+The random scan is not the scheduled process: a faithful cyclic lift instead runs a cyclic clock on $k$ phases: its kernel $R$ applies the current phase's kernel $K_\varphi$ to the state and advances the phase by one, so that one period applies $B=K_0K_1\cdots K_{k-1}$, the scheduled one-period kernel; a law $\rho$ on the states is lifted to $\rho C_0$ by starting the clock at phase $0$. % L:lay-protocol L:lay-protocol-strictness
+It reproduces the scheduled path law at period boundaries, so it bounds the scheduled arrow from above, $\mathrm{Arr}_T(\rho,B)\le\mathrm{Arr}_{kT}(\rho C_0,R)$ for every initial law $\rho$ and every $T$, with no stationarity, reversibility or support assumption~\cite{Z23131874};\Lf{} the inequality can be strict, even infinite. % L:lay-protocol L:lay-protocol-strictness
 The reversible model's zero arrow therefore belongs to a different process, in which phase and state updates are randomly interleaved, and not to the inclusion of the phase.
 Related geometric pump effects appear in stochastic kinetics~\cite{sinitsyn2006}.
 
@@ -112,9 +112,9 @@ Related geometric pump effects appear in stochastic kinetics~\cite{sinitsyn2006}
 
 Together with saturation (Proposition~\ref{st:S2}) and the closure deficit defined below, the results above combine into eight no-go theorems, each of which fixes an exact audit and pairs a hypothesis with what that audit then shows~\cite{Z19187776}.
 Read the other way, each names what an emergence claim must supply (Table~\ref{tab:no-go}).
-The \emph{closure deficit} at a lag $\tau$, for a current law $\mu$, measures how far the observed classes are from having an exact one-lag law of their own.
-A kernel on the classes predicts the distribution over classes at time $\tau$ from the current class; its loss averages, over $\mu$, the Kullback--Leibler divergence from each state's actual distribution over classes at time $\tau$ to that prediction.
-The least loss is attained by the conditional law of the future class given the current class, and equals the conditional mutual information $I(X_0;Y_\tau\mid Y_0)$ between the current state and the future class given the current class~\cite{bert2006,Z19187776}; it vanishes exactly when states of positive mass in the same fibre have the same distribution over classes at time $\tau$, a within-block agreement familiar from lumpability~\cite{burke1958}.
+The \emph{closure deficit} at a lag $\tau$, for a current law $\mu$, measures how far the observed classes are from having an exact one-lag law of their own. % L:ng-deficit
+A kernel on the classes predicts the distribution over classes at time $\tau$ from the current class; its loss averages, over $\mu$, the Kullback--Leibler divergence from each state's actual distribution over classes at time $\tau$ to that prediction. % L:ng-deficit
+The least loss is attained by the conditional law of the future class given the current class, and equals the conditional mutual information $I(X_0;Y_\tau\mid Y_0)$ between the current state and the future class given the current class~\cite{bert2006,Z19187776}; it vanishes exactly when states of positive mass in the same fibre have the same distribution over classes at time $\tau$, a within-block agreement familiar from lumpability~\cite{burke1958}. % L:ng-deficit
 Several of the underlying facts are classical; what is new is to state them for one fixed set of exact audits, with hypotheses sharp enough to separate each audit from its common proxies, and to check them formally.
 The Markov audits concern exact functions of a specified finite model, while the forest, gradient, saturation and bounded-interface results hold in the more general settings of Table~\ref{tab:no-go}; they are silent about fitted models and estimates from samples, and passing all eight does not certify emergence.
 

@@ -3,33 +3,33 @@
 
 Mathematics often reaches an answer by leaving the problem.
 A calculation passes through imaginary numbers, infinitesimals, the roots of an equation or a cohomology class, and returns an answer stated in the original terms.
-The theory treats such a detour as a layer above the problem and asks three things: what the returned answer licenses, how to build the layer a proof needs, and how to account for changing layers and for what a layer still cannot see.
+The theory treats such a detour as a layer above the problem and asks three things: what the returned answer licenses, how to build the layer a proof needs, and how to account for changing layers and for what a layer still cannot see. % L:adequacy-residual-capacity
 The answers are conditional and certified; they are not a universal explanation of why mathematics works.
 
 \subsection{What a detour licenses}
 \label{sec:detour}
 
-Let a lower problem have declared candidates and a test for each, and call it \emph{saturated} when no lower candidate passes.
-Let a promoted layer, read through an observation $q$, return an answer to it.
-A certificate of \emph{strict audited utility} consists of six proofs about the same data~\cite{Z20712760}: the lower problem is saturated; some pair of states that the lower view merges is separated by the promoted view; the hidden promoted structure has no declared lower representation; a selected expression built with it returns an audited lower answer; the answer resolves the problem; and the audit holds.
-Such a certificate licenses the returned lower answer and these facts, and never the hidden structure as a lower object.
-Usefulness is a further judgment, made by an instrument, a declared rule for accepting claims.
-If an instrument accepts usefulness, the six facts hold,\Lr{} but accepting all six facts does not oblige it to accept usefulness.\footnote{Acceptance is relative to the instrument's declared scope. For the canonical instrument, with all six facts listed in its scope, acceptance of usefulness is equivalent to the existence of a certificate.}
+Let a lower problem have declared candidates and a test for each, and call it \emph{saturated} when no lower candidate passes. % L:wmew-license
+Let a promoted layer, read through an observation $q$, return an answer to it. % L:wmew-license
+A certificate of \emph{strict audited utility} consists of six proofs about the same data~\cite{Z20712760}: the lower problem is saturated; some pair of states that the lower view merges is separated by the promoted view; the hidden promoted structure has no declared lower representation; a selected expression built with it returns an audited lower answer; the answer resolves the problem; and the audit holds. % L:wmew-license
+Such a certificate licenses the returned lower answer and these facts, and never the hidden structure as a lower object. % L:wmew-license
+Usefulness is a further judgment, made by an instrument, a declared rule for accepting claims. % L:wmew-permission
+If an instrument accepts usefulness, the six facts hold,\Lr{} but accepting all six facts does not oblige it to accept usefulness.\footnote{Acceptance is relative to the instrument's declared scope. For the canonical instrument, with all six facts listed in its scope, acceptance of usefulness is equivalent to the existence of a certificate.} % L:wmew-license L:wmew-permission
 
-For root problems, non-descent need not be assumed: saturation forces it.
-A root problem of arity $k$ and target $F$ asks for a lower map whose $k$-th power is $F$: every map $h$ on the lower set is a candidate, passing exactly when $h^k=F$, and every passing answer has lower part $F$.
-The half-step problem is the simplest case: on $\{-1,0,1\}$ no map squares to the reversal $F(y)=-y$, yet on the four phases $1,i,-1,-i$ the quarter-turn $z\mapsto iz$, read through the real part, returns reversal after two quarter-turns.
+For root problems, non-descent need not be assumed: saturation forces it. % L:wmew-root L:wmew-root-degree
+A root problem of arity $k$ and target $F$ asks for a lower map whose $k$-th power is $F$: every map $h$ on the lower set is a candidate, passing exactly when $h^k=F$, and every passing answer has lower part $F$. % L:wmew-root L:wmew-root-degree
+The half-step problem is the simplest case: on $\{-1,0,1\}$ no map squares to the reversal $F(y)=-y$, yet on the four phases $1,i,-1,-i$ the quarter-turn $z\mapsto iz$, read through the real part, returns reversal after two quarter-turns. % L:wmew-root L:wmew-root-degree
 
 \begin{theorem}[Saturation forces non-descent~\cite{Z20712760}]\label{st:S14}
-Let a lower problem be a root problem of arity $k$ and target $F$ on a set $Y$, let $q\colon X\to Y$ be surjective and let $G\colon X\to X$.
-Suppose that the promoted calculation is a formula built from $G$, the identity and composition, of degree $km$ with $k\ge1$ and $m\ge0$, that evaluates to $G^{km}$, and that it returns a passing answer, so that $q\circ G^{km}=F\circ q$.
-\Lf{} If the lower problem is saturated, then $G$ does not descend through $q$.
-The formula then has degree at least $1$, and at least $2$ when $k\ge2$.
+Let a lower problem be a root problem of arity $k$ and target $F$ on a set $Y$, let $q\colon X\to Y$ be surjective and let $G\colon X\to X$. % L:wmew-root L:wmew-root-degree
+Suppose that the promoted calculation is a formula built from $G$, the identity and composition, of degree $km$ with $k\ge1$ and $m\ge0$, that evaluates to $G^{km}$, and that it returns a passing answer, so that $q\circ G^{km}=F\circ q$. % L:wmew-root L:wmew-root-degree
+\Lf{} If the lower problem is saturated, then $G$ does not descend through $q$. % L:wmew-root L:wmew-root-degree
+The formula then has degree at least $1$, and at least $2$ when $k\ge2$. % L:wmew-root L:wmew-root-degree
 \end{theorem}
 
-\noindent The hypotheses are needed: neither the surjectivity of $q$ nor the divisibility of the degree by $k$ can be dropped, and a saturated problem without the root structure does not suffice.\Lf{}
-Being indispensable is different from failing to descend: in one declared audit of provenance, a hidden identity step is indispensable to acceptance even though it descends.\Lr{}\footnote{The answer is already available; the audit requires a hidden ancestor recording use of a named source.}
-Complex numbers, dual numbers, Galois roots and graph cohomology each admit exact certificates of this kind,\Lf{}\footnote{The Galois certificate uses a supplied, audited matching lower output.} and none of them shows that the detour is computationally indispensable: the trace and norm of $\sqrt2$, for instance, can also be read off the coefficients of $t^2-2$.
+\noindent The hypotheses are needed: neither the surjectivity of $q$ nor the divisibility of the degree by $k$ can be dropped, and a saturated problem without the root structure does not suffice.\Lf{} % L:wmew-root L:wmew-root-hypotheses
+Being indispensable is different from failing to descend: in one declared audit of provenance, a hidden identity step is indispensable to acceptance even though it descends.\Lr{}\footnote{The answer is already available; the audit requires a hidden ancestor recording use of a named source.} % L:wmew-essential
+Complex numbers, dual numbers, Galois roots and graph cohomology each admit exact certificates of this kind,\Lf{}\footnote{The Galois certificate uses a supplied, audited matching lower output.} and none of them shows that the detour is computationally indispensable: the trace and norm of $\sqrt2$, for instance, can also be read off the coefficients of $t^2-2$. % L:wmew-four-certificates
 
 \subsection{Building the layer a proof needs}
 \label{sec:leverage}
@@ -42,25 +42,25 @@ The method diagnoses why a statement cannot yet be proved, chooses one of six ki
 It does not find a layer or guarantee that one exists: the layer is the mathematician's invention, and each worked case records where invention was needed.
 
 \begin{theorem}[Ladder soundness~\cite{Z23097946}]\label{st:S15}
-\textbf{(i)}\Lf{} A certificate for a property $R$ on a set $S$ gives $R(x)$ for every $x$ in $S$.
+\textbf{(i)}\Lf{} A certificate for a property $R$ on a set $S$ gives $R(x)$ for every $x$ in $S$. % L:lev-soundness
 
-\textbf{(ii)}\Lf{} A finite ladder of obligations, a rooted tree in which each obligation is discharged from its children and every leaf is discharged, proves its root.
+\textbf{(ii)}\Lf{} A finite ladder of obligations, a rooted tree in which each obligation is discharged from its children and every leaf is discharged, proves its root. % L:lev-ladder
 \end{theorem}
 
-\noindent A cycle of local implications proves nothing, and nothing is claimed about whether a ladder still being built terminates.
-Soundness alone carries no leverage, since the trivial certificate supplies nothing; the leverage is in the layer.
-Certificates compose in sequence, through a proved bridge, and in parallel, on a product of ambients;\Lf{} limits and iterations are not compositions.
-Each step can declare what it depends on, and some dependencies, such as an unproved oracle for the target, are forbidden.
-Sound moves and audited derivations keep a record free of forbidden dependencies free of them,\Lf{}\footnote{For a sound move, its inputs and declared premises must themselves be free of forbidden dependencies; for composition in sequence, so must the labels of the bridge.} and so do both kinds of composition; but the records are declared, so the accounting certifies the bookkeeping it is given and cannot detect an undeclared oracle.
-A \emph{control pair} for a criterion, two states with the same coarse observation but different values of the criterion, is a split pair in the sense of Theorem~\ref{st:S3}, and it shows that the criterion cannot be computed from the coarse observation.\Lf{}
-Nor is leverage decided by simple tests: in exact countermodels, a criterion sufficient for the target, whose key quantity factors through the combined observation and target, still misses cases in which the target holds, and a split pair under that combined readout is neither necessary nor sufficient for a strict operational gain.
+\noindent A cycle of local implications proves nothing, and nothing is claimed about whether a ladder still being built terminates. % L:lev-ladder
+Soundness alone carries no leverage, since the trivial certificate supplies nothing; the leverage is in the layer. % L:lev-soundness
+Certificates compose in sequence, through a proved bridge, and in parallel, on a product of ambients;\Lf{} limits and iterations are not compositions. % L:lev-composition
+Each step can declare what it depends on, and some dependencies, such as an unproved oracle for the target, are forbidden. % L:lev-accounting L:lev-accounting-composition
+Sound moves and audited derivations keep a record free of forbidden dependencies free of them,\Lf{}\footnote{For a sound move, its inputs and declared premises must themselves be free of forbidden dependencies; for composition in sequence, so must the labels of the bridge.} and so do both kinds of composition; but the records are declared, so the accounting certifies the bookkeeping it is given and cannot detect an undeclared oracle. % L:lev-accounting L:lev-accounting-composition
+A \emph{control pair} for a criterion, two states with the same coarse observation but different values of the criterion, is a split pair in the sense of Theorem~\ref{st:S3}, and it shows that the criterion cannot be computed from the coarse observation.\Lf{} % L:lev-controls
+Nor is leverage decided by simple tests: in exact countermodels, a criterion sufficient for the target, whose key quantity factors through the combined observation and target, still misses cases in which the target holds, and a split pair under that combined readout is neither necessary nor sufficient for a strict operational gain. % L:lev-shortcuts
 
-A small case shows the method at work.
-Remove two opposite corners from an $8\times8$ board: can the remaining $62$ squares be tiled by dominoes, using the $108$ legal placements?
-The layer is signed rational weights on squares: a weight that sums to zero on every legal placement but not over the whole board is a nonzero obstruction to the rational linear relaxation of tiling, which Fredholm's alternative characterizes, and so it rules out a tiling.
-Exact Gaussian elimination over the rationals, given no colouring, returns a nonzero multiple of the chessboard colouring $(-1)^{r+c}$; normalized, it sums to zero on every placement and to $-2$ over the board, so no tiling exists.
-Every rational weight that sums to zero on all placements is a multiple of it, so within this linear class the colouring is the unique certificate up to scale.\Lf{}
-This is the classical colouring proof~\cite{golomb1954} of a puzzle posed by Black~\cite{black1946}, recovered here by computation rather than supplied.
+A small case shows the method at work. % L:lev-board
+Remove two opposite corners from an $8\times8$ board: can the remaining $62$ squares be tiled by dominoes, using the $108$ legal placements? % L:lev-board
+The layer is signed rational weights on squares: a weight that sums to zero on every legal placement but not over the whole board is a nonzero obstruction to the rational linear relaxation of tiling, which Fredholm's alternative characterizes, and so it rules out a tiling. % L:lev-board
+Exact Gaussian elimination over the rationals, given no colouring, returns a nonzero multiple of the chessboard colouring $(-1)^{r+c}$; normalized, it sums to zero on every placement and to $-2$ over the board, so no tiling exists. % L:lev-board
+Every rational weight that sums to zero on all placements is a multiple of it, so within this linear class the colouring is the unique certificate up to scale.\Lf{} % L:lev-board
+This is the classical colouring proof~\cite{golomb1954} of a puzzle posed by Black~\cite{black1946}, recovered here by computation rather than supplied. % L:lev-board
 Eight further replays of solved theorems, from Weil's theorem on curves to Perelman's proof of the Poincar\'e conjecture, mark where the method guided the construction and where invention was needed~\cite{Z23097946}; they are worked examples by an author who knows the answer, not evidence of discovery power.
 
 \subsection{Package change and residuals}
@@ -68,19 +68,21 @@ Eight further replays of solved theorems, from Weil's theorem on curves to Perel
 
 Two kinds of accounting follow a proof across layers: how much its state can change as it switches packages, and how much of a target its measurements still cannot see.
 
-Take packages to be idempotent maps and run any schedule of them from any start.
-Up to any horizon $n$, the number of changes of state is at most one more than the number of package switches,\Lf{} and the bound is attained at every horizon by alternating two computable, monotone, inflationary idempotent maps on the natural numbers from $0$, rounding up to an odd number first and then to an even one~\cite{Z19201834}.\Lf{}
-A single package therefore changes a state at most once.
+Take packages to be idempotent maps and run any schedule of them from any start. % L:incompleteness-switch-ledger L:incompleteness-switch-sharpness
+Up to any horizon $n$, the number of changes of state is at most one more than the number of package switches,\Lf{} % L:incompleteness-switch-ledger
+and the bound is attained at every horizon by alternating two computable, monotone, inflationary idempotent maps on the natural numbers from $0$, rounding up to an odd number first and then to an even one~\cite{Z19201834}.\Lf{} % L:incompleteness-switch-sharpness
+A single package therefore changes a state at most once. % L:incompleteness-switch-ledger L:incompleteness-switch-sharpness
 
-Measurement has its own currency.
-A probe takes a linear reading of its input, and an energy operator assigns each input a quadratic cost.
-For probe families $A$ and $B$ and an energy operator $C\succeq0$, write $K_{AB}=AC^{+}B^{*}$, with $C^{+}$ the Moore--Penrose pseudoinverse, and $K_F=K_{FF}$.
-The quadratic form of $K_F$ in a direction $y$ is the largest squared response $|y^{*}Fu|^{2}$ at energy $u^{*}Cu\le1$, and the largest response is attained~\cite{Z20713712}.\Lf{}\footnote{Probes are null-legal, vanishing on directions of zero energy, and the spaces are finite-dimensional over the reals or the complex numbers, with singular energies allowed.}
-For a target family $D$ and a native family $L$, the \emph{adequacy residual} $\Xi_C(D\mid L)=K_{DD}-K_{DL}K_{LL}^{+}K_{LD}$ is a generalized Schur complement~\cite{carlson1974}.
-Its quadratic form in a target direction is the largest squared response over inputs $u$ with $Lu=0$ and $u^*Cu\le1$, and the maximum is attained: the part of the target the native family does not see.\Lf{}
-It vanishes exactly when the target factors linearly through the native family.\Lf{}
-Adding measurements leaves it unchanged exactly when they are uncoupled from the unexplained part of the target, that is, when their cross-currency with the target vanishes once the native readings are removed.\Lf{}
-When the added measurements are bounded above by $M$ and, on the unexplained target directions, below by $c>0$, the residual contracts by at least the fraction $(c/M)^2$,\Lf{}\footnote{In energy-normalized coordinates, let $T$ and $V$ be the target and added probes after projection onto the kernel of the native family. The hypotheses are $\|V\|\le M$ on the whole input space and $c\|x\|\le\|Vx\|$ for $x$ in the range of $T^{*}$, with $0<c\le M$; capture refers to the same subspace, and the contraction is of the whole residual in the Loewner order.} and a positive fractional contraction of the whole residual exists exactly when no nonzero unexplained target direction is invisible to them.\Lf{}
+Measurement has its own currency. % L:adequacy-measurement-capacity L:adequacy-residual
+A probe takes a linear reading of its input, and an energy operator assigns each input a quadratic cost. % L:adequacy-measurement-capacity L:adequacy-residual
+For probe families $A$ and $B$ and an energy operator $C\succeq0$, write $K_{AB}=AC^{+}B^{*}$, with $C^{+}$ the Moore--Penrose pseudoinverse, and $K_F=K_{FF}$. % L:adequacy-measurement-capacity L:adequacy-residual
+The quadratic form of $K_F$ in a direction $y$ is the largest squared response $|y^{*}Fu|^{2}$ at energy $u^{*}Cu\le1$, and the largest response is attained~\cite{Z20713712}.\Lf{}\footnote{Probes are null-legal, vanishing on directions of zero energy, and the spaces are finite-dimensional over the reals or the complex numbers, with singular energies allowed.} % L:adequacy-measurement-capacity L:adequacy-residual
+For a target family $D$ and a native family $L$, the \emph{adequacy residual} $\Xi_C(D\mid L)=K_{DD}-K_{DL}K_{LL}^{+}K_{LD}$ is a generalized Schur complement~\cite{carlson1974}. % L:adequacy-residual-capacity
+Its quadratic form in a target direction is the largest squared response over inputs $u$ with $Lu=0$ and $u^*Cu\le1$, and the maximum is attained: the part of the target the native family does not see.\Lf{} % L:adequacy-residual-capacity
+It vanishes exactly when the target factors linearly through the native family.\Lf{} % L:adequacy-residual
+Adding measurements leaves it unchanged exactly when they are uncoupled from the unexplained part of the target, that is, when their cross-currency with the target vanishes once the native readings are removed.\Lf{} % L:adequacy-residual
+When the added measurements are bounded above by $M$ and, on the unexplained target directions, below by $c>0$, the residual contracts by at least the fraction $(c/M)^2$,\Lf{}\footnote{In energy-normalized coordinates, let $T$ and $V$ be the target and added probes after projection onto the kernel of the native family. The hypotheses are $\|V\|\le M$ on the whole input space and $c\|x\|\le\|Vx\|$ for $x$ in the range of $T^{*}$, with $0<c\le M$; capture refers to the same subspace, and the contraction is of the whole residual in the Loewner order.} % L:adequacy-residual
+and a positive fractional contraction of the whole residual exists exactly when no nonzero unexplained target direction is invisible to them.\Lf{} % L:adequacy-residual
 The basic Schur-complement identities are classical; the calculus adds explicit conditions and rates for the measurement problem.
 
-From a fixed finite real dictionary of $m$ candidate measurements, with a common upper bound on their norms and a collective lower frame bound on the directions the initial native family cannot see, greedy selection of the measurement that removes the most trace shrinks the trace of the residual geometrically and makes it vanish within $\min(m,\dim\ker L_0)$ steps;\Lf{} the selection is an exact choice of a maximizing index, not a certified numerical algorithm.
+From a fixed finite real dictionary of $m$ candidate measurements, with a common upper bound on their norms and a collective lower frame bound on the directions the initial native family cannot see, greedy selection of the measurement that removes the most trace shrinks the trace of the residual geometrically and makes it vanish within $\min(m,\dim\ker L_0)$ steps;\Lf{} the selection is an exact choice of a maximizing index, not a certified numerical algorithm. % L:needle-dictionary-repair

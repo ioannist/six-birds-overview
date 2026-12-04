@@ -1,0 +1,3053 @@
+{
+  "schema": 1,
+  "units": [
+    {
+      "id": "chair-contact",
+      "title": "Monotile: contact atlas and seeds",
+      "claims": {
+        "chair-atlas": [
+          "Abstract",
+          "Box 2",
+          "§1.1",
+          "§10.1"
+        ],
+        "chair-symmetry-seeds": [
+          "§10.2"
+        ]
+      },
+      "projects": {
+        "z22734467-2d0dbc51": [
+          "R44.atlas_44",
+          "R44.parent_atlas_eq_fine",
+          "R44.seed_language_closure"
+        ]
+      },
+      "closure_modules": 5,
+      "cold_seconds": 547.13,
+      "peak_disk_bytes": 8776876032,
+      "measurement": {
+        "machine": {
+          "cpu": "AMD Ryzen Threadripper PRO 3995WX 64-Cores",
+          "available_cpus": 128,
+          "os": "Linux",
+          "kernel": "6.8.0-151-generic",
+          "architecture": "x86_64"
+        },
+        "threads": 8,
+        "commit": "65991111848673762082e772fa8a3cb59f4c4bea",
+        "completed_utc": "2026-12-04T06:40:04.858105+00:00",
+        "sample_interval_seconds": 30,
+        "clone_seconds": 17.95,
+        "receipt_id": "20261204T063113.085451Z"
+      }
+    },
+    {
+      "id": "chair-assembly",
+      "title": "Monotile: assembly and symmetry",
+      "claims": {
+        "chair-assembly": [
+          "Box 1",
+          "§1.1",
+          "§10.2"
+        ],
+        "chair-hierarchy": [
+          "§10.2"
+        ],
+        "chair-homochiral": [
+          "§10.2"
+        ]
+      },
+      "projects": {
+        "z22734467-2d0dbc51": [
+          "R44.carrierHierarchy_geometric",
+          "R44.geometric_hierarchy_unique",
+          "R44.r44_einstein",
+          "R44.tiling_homochiral"
+        ]
+      },
+      "closure_modules": 77,
+      "cold_seconds": 1856.67,
+      "peak_disk_bytes": 9541177344,
+      "measurement": {
+        "machine": {
+          "cpu": "AMD Ryzen Threadripper PRO 3995WX 64-Cores",
+          "available_cpus": 128,
+          "os": "Linux",
+          "kernel": "6.8.0-151-generic",
+          "architecture": "x86_64"
+        },
+        "threads": 8,
+        "commit": "65991111848673762082e772fa8a3cb59f4c4bea",
+        "completed_utc": "2026-12-04T07:11:34.004311+00:00",
+        "sample_interval_seconds": 30,
+        "clone_seconds": 19.0,
+        "receipt_id": "20261204T064048.961198Z"
+      }
+    },
+    {
+      "id": "born-core",
+      "title": "Born: carrier and trace representation",
+      "claims": {
+        "born-carrier": [
+          "§10.2"
+        ],
+        "born-trace": [
+          "Abstract",
+          "§10.2"
+        ]
+      },
+      "projects": {
+        "z23261472-d1690c4b": [
+          "BornCalculus.General.carrier_and_trace",
+          "BornCalculus.General.encoding_normalized_projection",
+          "BornCalculus.full_interval_trace_unique"
+        ]
+      },
+      "closure_modules": 26,
+      "cold_seconds": 333.39,
+      "peak_disk_bytes": 8573296640,
+      "measurement": {
+        "machine": {
+          "cpu": "AMD Ryzen Threadripper PRO 3995WX 64-Cores",
+          "available_cpus": 128,
+          "os": "Linux",
+          "kernel": "6.8.0-151-generic",
+          "architecture": "x86_64"
+        },
+        "threads": 8,
+        "commit": "65991111848673762082e772fa8a3cb59f4c4bea",
+        "completed_utc": "2026-12-04T07:17:43.612303+00:00",
+        "sample_interval_seconds": 30,
+        "clone_seconds": 28.16,
+        "receipt_id": "20261204T071226.337628Z"
+      }
+    },
+    {
+      "id": "born-census",
+      "title": "Born: finite census",
+      "claims": {
+        "born-census-maximum": [
+          "§10.2"
+        ],
+        "born-census-probability": [
+          "§10.2"
+        ],
+        "born-census-state": [
+          "§10.2"
+        ]
+      },
+      "projects": {
+        "z23261472-d1690c4b": [
+          "BornCalculus.Census.census_initial_densities_ne",
+          "BornCalculus.Census.census_initial_no_factor",
+          "BornCalculus.Census.census_initial_readouts_ne",
+          "BornCalculus.Census.census_initial_records_equal",
+          "BornCalculus.Census.census_maximizes",
+          "BornCalculus.Census.census_maximum_lower",
+          "BornCalculus.Census.census_robust_witness"
+        ]
+      },
+      "closure_modules": 286,
+      "cold_seconds": 2086.54,
+      "peak_disk_bytes": 11164561408,
+      "measurement": {
+        "machine": {
+          "cpu": "AMD Ryzen Threadripper PRO 3995WX 64-Cores",
+          "available_cpus": 128,
+          "os": "Linux",
+          "kernel": "6.8.0-151-generic",
+          "architecture": "x86_64"
+        },
+        "threads": 8,
+        "commit": "65991111848673762082e772fa8a3cb59f4c4bea",
+        "completed_utc": "2026-12-04T07:52:56.146859+00:00",
+        "sample_interval_seconds": 30,
+        "clone_seconds": 18.55,
+        "receipt_id": "20261204T071825.284699Z"
+      }
+    },
+    {
+      "id": "z20712822-8055f6f5",
+      "title": "To Set a Stone with Six Birds: The Free and Purchased Parts of ZFC",
+      "claims": {
+        "zfc-adjoining-predicates": [
+          "Supplement, verification index"
+        ],
+        "zfc-choice-finite": [
+          "Ledger only"
+        ],
+        "zfc-forcing-finite": [
+          "Supplement, verification index"
+        ],
+        "zfc-genericity-controls": [
+          "Supplement, verification index"
+        ],
+        "zfc-hf-closure": [
+          "Abstract",
+          "§10.3"
+        ],
+        "zfc-idempotence": [
+          "Abstract",
+          "§10.3"
+        ],
+        "zfc-quotient": [
+          "Abstract",
+          "§10.3"
+        ],
+        "zfc-recognition": [
+          "Supplement, verification index"
+        ]
+      },
+      "projects": {
+        "z20712822-8055f6f5": [
+          "SetStone.CohenBoundary.adjoining_strict_iff_novel",
+          "SetStone.CohenBoundary.duplicate_misses_dense",
+          "SetStone.CohenBoundary.infinite_block_splitting_dense",
+          "SetStone.CohenBoundary.pairMismatch_dense",
+          "SetStone.CohenRecognition.generic_iff_meets_complete_family",
+          "SetStone.CohenRecognition.generic_implies_novel",
+          "SetStone.CohenRecognition.meets_iff_avoids_obstruction",
+          "SetStone.FiniteCohen.disagreement_not_dense",
+          "SetStone.FiniteCohen.meet_D_iff_neq",
+          "SetStone.FiniteCohen.meet_E_iff_splits",
+          "SetStone.HFClosure.closed_contains_all",
+          "SetStone.HFClosure.not_inductiveHF",
+          "SetStone.HFSets.ext",
+          "SetStone.HFSets.mem_rank_lt",
+          "SetStone.HFSets.mem_separate",
+          "SetStone.HFSets.no_inductive_set",
+          "SetStone.LiftChoice.finite_section_exists",
+          "SetStone.LiftChoice.section_iff_prototype",
+          "SetStone.Packaging.fix_iff_image",
+          "SetStone.Packaging.i_r_eq_e",
+          "SetStone.Packaging.r_i_id"
+        ]
+      },
+      "closure_modules": 7,
+      "cold_seconds": 46.72,
+      "peak_disk_bytes": 490840064,
+      "measurement": {
+        "machine": {
+          "cpu": "AMD Ryzen Threadripper PRO 3995WX 64-Cores",
+          "available_cpus": 128,
+          "os": "Linux",
+          "kernel": "6.8.0-151-generic",
+          "architecture": "x86_64"
+        },
+        "threads": 8,
+        "commit": "65991111848673762082e772fa8a3cb59f4c4bea",
+        "completed_utc": "2026-12-04T07:54:02.466563+00:00",
+        "sample_interval_seconds": 30,
+        "clone_seconds": 19.1,
+        "receipt_id": "20261204T075337.716360Z"
+      }
+    },
+    {
+      "id": "z22335922-572d6018",
+      "title": "Holonomy with Memory in Six Birds Theory: Predictive Quotients, Witnesses, and Fixed-Support Route Transport",
+      "claims": {
+        "holonomy-loop-action": [
+          "§6.6"
+        ],
+        "holonomy-loop-witness": [
+          "§6.6"
+        ],
+        "holonomy-predictive-transport": [
+          "§6.6"
+        ],
+        "holonomy-transport": [
+          "§6.6"
+        ],
+        "holonomy-witness": [
+          "§3.4"
+        ]
+      },
+      "projects": {
+        "z22335922-572d6018": [
+          "HolonomyMemory.currentCompatible_iff_transport_exists",
+          "HolonomyMemory.futurePredictiveEquiv_push",
+          "HolonomyMemory.loopAsymmetry_exhibits_movedPredictive_fixedCurrent",
+          "HolonomyMemory.loopAsymmetry_implies_predictiveWitness",
+          "HolonomyMemory.loopAsymmetry_implies_strictRefinement",
+          "HolonomyMemory.predictiveToCurrent_commutes_with_loopAction",
+          "HolonomyMemory.predictiveToCurrent_commutes_with_transport",
+          "HolonomyMemory.predictiveTransport_compose",
+          "HolonomyMemory.predictiveTransport_id",
+          "HolonomyMemory.strictRefinement_iff_nonempty_predictiveWitness"
+        ]
+      },
+      "closure_modules": 7,
+      "cold_seconds": 53.44,
+      "peak_disk_bytes": 489508864,
+      "measurement": {
+        "machine": {
+          "cpu": "AMD Ryzen Threadripper PRO 3995WX 64-Cores",
+          "available_cpus": 128,
+          "os": "Linux",
+          "kernel": "6.8.0-151-generic",
+          "architecture": "x86_64"
+        },
+        "threads": 8,
+        "commit": "65991111848673762082e772fa8a3cb59f4c4bea",
+        "completed_utc": "2026-12-04T07:55:13.481156+00:00",
+        "sample_interval_seconds": 30,
+        "clone_seconds": 17.04,
+        "receipt_id": "20261204T075442.111568Z"
+      }
+    },
+    {
+      "id": "z19672277-d066b532",
+      "title": "Six Birds Foundations II: Admissibility, Meta-Theory, and the Exact-Six Program",
+      "claims": {
+        "fii-exact-six": [
+          "Abstract",
+          "§1",
+          "§12.1",
+          "§2.3"
+        ],
+        "fii-lens": [
+          "Supplement, verification index"
+        ],
+        "fii-lower-bounds": [
+          "Supplement, verification index"
+        ],
+        "fii-p1": [
+          "Supplement, verification index"
+        ],
+        "fii-p5": [
+          "Supplement, verification index"
+        ],
+        "fii-p6": [
+          "Supplement, verification index"
+        ],
+        "fii-running-statuses": [
+          "Supplement, verification index"
+        ],
+        "fii-split": [
+          "Supplement, verification index"
+        ],
+        "fii-trace-check": [
+          "Supplement, verification index"
+        ],
+        "fii-trace-replay": [
+          "Supplement, verification index"
+        ]
+      },
+      "projects": {
+        "z19672277-d066b532": [
+          "SixBirds.Examples.example_check",
+          "SixBirds.Examples.example_partition_equivalence",
+          "SixBirds.Examples.example_replay",
+          "SixBirds.Examples.example_split",
+          "SixBirds.Examples.p1Projection",
+          "SixBirds.Examples.p5Projection",
+          "SixBirds.Examples.p6Projection",
+          "SixBirds.Examples.running_statuses",
+          "SixBirds.p1_witness",
+          "SixBirds.p2_witness",
+          "SixBirds.p3_witness",
+          "SixBirds.p4_witness",
+          "SixBirds.p5_witness",
+          "SixBirds.p6_witness",
+          "SixBirds.scoped_exact_six"
+        ]
+      },
+      "closure_modules": 10,
+      "cold_seconds": 52.53,
+      "peak_disk_bytes": 494497792,
+      "measurement": {
+        "machine": {
+          "cpu": "AMD Ryzen Threadripper PRO 3995WX 64-Cores",
+          "available_cpus": 128,
+          "os": "Linux",
+          "kernel": "6.8.0-151-generic",
+          "architecture": "x86_64"
+        },
+        "threads": 8,
+        "commit": "65991111848673762082e772fa8a3cb59f4c4bea",
+        "completed_utc": "2026-12-04T07:56:23.924690+00:00",
+        "sample_interval_seconds": 30,
+        "clone_seconds": 17.4,
+        "receipt_id": "20261204T075553.159003Z"
+      }
+    },
+    {
+      "id": "z19672277-1c282b2c",
+      "title": "Six Birds Foundations II: Admissibility, Meta-Theory, and the Exact-Six Program",
+      "claims": {
+        "fii-five-families": [
+          "Abstract",
+          "§1"
+        ],
+        "fii-six-edits": [
+          "Abstract",
+          "§1",
+          "§4.3"
+        ],
+        "fii-two-bases": [
+          "Supplement, verification index"
+        ]
+      },
+      "projects": {
+        "z19672277-1c282b2c": [
+          "MovingProjection.Example.every_basis_two_grades",
+          "MovingProjection.Example.minimum_complete_catalogue",
+          "MovingProjection.Example.single_edit_requires_all_six",
+          "MovingProjection.Example.six_indispensable_on_one_source"
+        ]
+      },
+      "closure_modules": 43,
+      "cold_seconds": 280.89,
+      "peak_disk_bytes": 8467099648,
+      "measurement": {
+        "machine": {
+          "cpu": "AMD Ryzen Threadripper PRO 3995WX 64-Cores",
+          "available_cpus": 128,
+          "os": "Linux",
+          "kernel": "6.8.0-151-generic",
+          "architecture": "x86_64"
+        },
+        "threads": 8,
+        "commit": "65991111848673762082e772fa8a3cb59f4c4bea",
+        "completed_utc": "2026-12-04T08:01:28.505745+00:00",
+        "sample_interval_seconds": 30,
+        "clone_seconds": 17.35,
+        "receipt_id": "20261204T075703.763021Z"
+      }
+    },
+    {
+      "id": "z19187776-cdf5e225",
+      "title": "Six Birds: No-Go Theorems for Audited Emergence",
+      "claims": {
+        "ng-affinity": [
+          "Table 2",
+          "§5.3"
+        ],
+        "ng-bounded-interface": [
+          "Table 2",
+          "§5.2",
+          "§5.2 (S8)"
+        ],
+        "ng-contraction": [
+          "Table 2",
+          "§5.1",
+          "§5.1 (S7)"
+        ],
+        "ng-deficit": [
+          "Table 2",
+          "§5.5"
+        ],
+        "ng-dpi": [
+          "Abstract",
+          "Table 2",
+          "§1",
+          "§2.3",
+          "§2.4",
+          "§5.3",
+          "§5.3 (S9)"
+        ],
+        "ng-forest": [
+          "Table 2",
+          "§5.3"
+        ],
+        "ng-idempotence": [
+          "Table 2",
+          "§3.2 (S2)"
+        ],
+        "ng-protocol": [
+          "Table 2",
+          "§5.3",
+          "§5.4"
+        ]
+      },
+      "projects": {
+        "z19187776-cdf5e225": [
+          "SixBirdsNoGo.FiniteImage.definable_cardinality",
+          "SixBirdsNoGo.FiniteImage.no_infinite_distinct_sequence",
+          "SixBirdsNoGo.RealGraph.exact_closedWalk_zero",
+          "SixBirdsNoGo.RealGraph.forest_exact",
+          "SixBirdsNoGo.RealProbability.KL_pushforward_le",
+          "SixBirdsNoGo.RealProbability.closureTheorem",
+          "SixBirdsNoGo.RealProbability.closure_variational_minimum",
+          "SixBirdsNoGo.RealProbability.conditionalInfo_eq_bestObjective",
+          "SixBirdsNoGo.RealProbability.conditionalInfo_positive_of_distinct_fiber_rows",
+          "SixBirdsNoGo.RealProbability.contractive_separation",
+          "SixBirdsNoGo.RealProbability.contractive_stationary_unique",
+          "SixBirdsNoGo.RealProbability.detailedBalance_pathLaw_reversible",
+          "SixBirdsNoGo.RealProbability.dobrushin_contraction",
+          "SixBirdsNoGo.RealProbability.finiteObjective_eq_zero_iff",
+          "SixBirdsNoGo.RealProbability.markovArrowDPI",
+          "SixBirdsNoGo.RealProbability.protocolTrap",
+          "SixBirdsNoGo.iterate_stabilizes_ext"
+        ]
+      },
+      "closure_modules": 12,
+      "cold_seconds": 180.31,
+      "peak_disk_bytes": 8386076672,
+      "measurement": {
+        "machine": {
+          "cpu": "AMD Ryzen Threadripper PRO 3995WX 64-Cores",
+          "available_cpus": 128,
+          "os": "Linux",
+          "kernel": "6.8.0-151-generic",
+          "architecture": "x86_64"
+        },
+        "threads": 8,
+        "commit": "65991111848673762082e772fa8a3cb59f4c4bea",
+        "completed_utc": "2026-12-04T08:04:53.590557+00:00",
+        "sample_interval_seconds": 30,
+        "clone_seconds": 17.1,
+        "receipt_id": "20261204T080207.778903Z"
+      }
+    },
+    {
+      "id": "z18906901-2bf8c1a5",
+      "title": "Six Birds Protocol Trap: Holonomy Without Entropy Production",
+      "claims": {
+        "protocol-biased-clock": [
+          "Supplement, verification index"
+        ],
+        "protocol-canonical-reversibility": [
+          "§5.4"
+        ],
+        "protocol-noncommuting": [
+          "§5",
+          "§5.4"
+        ],
+        "protocol-noncommuting-epr": [
+          "§5.4"
+        ],
+        "protocol-path-rate": [
+          "§5.3"
+        ],
+        "protocol-path-rate-consequences": [
+          "§5.3"
+        ],
+        "protocol-random-scan": [
+          "§5",
+          "§5.4"
+        ],
+        "protocol-strobe-support": [
+          "§5.4"
+        ]
+      },
+      "projects": {
+        "z18906901-2bf8c1a5": [
+          "SixBirds.canonical_commutator_bound",
+          "SixBirds.canonical_commutator_entry",
+          "SixBirds.canonical_driven_path_rate",
+          "SixBirds.canonical_noncommuting",
+          "SixBirds.canonical_strobe_path_rate",
+          "SixBirds.detailedBalance_canonicalK0",
+          "SixBirds.detailedBalance_canonicalK1",
+          "SixBirds.extendedEPR_lifted_clock_only",
+          "SixBirds.extendedPathKL_eq_mul_extendedEPR",
+          "SixBirds.extendedPathKL_eq_ofReal",
+          "SixBirds.extendedPathKL_eq_top_of_nonreciprocal",
+          "SixBirds.extended_clock_path_audit",
+          "SixBirds.finiteEPR_biasedClock",
+          "SixBirds.finiteEPR_canonical_strobe_formula",
+          "SixBirds.finiteEPR_canonical_strobe_gt_one_twentieth",
+          "SixBirds.finitePathKL_zero_iff_detailedBalance",
+          "SixBirds.observed_path_null_audit",
+          "SixBirds.protocol_trap",
+          "SixBirds.protocol_trap_entropy",
+          "SixBirds.reciprocalSupport_canonical_strobe",
+          "SixBirds.reciprocalSupport_of_detailedBalance",
+          "SixBirds.stationary_canonical_strobe",
+          "SixBirds.stationary_reversalKL_rate"
+        ]
+      },
+      "closure_modules": 11,
+      "cold_seconds": 264.6,
+      "peak_disk_bytes": 8400236544,
+      "measurement": {
+        "machine": {
+          "cpu": "AMD Ryzen Threadripper PRO 3995WX 64-Cores",
+          "available_cpus": 128,
+          "os": "Linux",
+          "kernel": "6.8.0-151-generic",
+          "architecture": "x86_64"
+        },
+        "threads": 8,
+        "commit": "65991111848673762082e772fa8a3cb59f4c4bea",
+        "completed_utc": "2026-12-04T08:09:42.469172+00:00",
+        "sample_interval_seconds": 30,
+        "clone_seconds": 17.85,
+        "receipt_id": "20261204T080533.809572Z"
+      }
+    },
+    {
+      "id": "z20124594-438aaaf6",
+      "title": "Six Birds Foundations III: A Finite Audited Interaction Calculus for SBT",
+      "claims": {
+        "fiii-downward-converse": [
+          "§6.1"
+        ],
+        "fiii-drive": [
+          "§5.3",
+          "§5.3 (S9)"
+        ],
+        "fiii-no-total-algebra": [
+          "§2.4"
+        ],
+        "fiii-noncommuting-completions": [
+          "§6.1"
+        ],
+        "fiii-rotating-audit": [
+          "§6.1"
+        ],
+        "fiii-saturation": [
+          "§3.2 (S2)"
+        ],
+        "fiii-strict-extension": [
+          "§2.4",
+          "§3.3",
+          "§5.2",
+          "§5.2 (S8)"
+        ]
+      },
+      "projects": {
+        "z20124594-438aaaf6": [
+          "SixBirdsIII.cm4_same_pair_classifier_countermodel",
+          "SixBirdsIII.factorization_defect_equivalence",
+          "SixBirdsIII.finite_graph_nonzero_affinity_equivalence",
+          "SixBirdsIII.finite_rotating_audit",
+          "SixBirdsIII.finite_rotating_audit_of_higher_level",
+          "SixBirdsIII.idempotent_saturation",
+          "SixBirdsIII.no_higher_level_for_top_stack",
+          "SixBirdsIII.no_level_above_structural",
+          "SixBirdsIII.no_total_algebra",
+          "SixBirdsIII.noncommuting_completions",
+          "SixBirdsIII.strict_extension_nonfactorization",
+          "SixBirdsIII.structural_downward_influence_not_top_down_channel"
+        ]
+      },
+      "closure_modules": 14,
+      "cold_seconds": 48.88,
+      "peak_disk_bytes": 494927872,
+      "measurement": {
+        "machine": {
+          "cpu": "AMD Ryzen Threadripper PRO 3995WX 64-Cores",
+          "available_cpus": 128,
+          "os": "Linux",
+          "kernel": "6.8.0-151-generic",
+          "architecture": "x86_64"
+        },
+        "threads": 8,
+        "commit": "65991111848673762082e772fa8a3cb59f4c4bea",
+        "completed_utc": "2026-12-04T08:10:49.177463+00:00",
+        "sample_interval_seconds": 30,
+        "clone_seconds": 17.35,
+        "receipt_id": "20261204T081022.790758Z"
+      }
+    },
+    {
+      "id": "z24494013-efc5f7c8",
+      "title": "One Word Against Two: The Complexity of Revising Markov Laws Under Held Tests",
+      "claims": {
+        "one-word-fixed-profile": [
+          "Ledger only"
+        ],
+        "one-word-signed-core": [
+          "Supplement, verification index"
+        ]
+      },
+      "projects": {
+        "z24494013-efc5f7c8": [
+          "MovingProjection.CoreCertificate.nativeCheck_complete",
+          "MovingProjection.CoreCertificate.nativeCheck_sound",
+          "MovingProjection.NativeExperiments.exact_six_iff",
+          "MovingProjection.Protocol.Chain.profile_le",
+          "MovingProjection.Protocol.factorable_iff",
+          "MovingProjection.finePhysical_iff_signedCore"
+        ]
+      },
+      "closure_modules": 26,
+      "cold_seconds": 281.11,
+      "peak_disk_bytes": 8418508800,
+      "measurement": {
+        "machine": {
+          "cpu": "AMD Ryzen Threadripper PRO 3995WX 64-Cores",
+          "available_cpus": 128,
+          "os": "Linux",
+          "kernel": "6.8.0-151-generic",
+          "architecture": "x86_64"
+        },
+        "threads": 8,
+        "commit": "65991111848673762082e772fa8a3cb59f4c4bea",
+        "completed_utc": "2026-12-04T08:15:55.034281+00:00",
+        "sample_interval_seconds": 30,
+        "clone_seconds": 18.8,
+        "receipt_id": "20261204T081131.164323Z"
+      }
+    },
+    {
+      "id": "z18439736-b706ffb6",
+      "title": "To Throw a Stone with Six Birds: On Agents and Agenthood",
+      "claims": {
+        "throw-viability": [
+          "Ledger only"
+        ]
+      },
+      "projects": {
+        "z18439736-b706ffb6": [
+          "Agency.viability_iteration_greatest_bounded"
+        ]
+      },
+      "closure_modules": 1,
+      "cold_seconds": 168.77,
+      "peak_disk_bytes": 8311681024,
+      "measurement": {
+        "machine": {
+          "cpu": "AMD Ryzen Threadripper PRO 3995WX 64-Cores",
+          "available_cpus": 128,
+          "os": "Linux",
+          "kernel": "6.8.0-151-generic",
+          "architecture": "x86_64"
+        },
+        "threads": 8,
+        "commit": "65991111848673762082e772fa8a3cb59f4c4bea",
+        "completed_utc": "2026-12-04T08:19:08.697131+00:00",
+        "sample_interval_seconds": 30,
+        "clone_seconds": 18.45,
+        "receipt_id": "20261204T081641.125740Z"
+      }
+    },
+    {
+      "id": "z19061344-11a384d9",
+      "title": "To Flatten a Stone with Six Birds: Critical Pairs, Holonomy, and Confluence in Rewriting Systems",
+      "claims": {
+        "flatten-confluence-why": [
+          "Table 5"
+        ],
+        "flatten-flatness": [
+          "Ledger only"
+        ],
+        "flatten-normal-forms": [
+          "Table 5"
+        ]
+      },
+      "projects": {
+        "z19061344-11a384d9": [
+          "ConfluenceFlat.FiniteARS.confluent_iff_elementaryFlat_of_terminating",
+          "ConfluenceFlat.FiniteARS.confluent_iff_uniqueNormalForms_of_normalizing",
+          "ConfluenceFlat.FiniteARS.confluent_of_terminating_localConfluent",
+          "ConfluenceFlat.FiniteARS.elementaryFlat_of_localConfluent",
+          "ConfluenceFlat.FiniteARS.existsUniqueNormalFormFrom_of_terminating_elementaryFlat",
+          "ConfluenceFlat.FiniteARS.localConfluent_of_elementaryFlat"
+        ]
+      },
+      "closure_modules": 3,
+      "cold_seconds": 47.47,
+      "peak_disk_bytes": 489230336,
+      "measurement": {
+        "machine": {
+          "cpu": "AMD Ryzen Threadripper PRO 3995WX 64-Cores",
+          "available_cpus": 128,
+          "os": "Linux",
+          "kernel": "6.8.0-151-generic",
+          "architecture": "x86_64"
+        },
+        "threads": 8,
+        "commit": "65991111848673762082e772fa8a3cb59f4c4bea",
+        "completed_utc": "2026-12-04T08:20:14.249345+00:00",
+        "sample_interval_seconds": 30,
+        "clone_seconds": 17.6,
+        "receipt_id": "20261204T081948.690948Z"
+      }
+    },
+    {
+      "id": "cosmo-light",
+      "title": "Cosmological Constant: finite bounds and models",
+      "claims": {
+        "cosmo-adequacy": [
+          "Table 5"
+        ],
+        "cosmo-allocation-shift": [
+          "Table 5"
+        ],
+        "cosmo-fixed-support-prior": [
+          "Ledger only"
+        ],
+        "cosmo-gauge": [
+          "Ledger only"
+        ],
+        "cosmo-mediator": [
+          "Ledger only"
+        ],
+        "cosmo-no-pinch": [
+          "Ledger only"
+        ],
+        "cosmo-price": [
+          "Table 5"
+        ],
+        "cosmo-smooth-prior": [
+          "Ledger only"
+        ],
+        "cosmo-window": [
+          "Ledger only"
+        ]
+      },
+      "projects": {
+        "z20713254-1de47970": [
+          "SbtCosmo.Adequacy.Support.optimal_residual_identity",
+          "SbtCosmo.Adequacy.Support.optimal_residual_loewner",
+          "SbtCosmo.Adequacy.Support.residual_zero_iff_factor",
+          "SbtCosmo.Adequacy.Support.residual_zero_iff_kernel",
+          "SbtCosmo.Derivation.AccessFork.joint_mediator_iff_full_state",
+          "SbtCosmo.Derivation.AccessFork.joint_mediator_iff_injective",
+          "SbtCosmo.Derivation.AccessFork.mediator_range_card",
+          "SbtCosmo.Derivation.AllocationPrice.active_offset_kkt",
+          "SbtCosmo.Derivation.AllocationPrice.kkt_unique_optimizer",
+          "SbtCosmo.Derivation.ConvexClosurePrice.positive_price_certificate",
+          "SbtCosmo.Derivation.ConvexClosurePrice.strict_sensitivity_forces_activity",
+          "SbtCosmo.Derivation.GaugeClosure.absolute_price_not_descend",
+          "SbtCosmo.Derivation.GaugeClosure.annihilating_projection_shift",
+          "SbtCosmo.Derivation.GaugeClosure.full_projected_histories",
+          "SbtCosmo.Derivation.GaugeClosure.no_equivariant_absolute_selector",
+          "SbtCosmo.Derivation.GaugeClosure.realized_admitted_prices_not_descend",
+          "SbtCosmo.Derivation.GaugeClosure.record_eq_iff_shift",
+          "SbtCosmo.Derivation.MatrixClosurePrice.affine_residual_loewner_convex",
+          "SbtCosmo.Derivation.PriorObstruction.base_prior_cannot_collapse",
+          "SbtCosmo.Derivation.PriorObstruction.weighted_ratio_bound",
+          "SbtCosmo.Derivation.SchurDifferential.fderiv_residual",
+          "SbtCosmo.Derivation.WindowEndpointRatio.upper_tight_bounds",
+          "SbtCosmo.Derivation.WindowSignedRecord.full_window_ratios",
+          "SbtCosmo.Derivation.WindowSignedRecord.gate_iff_window",
+          "SbtCosmo.Derivation.WindowSignedRecord.ratios_arbitrarily_small",
+          "SbtCosmo.Derivation.WindowSmoothPrior.actual_all_windows_smooth_small_ratio"
+        ]
+      },
+      "closure_modules": 78,
+      "cold_seconds": 692.15,
+      "peak_disk_bytes": 8705609728,
+      "measurement": {
+        "machine": {
+          "cpu": "AMD Ryzen Threadripper PRO 3995WX 64-Cores",
+          "available_cpus": 128,
+          "os": "Linux",
+          "kernel": "6.8.0-151-generic",
+          "architecture": "x86_64"
+        },
+        "threads": 8,
+        "commit": "65991111848673762082e772fa8a3cb59f4c4bea",
+        "completed_utc": "2026-12-04T08:32:09.724428+00:00",
+        "sample_interval_seconds": 30,
+        "clone_seconds": 16.9,
+        "receipt_id": "20261204T082053.543140Z"
+      }
+    },
+    {
+      "id": "cosmo-ground",
+      "title": "Cosmological Constant: finite and limiting readout obstructions",
+      "claims": {
+        "cosmo-readout": [
+          "Ledger only"
+        ]
+      },
+      "projects": {
+        "z20713254-1de47970": [
+          "SbtCosmo.Derivation.GroundOriginalAuditNonidentifiability.no_finite_readout_decoder",
+          "SbtCosmo.Derivation.GroundOriginalAuditNonidentifiability.no_limit_readout_decoder"
+        ]
+      },
+      "closure_modules": 1330,
+      "cold_seconds": 6362.1,
+      "peak_disk_bytes": 20349444096,
+      "measurement": {
+        "machine": {
+          "cpu": "AMD Ryzen Threadripper PRO 3995WX 64-Cores",
+          "available_cpus": 128,
+          "os": "Linux",
+          "kernel": "6.8.0-151-generic",
+          "architecture": "x86_64"
+        },
+        "threads": 8,
+        "commit": "65991111848673762082e772fa8a3cb59f4c4bea",
+        "completed_utc": "2026-12-04T10:18:38.928780+00:00",
+        "sample_interval_seconds": 30,
+        "clone_seconds": 17.45,
+        "receipt_id": "20261204T083249.707728Z"
+      }
+    },
+    {
+      "id": "cosmo-native",
+      "title": "Cosmological Constant: native cyclic return and ground audits",
+      "claims": {
+        "cosmo-orbits": [
+          "Ledger only"
+        ]
+      },
+      "projects": {
+        "z20713254-1de47970": [
+          "SbtCosmo.Derivation.GroundOriginalAuditNonidentifiability.all_original_has_limit",
+          "SbtCosmo.Derivation.GroundOriginalOffsetSixty.passing_count",
+          "SbtCosmo.Derivation.GroundState.exists_selfConsistent_ground",
+          "SbtCosmo.Derivation.NativeOriginalSampleResults.original_sample_cyclic_return"
+        ]
+      },
+      "closure_modules": 3093,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 19800,
+        "disk_bytes": 32212254720,
+        "basis": "Timed alone with 8 Lean workers and stopped after 5.2 h, with 8,747 of 8,757 build steps done and 27.5 GiB allocated; the remaining steps take about 3 min each."
+      }
+    },
+    {
+      "id": "z18494479-42825136",
+      "title": "A Six Birds' Eye View of Dark Energy: Closure, Route Mismatch, and Audits for Apparent Acceleration",
+      "claims": {
+        "dark-energy-descent": [
+          "Table 5"
+        ],
+        "dark-energy-false-alarm": [
+          "Supplement, verification index"
+        ],
+        "dark-energy-two-patch": [
+          "Ledger only"
+        ]
+      },
+      "projects": {
+        "z18494479-42825136": [
+          "SixBirds.Examples.descent_with_nonzero_mismatch",
+          "SixBirds.Examples.twoPatch_exact_acceleration_witness",
+          "fiberCompatible_iff_packaged_evolution",
+          "macroDescends_iff_fiberCompatible",
+          "no_macroDescends_of_fiber_witness"
+        ]
+      },
+      "closure_modules": 4,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 53,
+        "disk_bytes": 536870912,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z20713516-89195a59",
+      "title": "Self-Dual Trace Confinement: A Six Birds Structural Law for Formed Closures Under Involutive Self-Duality",
+      "claims": {
+        "sdtc-membrane": [
+          "§7.1"
+        ]
+      },
+      "projects": {
+        "z20713516-89195a59": [
+          "SixBirdsDualityConfinement.DualityConfinement.ConcreteHilbert.ledger_master",
+          "SixBirdsDualityConfinement.DualityConfinement.ConcreteHilbert.ledger_master_fixed",
+          "SixBirdsDualityConfinement.DualityConfinement.ConcreteHilbert.ledger_records_iff"
+        ]
+      },
+      "closure_modules": 15,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 308,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z22248766-e9ec6abf",
+      "title": "Six Birds Foundations V: Endogenous Closure — A Catalog of Structural Laws for Living, Cognitive, and Social Systems",
+      "claims": {
+        "fv-e1-clock": [
+          "§7.2"
+        ],
+        "fv-e13-transport": [
+          "§7.2"
+        ],
+        "fv-e3": [
+          "Table 3",
+          "§7.2"
+        ]
+      },
+      "projects": {
+        "z22248766-e9ec6abf": [
+          "SixBirdsFoundationsV.Instances.E13Semantic.chain_length_bound",
+          "SixBirdsFoundationsV.Instances.E13Semantic.chain_obstruction_bound",
+          "SixBirdsFoundationsV.Instances.E13Semantic.compose_payment",
+          "SixBirdsFoundationsV.Instances.clockedStrictExtensions",
+          "SixBirdsFoundationsV.Instances.clockedTrajectory",
+          "SixBirdsFoundationsV.Instances.clockedUnbounded",
+          "SixBirdsFoundationsV.Instances.clockedUnitCarried",
+          "SixBirdsFoundationsV.Instances.eventExecutedReinstatement",
+          "SixBirdsFoundationsV.Instances.eventHistoryAgrees",
+          "SixBirdsFoundationsV.Instances.eventRepair"
+        ]
+      },
+      "closure_modules": 30,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 96,
+        "disk_bytes": 536870912,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z22254288-624b7f17",
+      "title": "Six Birds Foundations VI: A Catalog of Dynamical Structural Laws",
+      "claims": {
+        "fvi-collatz-split": [
+          "Table 3",
+          "§7.3"
+        ]
+      },
+      "projects": {
+        "z22254288-624b7f17": [
+          "SixBirdsFoundationsVI.Instances.Collatz.first_formula",
+          "SixBirdsFoundationsVI.Instances.Collatz.split_pair",
+          "SixBirdsFoundationsVI.Instances.Collatz.split_pair_next_exponent",
+          "SixBirdsFoundationsVI.Instances.Collatz.split_pair_prior_exponent"
+        ]
+      },
+      "closure_modules": 1,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 55,
+        "disk_bytes": 536870912,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z22254856-741e8f35",
+      "title": "Six Birds Foundations VII: Lawful Theory Interaction",
+      "claims": {
+        "fvii-access-record": [
+          "§6.3"
+        ],
+        "fvii-admission": [
+          "§6.3"
+        ],
+        "fvii-admission-local": [
+          "§6.3"
+        ],
+        "fvii-disabling": [
+          "§6.3"
+        ],
+        "fvii-disabling-terminals": [
+          "§6.3"
+        ],
+        "fvii-split-criterion": [
+          "Ledger only"
+        ],
+        "fvii-strict-join": [
+          "§5.2"
+        ]
+      },
+      "projects": {
+        "z22254856-741e8f35": [
+          "FoundationsVII.AccessStatusVector",
+          "FoundationsVII.Semantics.AdmissionRules.confluent",
+          "FoundationsVII.Semantics.AdmissionRules.locallyConfluent",
+          "FoundationsVII.Semantics.AdmissionRules.terminates",
+          "FoundationsVII.Semantics.AdmissionRules.unique_fixed_point",
+          "FoundationsVII.Semantics.disabling_not_local",
+          "FoundationsVII.Semantics.disabling_two_fixed_points",
+          "FoundationsVII.Semantics.factorsOnImage_iff_no_split",
+          "FoundationsVII.Semantics.strict_iff_split_pairs"
+        ]
+      },
+      "closure_modules": 23,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 74,
+        "disk_bytes": 536870912,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z22911308-fcf2370a",
+      "title": "Glass Is an Unclosed Layer: Kovacs Memory as Predictive-Quotient Residue",
+      "claims": {
+        "glass-kovacs-table": [
+          "Ledger only"
+        ],
+        "glass-stop-table": [
+          "Ledger only"
+        ],
+        "glass-witness-core": [
+          "Ledger only"
+        ]
+      },
+      "projects": {
+        "z22911308-fcf2370a": [
+          "DeclaredMemory.strictRefinement_iff_nonempty_predictiveWitness",
+          "GlassWitness.EnergyN8.all_horizons_split",
+          "GlassWitness.EnergyN8.current_law_not_futureSufficient",
+          "GlassWitness.EnergyN8.energy_descriptor_not_futureSufficient",
+          "GlassWitness.NumericN10.current_panel_not_futureSufficient",
+          "GlassWitness.NumericN10.future_split"
+        ]
+      },
+      "closure_modules": 20,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 63,
+        "disk_bytes": 536870912,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z19201834-d022a572",
+      "title": "Six Birds for Incompleteness: Fixed Packages, Package Change, and Conditional Arithmetic Lift",
+      "claims": {
+        "incompleteness-canonical-lift": [
+          "Supplement, verification index"
+        ],
+        "incompleteness-guarded-controls": [
+          "Ledger only"
+        ],
+        "incompleteness-guarded-ea": [
+          "Supplement, verification index"
+        ],
+        "incompleteness-ledger-boundary": [
+          "Supplement, verification index"
+        ],
+        "incompleteness-switch-ledger": [
+          "§9.3"
+        ],
+        "incompleteness-switch-sharpness": [
+          "§9.3"
+        ]
+      },
+      "projects": {
+        "z19201834-d022a572": [
+          "ClosureFrontier.MathReview.canonical_admissibility_is_necessary",
+          "ClosureFrontier.TheoremTrack.alternating_budget_sharp",
+          "ClosureFrontier.TheoremTrack.conditional_arithmetic_canonicality_lift",
+          "ClosureFrontier.TheoremTrack.guarded_consistency_frontier_instance",
+          "ClosureFrontier.TheoremTrack.guarded_consistency_strict_on_support",
+          "ClosureFrontier.TheoremTrack.guarded_disagrees_outside_support",
+          "ClosureFrontier.TheoremTrack.package_switch_budget",
+          "ClosureFrontier.TheoremTrack.universal_ledger_canonicality_iff_coverage"
+        ]
+      },
+      "closure_modules": 14,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 212,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z20713576-29be74ce",
+      "title": "Hiddenness as a Structural Law of Emergence",
+      "claims": {
+        "hiddenness-core": [
+          "§3.4"
+        ]
+      },
+      "projects": {
+        "z20713576-29be74ce": [
+          "SixBirdsHiddenness.Hiddenness.CSLCore.cslCore",
+          "SixBirdsHiddenness.Hiddenness.CSLCore.cslCore_without_dissolution_witness",
+          "SixBirdsHiddenness.Hiddenness.CSLCore.dissolution_of_visibilityCoupling"
+        ]
+      },
+      "closure_modules": 49,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 68,
+        "disk_bytes": 536870912,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23118446-a5b79346",
+      "title": "Persistence of SPT-Legality from Channelized Feasibility in a Multiscale Hilbert/Cell Model",
+      "claims": {
+        "spt-cellwise-defect": [
+          "Table 5"
+        ],
+        "spt-persistence": [
+          "Table 5"
+        ],
+        "spt-static": [
+          "Table 5"
+        ]
+      },
+      "projects": {
+        "z23118446-a5b79346": [
+          "SPT.T_SPT_00",
+          "SPT.T_SPT_00_band",
+          "SPT.T_SPT_01",
+          "SPT.T_SPT_01_bandwise",
+          "SPT.T_SPT_01_from_artifacts",
+          "SPT.T_SPT_02",
+          "SPT.T_SPT_02_band",
+          "SPT.T_SPT_02_bandwise"
+        ]
+      },
+      "closure_modules": 2,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 215,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z18919369-343cb0b8",
+      "title": "To XOR a Stone with Six Birds: Closure Diagnostics for Emergent Bits, Gates, and Booleanity",
+      "claims": {
+        "xor-cnot-core": [
+          "Table 5"
+        ],
+        "xor-quotient-core": [
+          "Ledger only"
+        ],
+        "xor-set-core": [
+          "Ledger only"
+        ]
+      },
+      "projects": {
+        "z18919369-343cb0b8": [
+          "LogicClosure.boolDefinable_iff_fiberConstant",
+          "LogicClosure.cnotUpdate_involutive",
+          "LogicClosure.cnotUpdate_target_no_macroMap",
+          "LogicClosure.definable_and",
+          "LogicClosure.definable_not",
+          "LogicClosure.definable_or",
+          "LogicClosure.definable_xor",
+          "LogicClosure.inducedMap_comp",
+          "LogicClosure.inducedMap_unique",
+          "LogicClosure.respects_iff_exists_quotientMap"
+        ]
+      },
+      "closure_modules": 3,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 52,
+        "disk_bytes": 536870912,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "wmew-root",
+      "title": "Why Mathematics Even Works: root saturation and instrument claims",
+      "claims": {
+        "wmew-license": [
+          "§9.1"
+        ],
+        "wmew-permission": [
+          "§9.1"
+        ],
+        "wmew-root": [
+          "§9.1",
+          "§9.1 (S14)"
+        ],
+        "wmew-root-degree": [
+          "§9.1",
+          "§9.1 (S14)"
+        ]
+      },
+      "projects": {
+        "z20712760-7bfe579a": [
+          "SixBirdsSAU.Framework.DeclaredInstrumentJudgment.canonical_license_iff_certificate",
+          "SixBirdsSAU.Framework.DeclaredInstrumentJudgment.licensed_soundness",
+          "SixBirdsSAU.Framework.RootSaturation.saturation_excludes_zero_degree",
+          "SixBirdsSAU.Framework.RootSaturation.saturation_forces_exponent_bound",
+          "SixBirdsSAU.Framework.RootSaturation.saturation_forces_non_descent"
+        ]
+      },
+      "closure_modules": 55,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 386,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "wmew-certificates",
+      "title": "Why Mathematics Even Works: certificate classes and strengthened hypotheses",
+      "claims": {
+        "wmew-essential": [
+          "§9.1"
+        ],
+        "wmew-four-certificates": [
+          "§9.1"
+        ],
+        "wmew-root-hypotheses": [
+          "§9.1"
+        ]
+      },
+      "projects": {
+        "z20712760-7bfe579a": [
+          "SixBirdsSAU.Domain.GraphCohomology.exact_instance_has_no_strict_certificate",
+          "SixBirdsSAU.Domain.GraphCohomology.graph_obstruction_sau",
+          "SixBirdsSAU.Domain.GraphCohomology.obstructionCertificate",
+          "SixBirdsSAU.Domain.ImaginaryDefinitions.imaginary_sau_certificate",
+          "SixBirdsSAU.Domain.NativeGaloisOutputCases.certificate",
+          "SixBirdsSAU.Domain.PolynomialJets.jet_sau",
+          "SixBirdsSAU.Domain.PolynomialJets.zero_direction_has_no_certificate",
+          "SixBirdsSAU.Domain.PureLowerCopyCases.pure_lower_audit_essentiality",
+          "SixBirdsSAU.Domain.RootSaturationCases.collapsed_control",
+          "SixBirdsSAU.Domain.RootSaturationCases.one_step_control",
+          "SixBirdsSAU.Domain.RootSaturationCases.restricted_identity_audited_return",
+          "SixBirdsSAU.Domain.RootSaturationCases.restricted_profile_has_no_endomap_binding"
+        ]
+      },
+      "closure_modules": 167,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 386,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23184179-7d80f261",
+      "title": "Reflexive SBT and Anti-Localization",
+      "claims": {
+        "reflexive-cell-trace": [
+          "Supplement, verification index"
+        ]
+      },
+      "projects": {
+        "z23184179-7d80f261": [
+          "MetaSBTLean.spectralLocalization_le_traceCapacity"
+        ]
+      },
+      "closure_modules": 2,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 222,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23131874-d3d6b326",
+      "title": "To Lay a Stone with Six Birds: Finite-State Semantics for Packaging, Directionality, and Coarse-Graining",
+      "claims": {
+        "lay-affinity-walk": [
+          "§5.3"
+        ],
+        "lay-compilation": [
+          "Box 2",
+          "§10.1",
+          "§12.1",
+          "§6.4"
+        ],
+        "lay-compilation-obstructions": [
+          "§6.4"
+        ],
+        "lay-protocol": [
+          "§5.4"
+        ],
+        "lay-protocol-strictness": [
+          "§5.4"
+        ]
+      },
+      "projects": {
+        "z23131874-d3d6b326": [
+          "SPT.finite_markov_composite_compilation",
+          "SPT.hiddenDrive_arrow_zero",
+          "SPT.identity_three_phase_observed_arrow_zero",
+          "SPT.identity_three_phase_physical_arrow_infinite",
+          "SPT.no_faithful_compilation_after_collision",
+          "SPT.no_full_audit_observed_path_identity_compilation",
+          "SPT.nonzero_stationary_arrow_requires_affinity_walk",
+          "SPT.periodicProtocol_physical_path_arrow",
+          "SPT.periodicProtocol_physical_path_law",
+          "SPT.positive_stationary_all_arrows_zero_iff",
+          "SPT.reflected_empirical_package_family_countable"
+        ]
+      },
+      "closure_modules": 40,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 263,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "adequacy-core",
+      "title": "Adequacy Residuals: measurement and residual bounds",
+      "claims": {
+        "adequacy-measurement-capacity": [
+          "§9.3"
+        ],
+        "adequacy-residual": [
+          "§9.3"
+        ],
+        "adequacy-residual-capacity": [
+          "§9",
+          "§9.3"
+        ]
+      },
+      "projects": {
+        "z20713663-5790d619": [
+          "SixBirdsNeedles.XiCore.audit_exact_adequacy",
+          "SixBirdsNeedles.XiCore.audit_extension_contraction",
+          "SixBirdsNeedles.XiCore.audit_extension_contraction_iff_capture",
+          "SixBirdsNeedles.XiCore.audit_residual_capacity",
+          "SixBirdsNeedles.XiCore.capacity_attained",
+          "SixBirdsNeedles.XiCore.capacity_eq_currency",
+          "SixBirdsNeedles.XiCore.contraction_ratio_bounds",
+          "SixBirdsNeedles.XiCore.exists_audit_extension_contraction_iff_kernel_inf_eq_bot",
+          "SixBirdsNeedles.XiCore.extension_contraction_of_probe_bounds",
+          "SixBirdsNeedles.XiCore.extension_equality_iff"
+        ]
+      },
+      "closure_modules": 19,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 320,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "needles-aor",
+      "title": "Adequacy through Needles: delivery and repair",
+      "claims": {
+        "aor-adjunction-laws": [
+          "§6.5"
+        ],
+        "aor-budget": [
+          "Box 2",
+          "§10.1",
+          "§6.5"
+        ],
+        "aor-gluing": [
+          "§6.5"
+        ],
+        "aor-reflection": [
+          "§6.5"
+        ],
+        "needle-dictionary-repair": [
+          "§9.3"
+        ],
+        "needle-dissolution": [
+          "Supplement, verification index"
+        ]
+      },
+      "projects": {
+        "z20713663-5790d619": [
+          "SixBirdsNeedles.AOR.BudgetOperations.blocked_is_accounted_not_delivered",
+          "SixBirdsNeedles.AOR.EvidenceAudit.certificate_iff_seed",
+          "SixBirdsNeedles.AOR.PolicyCategory.map_comp",
+          "SixBirdsNeedles.AOR.PolicyCategory.map_identity",
+          "SixBirdsNeedles.AOR.PolicyCategory.reflection_universal",
+          "SixBirdsNeedles.AOR.PolicyCategory.triangle_left",
+          "SixBirdsNeedles.AOR.PolicyCategory.triangle_right",
+          "SixBirdsNeedles.AOR.PolicyCategory.unit_natural",
+          "SixBirdsNeedles.AOR.PolicyColimit.accepted_origin",
+          "SixBirdsNeedles.AOR.PolicyColimit.delivery_in_colimit",
+          "SixBirdsNeedles.MainCore.greedy_repair_from_dictionary_frame",
+          "SixBirdsNeedles.MainCore.greedy_termination_from_dictionary_frame",
+          "SixBirdsNeedles.MainCore.greedy_termination_from_dictionary_frame_finrank",
+          "SixBirdsNeedles.MainCore.greedy_termination_from_dictionary_frame_min",
+          "SixBirdsNeedles.MainCore.layer_dissolving_master"
+        ]
+      },
+      "closure_modules": 97,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 320,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23161612-9700f800",
+      "title": "Six Birds for Neutrino Mass: Lens-Swap Stability and Packaging Audits",
+      "claims": {
+        "neutrino-allocation": [
+          "Table 5"
+        ],
+        "neutrino-boundary": [
+          "Ledger only"
+        ]
+      },
+      "projects": {
+        "z23161612-9700f800": [
+          "TruncGaussProof.combinedMean_nonpos_iff",
+          "TruncGaussProof.covariance_solve_allocation_sum",
+          "TruncGaussProof.covariance_solve_eq_inverse",
+          "TruncGaussProof.gaussianProduct_boundary_max_iff",
+          "TruncGaussProof.gaussianProduct_unique_mode",
+          "TruncGaussProof.groupedQuadraticDifference_with_remainder"
+        ]
+      },
+      "closure_modules": 4,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 225,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z18412130-57dccb9e",
+      "title": "To Become a Stone with Six Birds: A Physics is A Theory",
+      "claims": {
+        "become-dynamics": [
+          "Table 5"
+        ]
+      },
+      "projects": {
+        "z18412130-57dccb9e": [
+          "EmergenceCalc.E_dynamics_idempotent_iff"
+        ]
+      },
+      "closure_modules": 2,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 194,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z18608832-3046d7f5",
+      "title": "A Six Birds' Eye View of Quantum Theory: Operational Closure Semantics for Measurement, Contextuality, and Record Stability",
+      "claims": {
+        "quantum-contextuality": [
+          "Supplement, verification index"
+        ],
+        "quantum-full-dephasing-cp": [
+          "Supplement, verification index"
+        ],
+        "quantum-pinching": [
+          "Table 5"
+        ],
+        "quantum-route-diagnostic": [
+          "Supplement, verification index"
+        ]
+      },
+      "projects": {
+        "z18608832-3046d7f5": [
+          "Sbtq.Contextuality.column_commute",
+          "Sbtq.Contextuality.column_product",
+          "Sbtq.Contextuality.no_global_assignment",
+          "Sbtq.Contextuality.observable_hermitian",
+          "Sbtq.Contextuality.observable_sq",
+          "Sbtq.Contextuality.row_commute",
+          "Sbtq.Contextuality.row_product",
+          "Sbtq.amplifiedDephase_posSemidef",
+          "Sbtq.mismatch_witness",
+          "Sbtq.not_commute_E_F",
+          "Sbtq.recordPinch_eq_sum",
+          "Sbtq.recordPinch_fixed_iff",
+          "Sbtq.recordPinch_idem",
+          "Sbtq.recordPinch_posSemidef",
+          "Sbtq.trace_recordPinch"
+        ]
+      },
+      "closure_modules": 4,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 310,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z18926432-f8e67a50",
+      "title": "To Cast a Stone with Six Birds: A Closure-Deficit Account of Randomness under Packaging and Budget",
+      "claims": {
+        "cast-kl-bridge": [
+          "Table 5"
+        ]
+      },
+      "projects": {
+        "z18926432-f8e67a50": [
+          "RandomnessLedgerLean.finite_probability_klDiv_eq_sum_llr",
+          "RandomnessLedgerLean.finite_weighted_probability_klDiv_eq_zero_iff",
+          "RandomnessLedgerLean.weighted_probability_klDiv_eq_zero_iff"
+        ]
+      },
+      "closure_modules": 1,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 277,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z18494974-d5089eec",
+      "title": "To Plot a Stone with Six Birds: Constructing and Auditing Emergent Geometry from Markov Dynamics",
+      "claims": {
+        "plot-geometry-anchors": [
+          "Ledger only"
+        ],
+        "plot-learned-obstruction": [
+          "Table 5"
+        ],
+        "plot-path-metric": [
+          "Ledger only"
+        ],
+        "plot-persistence": [
+          "Ledger only"
+        ]
+      },
+      "projects": {
+        "z18494974-d5089eec": [
+          "GeoSBT.closure_defect_le_macro_escape",
+          "GeoSBT.flooredLikelihoodCost_nonneg",
+          "GeoSBT.gasket_limit_quadrilateral_gap",
+          "GeoSBT.likelihood_cost_exp_bracket",
+          "GeoSBT.macro_return_le_fiber_bound",
+          "GeoSBT.no_hilbert_uniform_approximation",
+          "GeoSBT.normalized_angle_error",
+          "GeoSBT.prototype_defect_ge_fiber_escape",
+          "GeoSBT.prototype_stability_eq_escape",
+          "GeoSBT.quadratic_cost_readout_error",
+          "GeoSBT.triangle_transport_error",
+          "GeoSBT.weightedEdist_reference_bracket",
+          "GeoSBT.weightedPseudoEMetricSpace",
+          "GeoSBT.weightedSeparationMetric"
+        ]
+      },
+      "closure_modules": 9,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 214,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23097918-90807fa6",
+      "title": "Six Birds Verified V: The Cost of Access",
+      "claims": {
+        "verified-v": [
+          "Table 4",
+          "§8.2"
+        ],
+        "verified-v-and-control": [
+          "Ledger only"
+        ],
+        "verified-v-typed-failure": [
+          "Ledger only"
+        ]
+      },
+      "projects": {
+        "z23097918-90807fa6": [
+          "ResourceAccessibility.Cost.RGA_T2_finite_cost_recovery_boundary",
+          "ResourceAccessibility.Cost.finite_implementation_implies_factor",
+          "ResourceAccessibility.Language.AffineBool.no_affine_code_computes_and",
+          "ResourceAccessibility.Language.DecisionTree.bool2_functionally_complete",
+          "ResourceAccessibility.Toys.typed_failure_reasons_distinct"
+        ]
+      },
+      "closure_modules": 15,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 279,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "verified-vii-coverage",
+      "title": "Verified VII: finite coverage",
+      "claims": {
+        "verified-vii-coverage": [
+          "§4.2"
+        ]
+      },
+      "projects": {
+        "z23097927-edc2f1d5": [
+          "ReceiptGeneration.Controls.Threats.RG_T3_threats",
+          "ReceiptGeneration.Controls.Threats.cluster_table_roundtrip",
+          "ReceiptGeneration.Controls.Threats.distinct_elements",
+          "ReceiptGeneration.Controls.Threats.element_witness",
+          "ReceiptGeneration.Controls.Threats.local_two_group",
+          "ReceiptGeneration.Controls.Threats.word_covered",
+          "ReceiptGeneration.Roles.RG_T3_coverage",
+          "ReceiptGeneration.Roles.RG_T3_normal",
+          "ReceiptGeneration.Roles.constructor_commutes",
+          "ReceiptGeneration.Roles.realization_iff_rows"
+        ]
+      },
+      "closure_modules": 11,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 943,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "verified-vii-rank",
+      "title": "Verified VII: finite rank and minimum bases",
+      "claims": {
+        "verified-vii-rank": [
+          "Ledger only"
+        ]
+      },
+      "projects": {
+        "z23097927-edc2f1d5": [
+          "ReceiptGeneration.Rank.Instances.RG_T4_minimum",
+          "ReceiptGeneration.Rank.StructuralMinimum.minimum_two_semantic_count",
+          "ReceiptGeneration.Rank.VerifiedCounts.minimum_one_count",
+          "ReceiptGeneration.Rank.VerifiedCounts.minimum_zero_count"
+        ]
+      },
+      "closure_modules": 50,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 943,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23097927-169d9d73",
+      "title": "Six Birds Verified VII: Formation and Explanation",
+      "claims": {
+        "verified-vii-descent": [
+          "Table 4",
+          "§8.2"
+        ],
+        "verified-vii-nonidentifiability": [
+          "Table 4",
+          "§8.2"
+        ],
+        "verified-vii-pipeline": [
+          "Ledger only"
+        ],
+        "verified-vii-realization": [
+          "Box 2",
+          "§10.1",
+          "§12.1"
+        ]
+      },
+      "projects": {
+        "z23097927-169d9d73": [
+          "B2.CertificateAtlas.B2_T8_application_iff",
+          "B2.CertificateAtlas.B2_T8_validity_iff",
+          "B2.Examples.Atlas.B2_T8_conjunctive_atlas",
+          "B2.Induction.B2_T1_failure",
+          "B2.Induction.B2_T1_induce",
+          "B2.Induction.B2_T1_unique",
+          "B2.NonIdentifiability.B2_T9_allState",
+          "B2.NonIdentifiability.B2_T9_closure_strict",
+          "B2.NonIdentifiability.B2_T9_language",
+          "B2.NonIdentifiability.B2_T9_nonconjugate",
+          "B2.NonIdentifiability.B2_T9_words",
+          "B2.Reciprocity.B2_T5_pipeline"
+        ]
+      },
+      "closure_modules": 21,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 69,
+        "disk_bytes": 536870912,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23097929-8f7e5537",
+      "title": "Six Birds Verified VIII: Flattening and Enablement",
+      "claims": {
+        "verified-viii-growth": [
+          "Table 4",
+          "§12.2",
+          "§8.3"
+        ],
+        "verified-viii-host-prefixes": [
+          "Table 4",
+          "§8.3"
+        ]
+      },
+      "projects": {
+        "z23097929-8f7e5537": [
+          "B3.AcquiredPrefixes.B3_T3_all_acquisition_prefixes",
+          "B3.Acquisition.B3_T3_actual",
+          "B3.Capacity.GrowingInstance.B3_T5_actual_endpoint",
+          "B3.Uniform.B3_T5_bounded_impossible"
+        ]
+      },
+      "closure_modules": 20,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 79,
+        "disk_bytes": 536870912,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23097929-f4d54cba",
+      "title": "Six Birds Verified VIII: Flattening and Enablement",
+      "claims": {
+        "verified-viii-cycle": [
+          "Figure 5",
+          "§8.3"
+        ],
+        "verified-viii-cycle-charge": [
+          "Figure 5",
+          "§8.3"
+        ],
+        "verified-viii-enablement": [
+          "Figure 5",
+          "Table 4",
+          "§8.3"
+        ]
+      },
+      "projects": {
+        "z23097929-f4d54cba": [
+          "B4.Enablement.B4_T2_quotient",
+          "B4.Enablement.classLe_antisymm",
+          "B4.Enablement.classLe_refl",
+          "B4.Enablement.classLe_trans",
+          "B4.Enablement.representatives",
+          "B4.OrderCosts.B4_T2_cost_not_on_order_quotient",
+          "B4.OrderCosts.B4_T2_cycle",
+          "B4.OrderCosts.B4_T2_history_not_on_quotient",
+          "B4.OrderCosts.B4_T2_not_antisymmetric",
+          "B4.OrderCosts.B4_T2_oneshot_no_return",
+          "B4.OrderCosts.positive_cycle_cost",
+          "B4.Stationary.B4_T2_reach_lift",
+          "B4.Stationary.B4_T2_reach_project"
+        ]
+      },
+      "closure_modules": 31,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 448,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23097904-f8f0a5ad",
+      "title": "Six Birds Foundations VIII: A Typed Calculus of Coarse-Graining",
+      "claims": {
+        "fviii-autonomy-core": [
+          "§5",
+          "§6.2"
+        ],
+        "fviii-descent": [
+          "Abstract",
+          "Figure 2",
+          "§2.1",
+          "§3.3",
+          "§3.3 (S3)"
+        ],
+        "fviii-exchange": [
+          "§6.2"
+        ],
+        "fviii-least-coarsening": [
+          "§6.2"
+        ],
+        "fviii-repairs": [
+          "Abstract",
+          "Box 2",
+          "§2.4",
+          "§3.3",
+          "§3.3 (S3)"
+        ]
+      },
+      "projects": {
+        "z23097904-f8f0a5ad": [
+          "LessMore.Dynamics.autonomy_of_genuine_merge",
+          "LessMore.Toys.AutonomyByForgetting.autonomy_by_forgetting",
+          "LessMore.Toys.AutonomyByForgetting.coarse_lawful",
+          "LessMore.Toys.AutonomyByForgetting.coarse_macro_nonconstant",
+          "LessMore.Toys.AutonomyByForgetting.fine_not_lawful",
+          "LessMore.Toys.AutonomyByForgetting.genuine_merge",
+          "LessMore.Toys.AutonomyByForgetting.stable_closure_shape",
+          "LessMore.Toys.ExchangeCountermodels.no_gain_only_inverse_rate",
+          "LessMore.Toys.ExchangeCountermodels.no_loss_added_exchange_rate",
+          "LessMore.Toys.ExchangeCountermodels.no_loss_only_exchange_rate",
+          "LessMore.descended_law_unique_on_image",
+          "LessMore.lawDescends_iff_noSplitPair",
+          "LessMore.noSplitPair_iff_obstructionEmpty",
+          "LessMore.source_repair_lawful",
+          "LessMore.source_repair_minimal",
+          "LessMore.source_repair_retains",
+          "LessMore.source_repair_split_iff_hasSplitPair",
+          "LessMore.source_repair_strict_of_split",
+          "LessMore.target_repair_factor_unique",
+          "LessMore.target_repair_lawful",
+          "LessMore.target_repair_minimal",
+          "LessMore.target_repair_rel_eq_of_noSplitPair",
+          "LessMore.target_repair_strict_of_split",
+          "LessMore.target_repair_universal"
+        ]
+      },
+      "closure_modules": 17,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 53,
+        "disk_bytes": 536870912,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23097931-76b54ff6",
+      "title": "Six Birds Verified IX: Closed Networks",
+      "claims": {
+        "verified-ix": [
+          "Supplement, verification index"
+        ]
+      },
+      "projects": {
+        "z23097931-76b54ff6": [
+          "C2.Closure.StoredCertificate.C2_T6_stored_certificate_counts",
+          "C2.Closure.StoredCertificate.C2_T6_stored_certificate_native"
+        ]
+      },
+      "closure_modules": 69,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 1182,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23097933-cfeeceb0",
+      "title": "Six Birds Verified X: Wholes That Grow Each Other",
+      "claims": {
+        "verified-x-admitted-dynamics": [
+          "§8.3"
+        ],
+        "verified-x-law": [
+          "Table 4",
+          "§8.3",
+          "§8.3 (S12)"
+        ]
+      },
+      "projects": {
+        "z23097933-cfeeceb0": [
+          "C3.Dynamics.C3_T3_admission_obstruction",
+          "C3.Dynamics.C3_T3_descent_iff",
+          "C3.Dynamics.C3_T3_finite_word",
+          "C3.Dynamics.C3_T3_law_obstruction",
+          "C3.Dynamics.C3_T3_push_mass",
+          "C3.Dynamics.C3_T3_push_nonnegative",
+          "C3.Dynamics.C3_T3_push_step",
+          "C3.Dynamics.C3_T3_selected_square"
+        ]
+      },
+      "closure_modules": 12,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 262,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23097933-3a332f40",
+      "title": "Six Birds Verified X: Wholes That Grow Each Other",
+      "claims": {
+        "verified-x-genesis": [
+          "Ledger only"
+        ],
+        "verified-x-stocked-endpoint": [
+          "Ledger only"
+        ]
+      },
+      "projects": {
+        "z23097933-3a332f40": [
+          "C4.Certificate.C4_T7_mutual_ontogenesis",
+          "C4.Certificate.Concrete.C4_T7_actual_mutual_ontogenesis0",
+          "C4.Certificate.Concrete.C4_T7_equal_endpoints_do_not_imply_reciprocal_origin",
+          "C4.Generated.Phase5Data.C4_T7_actual_endpoint_comparison"
+        ]
+      },
+      "closure_modules": 128,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 1568,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "verified-xi-reachability",
+      "title": "Verified XI: empty generation and siphons",
+      "claims": {
+        "verified-xi-empty": [
+          "Table 4",
+          "§8.3"
+        ],
+        "verified-xi-siphon": [
+          "§8.3"
+        ]
+      },
+      "projects": {
+        "z23097935-c424f92b": [
+          "SelfCarried.Rules.mem_reach_iff_meets_siphons",
+          "SelfCarried.Rules.reachPlus_empty"
+        ]
+      },
+      "closure_modules": 25,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 826,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "verified-xi-carriage",
+      "title": "Verified XI: carriage and realized reachability",
+      "claims": {
+        "verified-xi-core": [
+          "Table 4",
+          "§8.3"
+        ],
+        "verified-xi-pinwheel": [
+          "Ledger only"
+        ],
+        "verified-xi-realized-siphons": [
+          "§8.3"
+        ],
+        "verified-xi-transversal": [
+          "§8.3"
+        ]
+      },
+      "projects": {
+        "z23097935-c424f92b": [
+          "SelfCarried.Operational.selfCarried_implies_sstar",
+          "SelfCarried.Operational.sstar_implies_selfCarried",
+          "SelfCarried.Rules.mem_reachPlus_iff_meets_realizedSiphons",
+          "SelfCarried.Rules.minimalSeeds_eq_minimalTransversals",
+          "SelfCarried.Rules.realizedSiphon_iff_compl_closed",
+          "SelfCarried.Rules.siphon_iff_compl_closed",
+          "SelfCarried.Strengthening2Examples.pinwheel_optimal_density_threshold",
+          "SelfCarried.W7.selfCarried_univ_iff_pinwheel"
+        ]
+      },
+      "closure_modules": 134,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 826,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23097937-bf88d3b6",
+      "title": "Six Birds Verified XII: The Geometry of Access",
+      "claims": {
+        "verified-xii-access": [
+          "Table 4",
+          "§8.5"
+        ]
+      },
+      "projects": {
+        "z23097937-bf88d3b6": [
+          "AccessRank.General.compatibleNonGlobal_iff",
+          "AccessRank.General.connecting_eq_zero_iff_lift",
+          "AccessRank.General.globalAmbiguous_iff",
+          "AccessRank.General.globalExact_iff",
+          "AccessRank.General.overlapInconsistent_iff",
+          "AccessRank.General.reconstruction_iso_iff",
+          "AccessRank.General.status_normal_form"
+        ]
+      },
+      "closure_modules": 167,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 719,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23097941-f794d9c1",
+      "title": "Six Birds Verified XIII: Time, Charge and Currency",
+      "claims": {
+        "verified-xiii-atlas-conservation": [
+          "Supplement, verification index"
+        ],
+        "verified-xiii-ledger": [
+          "Table 4",
+          "§8.5"
+        ]
+      },
+      "projects": {
+        "z23097941-f794d9c1": [
+          "GeneratorCurrency.T3_2_finite_ledger",
+          "GeneratorCurrency.T3_2_midpoint_balance",
+          "GeneratorCurrency.Witnesses.W_D3_1_constant",
+          "GeneratorCurrency.Witnesses.W_D3_1_nontrivial",
+          "GeneratorCurrency.Witnesses.W_D3_2_conserved",
+          "GeneratorCurrency.Witnesses.W_D3_2_no_transfer",
+          "GeneratorCurrency.Witnesses.W_D3_3_nonexact_via_C2",
+          "GeneratorCurrency.Witnesses.W_D3_4_not_conserved",
+          "GeneratorCurrency.Witnesses.W_D3_5_resonant_dimension",
+          "GeneratorCurrency.Witnesses.W_D3_6_no_hamiltonian",
+          "GeneratorCurrency.cayley_quadraticStorage_iff",
+          "GeneratorCurrency.dissipative_midpoint_balance",
+          "GeneratorCurrency.dissipative_persistence_floor"
+        ]
+      },
+      "closure_modules": 215,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 962,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23097944-e65b2a3c",
+      "title": "Six Birds Verified XIV: Objectivity Without Finality",
+      "claims": {
+        "verified-xiv-identify": [
+          "Table 4",
+          "§8.4",
+          "§8.4 (S13)"
+        ],
+        "verified-xiv-transport": [
+          "Table 4",
+          "§8.4",
+          "§8.4 (S13)"
+        ]
+      },
+      "projects": {
+        "z23097944-e65b2a3c": [
+          "PublicObjectivity.General.T0_1_identifiable_iff_separators",
+          "PublicObjectivity.General.T0_1_unique_factor",
+          "PublicObjectivity.General.T4_1_transport_explicit",
+          "PublicObjectivity.General.T4_1_transport_iff_kernel",
+          "PublicObjectivity.General.T4_1_transport_subsingleton"
+        ]
+      },
+      "closure_modules": 309,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 878,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23097946-3c123283",
+      "title": "Building What a Proof Needs: A Method for Constructing Leverage Layers",
+      "claims": {
+        "lev-accounting": [
+          "§9.2"
+        ],
+        "lev-accounting-composition": [
+          "§9.2"
+        ],
+        "lev-board": [
+          "§9.2"
+        ],
+        "lev-composition": [
+          "Abstract",
+          "§1.1",
+          "§9.2"
+        ],
+        "lev-controls": [
+          "§9.2"
+        ],
+        "lev-ladder": [
+          "Abstract",
+          "§1.1",
+          "§9.2",
+          "§9.2 (S15)"
+        ],
+        "lev-shortcuts": [
+          "§9.2"
+        ],
+        "lev-soundness": [
+          "Abstract",
+          "§1.1",
+          "§9.2",
+          "§9.2 (S15)"
+        ]
+      },
+      "projects": {
+        "z23097946-3c123283": [
+          "LeverageLayers.Certificate.conclusion",
+          "LeverageLayers.Certificate.conjunctive",
+          "LeverageLayers.Certificate.sequential",
+          "LeverageLayers.Chessboard.kernel_finrank",
+          "LeverageLayers.Chessboard.kernel_unique",
+          "LeverageLayers.EnlargedDomainControl.not_applicable",
+          "LeverageLayers.Failures.fs2_not_oracleFree",
+          "LeverageLayers.ObligationLadder.sound",
+          "LeverageLayers.certificate_soundness",
+          "LeverageLayers.conjunctive_oracleFree",
+          "LeverageLayers.controls_force_distinctions",
+          "LeverageLayers.derivation_preserves",
+          "LeverageLayers.sequential_oracleFree",
+          "LeverageLayers.sound_move_preserves"
+        ]
+      },
+      "closure_modules": 326,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 969,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23097907-2398c847",
+      "title": "Six Birds Verified I: Layer Receipts and Purchase Laundering",
+      "claims": {
+        "verified-i": [
+          "Table 4",
+          "§8.1"
+        ],
+        "verified-i-capitalization": [
+          "§8.1"
+        ],
+        "verified-i-single-defects": [
+          "§8.1"
+        ]
+      },
+      "projects": {
+        "z23097907-2398c847": [
+          "BeforeBirds.BBR_T7_no_purchase_laundering",
+          "BeforeBirds.PurchaseCompilation.BBR_T3_purchase_compilation_capitalization",
+          "BeforeBirds.Toys.PresentationLaundering.BBR_M14_same_current_content_different_history",
+          "BeforeBirds.Toys.PresentationLaundering.deleted_history_loses_occurrence",
+          "BeforeBirds.Toys.PresentationLaundering.price_genealogy_changed",
+          "BeforeBirds.Toys.PresentationLaundering.price_same_current"
+        ]
+      },
+      "closure_modules": 25,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 62,
+        "disk_bytes": 536870912,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23589069-669a7555",
+      "title": "Six Birds Verified XVI: Quantitative Closure Certificates",
+      "claims": {
+        "verified-xvi-separation": [
+          "Supplement, verification index"
+        ]
+      },
+      "projects": {
+        "z23589069-669a7555": [
+          "QuantitativeClosures.Completion.Controls.BinaryDiagonal.actual_escape_with_zero_prediction",
+          "QuantitativeClosures.Completion.Controls.BinaryDiagonal.identity_coarse_original_quantities",
+          "QuantitativeClosures.Completion.Controls.BinaryDiagonal.metastable_original_quantities",
+          "QuantitativeClosures.Completion.Unbounded.BinaryProduct.arbitrary_metastability_and_later_erasure"
+        ]
+      },
+      "closure_modules": 88,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 524,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "verified-xvi-optimum",
+      "title": "Verified XVI: optimal envelopes",
+      "claims": {
+        "verified-xvi-optimum": [
+          "Ledger only"
+        ]
+      },
+      "projects": {
+        "z23589069-1b9244b3": [
+          "QuantitativeClosuresPaper2.MarkovOptimality.markov_readout_optimality"
+        ],
+        "z23589069-f1921a35": [
+          "QuantitativeClosuresPaper.Enlarged.Optimality.optimal_envelope"
+        ]
+      },
+      "closure_modules": 21,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 912,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23589069-1b9244b3",
+      "title": "Six Birds Verified XVI: Quantitative Closure Certificates",
+      "claims": {
+        "verified-xvi-attainment": [
+          "Figure 6",
+          "§8.4"
+        ],
+        "verified-xvi-retention": [
+          "Figure 6",
+          "Table 4",
+          "§8.4"
+        ]
+      },
+      "projects": {
+        "z23589069-1b9244b3": [
+          "QuantitativeClosures.Completion.Unbounded.closure_retention_all_time",
+          "QuantitativeClosures.Completion.Unbounded.closure_retention_early",
+          "QuantitativeClosures.Completion.Unbounded.real_closure_retention_all_time",
+          "QuantitativeClosures.Completion.Unbounded.real_closure_retention_early",
+          "QuantitativeClosuresPaper2.Retention.correlation_early",
+          "QuantitativeClosuresPaper2.Retention.correlation_late",
+          "QuantitativeClosuresPaper2.Retention.erasure_time",
+          "QuantitativeClosuresPaper2.Retention.norm_all_time",
+          "QuantitativeClosuresPaper2.Retention.real_correlation_early",
+          "QuantitativeClosuresPaper2.Retention.real_correlation_late",
+          "QuantitativeClosuresPaper2.Retention.real_erasure_time",
+          "QuantitativeClosuresPaper2.Retention.real_norm_all_time",
+          "QuantitativeClosuresPaper2.Sharpness.erasure_equality",
+          "QuantitativeClosuresPaper2.Sharpness.erasure_threshold_iff",
+          "QuantitativeClosuresPaper2.Sharpness.sharp_all_eta",
+          "QuantitativeClosuresPaper3.Retention.closure_erasure_time",
+          "QuantitativeClosuresPaper3.Retention.closure_norm_all_time",
+          "QuantitativeClosuresPaper3.Retention.real_closure_erasure_time",
+          "QuantitativeClosuresPaper3.Retention.real_closure_norm_all_time",
+          "QuantitativeClosuresPaper3.Retention.real_zero_retention_norm",
+          "QuantitativeClosuresPaper3.Retention.zero_retention_norm"
+        ]
+      },
+      "closure_modules": 83,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 643,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23097904-392c3828",
+      "title": "Six Birds Foundations VIII: A Typed Calculus of Coarse-Graining",
+      "claims": {
+        "fviii-product": [
+          "§6.2",
+          "§6.2 (S10)"
+        ],
+        "fviii-tower": [
+          "§6.2"
+        ]
+      },
+      "projects": {
+        "z23097904-392c3828": [
+          "LadderCompose.MultiRungPrefix.DLC_T10_multirung_accumulation_of_rungData",
+          "LadderCompose.MultiRungPrefix.DLC_T10_multirung_telescoping_and_accumulation",
+          "LadderCompose.ReachedTower.DLC_T4_sharp_product_law_proved",
+          "LadderCompose.Toys.ProductSharp.LCM_07_sharp_constant_one"
+        ]
+      },
+      "closure_modules": 24,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 404,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23097911-dba75e79",
+      "title": "Six Birds Verified II: The Memory Monoid",
+      "claims": {
+        "verified-ii-collision": [
+          "Supplement, verification index"
+        ],
+        "verified-ii-generation": [
+          "Figure 4",
+          "§8.1"
+        ],
+        "verified-ii-taxonomy": [
+          "Table 4",
+          "§8.1"
+        ],
+        "verified-ii-universality": [
+          "§8.1"
+        ]
+      },
+      "projects": {
+        "z23097911-dba75e79": [
+          "MemoryMonoid.MM_T7_diagnostic_insufficiency",
+          "MemoryMonoid.MM_T8_idempotent_generated_emergent_coherence",
+          "MemoryMonoid.MM_T9_fiber_preserving_universality",
+          "MemoryMonoid.MM_T9_singleton_current_universality",
+          "MemoryMonoid.Toys.all_three_state_idempotent_pairs_aperiodic",
+          "MemoryMonoid.aperiodic_iff_concrete_fiberwise",
+          "MemoryMonoid.derivedMemoryClass_unique",
+          "MemoryMonoid.generated_local_group_unit_is_proper"
+        ]
+      },
+      "closure_modules": 27,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 281,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23097913-252c1810",
+      "title": "Six Birds Verified III: When Audits Survive",
+      "claims": {
+        "verified-iii": [
+          "§5.1"
+        ],
+        "verified-iii-closed-class": [
+          "Supplement, verification index"
+        ],
+        "verified-iii-support": [
+          "§5.1"
+        ]
+      },
+      "projects": {
+        "z23097913-252c1810": [
+          "ConditioningClosure.CC_T6_closed_class_preserving_exact_multiplicity_iff",
+          "ConditioningClosure.CC_T6_support_graph_preserving_persistence",
+          "ConditioningClosure.CC_T6_unrestricted_collapse_no_exact_multiplicity"
+        ]
+      },
+      "closure_modules": 34,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 431,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "verified-vi-interface",
+      "title": "Verified VI: interface prices and purchase receipts",
+      "claims": {
+        "verified-vi": [
+          "Ledger only"
+        ],
+        "verified-vi-historical-price-pair": [
+          "Supplement, verification index"
+        ],
+        "verified-vi-price-calibration": [
+          "Ledger only"
+        ],
+        "verified-vi-purchase": [
+          "Supplement, verification index"
+        ],
+        "verified-vi-purchase-holonomy": [
+          "Ledger only"
+        ],
+        "verified-vi-shadow-price": [
+          "Ledger only"
+        ]
+      },
+      "projects": {
+        "z23097921-65f42534": [
+          "InterfacePrice.IP_T0B_calibration_non_inference_of_collision",
+          "InterfacePrice.IP_T0_price_calibration_separation_and_non_inference_normal_form",
+          "InterfacePrice.IP_T10A_finite_shadow_price_calculus",
+          "InterfacePrice.IP_T10_interface_shadow_price_under_explicit_value_budget_policy",
+          "InterfacePrice.IP_T11A_selected_quote_plus_acquisition_constructs_purchase",
+          "InterfacePrice.IP_T11B_interface_purchase_capitalization",
+          "InterfacePrice.IP_T2A_source_history_refinement_lawful_and_minimal",
+          "InterfacePrice.IP_T2B_target_coarsening_lawful_and_minimal",
+          "InterfacePrice.IP_T2C_stable_source_coarsening_lawful_and_minimal",
+          "InterfacePrice.IP_T2D_global_availability_and_budget_unavailability",
+          "InterfacePrice.Toys.Phase2.IPC_02_incomparable_exact_repair_front",
+          "InterfacePrice.Toys.Phase2.IPC_04_global_repair_exists_but_not_under_frozen_budget",
+          "InterfacePrice.Toys.Phase2.phase2_frozen_move_universe_is_complete",
+          "InterfacePrice.Toys.Phase7.IPC_22_quote_does_not_determine_shadow_price",
+          "InterfacePrice.Toys.Phase7.IPC_22_same_structural_quote_different_shadow_policy",
+          "InterfacePrice.Toys.Phase7.IPC_22_shadow_price_does_not_determine_structural_quote",
+          "InterfacePrice.Toys.Phase7.IPC_24_interface_purchase_holonomy",
+          "InterfacePrice.Toys.Phase7.phase7_acquisition_prices_incomparable",
+          "InterfacePrice.compiled_purchase_per_use_fee_counterexample",
+          "InterfacePrice.compiled_purchase_zero_reuse_marginal_and_preserves_receipt",
+          "InterfacePrice.discreteSourceLens_lawful",
+          "InterfacePrice.not_determinedBy_of_collision"
+        ]
+      },
+      "closure_modules": 126,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 210,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "verified-vi-pareto",
+      "title": "Verified VI: Pareto fronts and structural quotes",
+      "claims": {
+        "verified-vi-front-calculus": [
+          "Table 4",
+          "§12.2",
+          "§8.1"
+        ],
+        "verified-vi-profile-encodings": [
+          "§12.2"
+        ],
+        "verified-vi-quote-incomparability": [
+          "Table 4",
+          "§8.1"
+        ]
+      },
+      "projects": {
+        "z23097921-65f42534": [
+          "InterfacePrice.IP_T1_finite_structural_interface_quote_and_pareto_front",
+          "InterfacePrice.IP_T1_no_nat_scalar_preserves_and_reflects_structural_order",
+          "InterfacePrice.structuralQuote_distinct_costs_incomparable"
+        ],
+        "z23097921-p2pareto": [
+          "ParetoGeometry.Adapters.NativeProfileIso.budget_iff",
+          "ParetoGeometry.Adapters.NativeProfileIso.efficient_iff",
+          "ParetoGeometry.Adapters.P11Runs.and_profiles_incomparable",
+          "ParetoGeometry.Adapters.PG_T0_adapters",
+          "ParetoGeometry.Adapters.historical_coordinates_roundtrip",
+          "ParetoGeometry.Adapters.historical_roundtrip",
+          "ParetoGeometry.Adapters.operational_coordinates_roundtrip",
+          "ParetoGeometry.Adapters.operational_roundtrip",
+          "ParetoGeometry.Adapters.structural_coordinates_roundtrip",
+          "ParetoGeometry.Adapters.structural_roundtrip",
+          "ParetoGeometry.Front.PG_T0_budgets",
+          "ParetoGeometry.Front.PG_T0_cofinal",
+          "ParetoGeometry.Front.PG_T0_complete",
+          "ParetoGeometry.Front.PG_T0_min",
+          "ParetoGeometry.Front.PG_T0_relax",
+          "ParetoGeometry.Front.frontBelow_iff_budget_reverse"
+        ]
+      },
+      "closure_modules": 29,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 532,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z23097916-da79ff88",
+      "title": "Six Birds Verified IV: Tolerance and Surrogates",
+      "claims": {
+        "verified-iv": [
+          "Figure 2",
+          "Table 4",
+          "§8.2"
+        ],
+        "verified-iv-equality": [
+          "§8.2"
+        ],
+        "verified-iv-representative": [
+          "§8.2"
+        ],
+        "verified-iv-squared-necessity": [
+          "§8.2"
+        ]
+      },
+      "projects": {
+        "z23097916-da79ff88": [
+          "ToleranceDescent.TDR_T1_common_center_iff",
+          "ToleranceDescent.TDR_T1_equality_recovery",
+          "ToleranceDescent.TDR_T1_pairwise_sufficient",
+          "ToleranceDescent.TDR_T1_squared_necessary"
+        ]
+      },
+      "closure_modules": 23,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 60,
+        "disk_bytes": 536870912,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z18365948-76fa333b",
+      "title": "Six Birds: Foundations of Emergence Calculus",
+      "claims": {
+        "fi-closure": [
+          "Ledger only"
+        ],
+        "fi-packaging": [
+          "Ledger only"
+        ],
+        "fi-splitting": [
+          "§3.1 (S1)"
+        ]
+      },
+      "projects": {
+        "z18365948-76fa333b": [
+          "ClosureLadder.ClosureOperator.toIdempotentEndo",
+          "ClosureLadder.IdempotentEndo.incl_retract",
+          "ClosureLadder.IdempotentEndo.retract_incl",
+          "closure_iterate_ge_one"
+        ]
+      },
+      "closure_modules": 2,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 227,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z18495362-30cc59a8",
+      "title": "To Notch a Stone with Six Birds: Time as a Theory Artifact of Order, Measure, and Arrow",
+      "claims": {
+        "notch-holonomy": [
+          "Table 5"
+        ]
+      },
+      "projects": {
+        "z18495362-30cc59a8": [
+          "TimeWorld.example_holonomy",
+          "TimeWorld.example_no_global_potential",
+          "TimeWorld.no_global_potential_of_nonzero_closed_path",
+          "TimeWorld.no_global_potential_of_nonzero_triangle_holonomy"
+        ]
+      },
+      "closure_modules": 1,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 202,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z18394535-196c69f7",
+      "title": "To Wake a Stone with Six Birds: Audited Life-Like Signatures in Toy Substrates",
+      "claims": {
+        "wake-clock": [
+          "Table 5"
+        ]
+      },
+      "projects": {
+        "z18394535-196c69f7": [
+          "LifeReview.clock_has_uniform_marginals",
+          "LifeReview.clock_not_reversible"
+        ]
+      },
+      "closure_modules": 1,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 52,
+        "disk_bytes": 536870912,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z18402003-c4f9e7ad",
+      "title": "To Count a Stone with Six Birds: A Mathematics is A Theory",
+      "claims": {
+        "count-derivations": [
+          "Supplement, verification index"
+        ],
+        "count-descent": [
+          "Ledger only"
+        ],
+        "count-difference": [
+          "Ledger only"
+        ],
+        "count-limit": [
+          "Ledger only"
+        ]
+      },
+      "projects": {
+        "z18402003-c4f9e7ad": [
+          "Closure.stage_operator_respects_vanishing_dist",
+          "Closure.vanishingDistSetoid",
+          "Derivations.derivation_eq_derivative_of_X_eq_one",
+          "Derivations.polynomialDerivationEquiv",
+          "Derivations.polynomialDerivationEquiv_symm_apply",
+          "Diff.delta_mul_leibniz",
+          "Diff.leibniz_of_tendsto_delta",
+          "Diff.tendsto_delta_mul"
+        ]
+      },
+      "closure_modules": 3,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 211,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z18926770-p2spend",
+      "title": "To Spend a Stone with Six Birds: Currency-Constraint Duality and Shadow Prices Across Closure Layers",
+      "claims": {
+        "spend-gibbs-duality": [
+          "§6.6"
+        ]
+      },
+      "projects": {
+        "z18926770-p2spend": [
+          "CurrencyMorphism.gibbs_KL_identity",
+          "CurrencyMorphism.gibbs_budget_optimal",
+          "CurrencyMorphism.gibbs_budget_shadow_bound",
+          "CurrencyMorphism.gibbs_penalized_optimal",
+          "CurrencyMorphism.maxent_budget_optimal"
+        ]
+      },
+      "closure_modules": 2,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 275,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z19038291-p2chart",
+      "title": "To Chart a Stone with Six Birds: Emergence Phase Diagrams for Effective Theories in Control Space",
+      "claims": {
+        "chart-stage-iteration": [
+          "§6.2"
+        ]
+      },
+      "projects": {
+        "z19038291-p2chart": [
+          "Atlaslab.iterate_descent_compatibility"
+        ]
+      },
+      "closure_modules": 1,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 51,
+        "disk_bytes": 536870912,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "fiv-transport",
+      "title": "Foundations IV: surjective descent and duality fixity",
+      "claims": {
+        "fiv-duality-fixity": [
+          "Table 3",
+          "§7.1"
+        ],
+        "fiv-surjective-descent": [
+          "Table 3",
+          "§7.1"
+        ]
+      },
+      "projects": {
+        "z20713186-p2fiv": [
+          "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.duality_fixity_direct",
+          "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.duality_fixity_direct_without_anti_invariance",
+          "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.duality_fixity_identity_involution",
+          "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.duality_fixity_minus_one_eigen_counterexample",
+          "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.duality_fixity_no_minus_one_eigen",
+          "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.duality_ladder_exists_iff_readout_vanishes",
+          "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.finite_duality_fixity_identity_involution",
+          "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.rational_psd_duality_fixity",
+          "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.rational_psd_ledger_nonzero",
+          "SixBirdsMetaMath.FoundationsIV.Symmetry.DualityFixity.rational_trace_weighted_rank_one",
+          "SixBirdsMetaMath.FoundationsIV.Transport.DescentRepair.paper_descent_repair_normal_form_maps"
+        ]
+      },
+      "closure_modules": 2,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 204,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "fiv-boundary",
+      "title": "Foundations IV: closure, reality and the retained F53 equivalence",
+      "claims": {
+        "fiv-cer-converse": [
+          "Table 3",
+          "§11",
+          "§7.1",
+          "§7.1 (S11)"
+        ],
+        "fiv-cer-direct": [
+          "Table 3",
+          "§11",
+          "§7.1",
+          "§7.1 (S11)"
+        ],
+        "fiv-f53-retained": [
+          "Table 3"
+        ]
+      },
+      "projects": {
+        "z20713186-p2fiv": [
+          "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.aor_realisability_unique_fixed_point_predicate",
+          "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.aor_saturation_cer_both_fail",
+          "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_both_implications_iff_fixed_point_predicate",
+          "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_converse_closed_witness",
+          "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_converse_failure_iff_closed_not_bare",
+          "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_direct_failure_iff_nonidentity_operator",
+          "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_direct_no_go_of_nonidentity_operator",
+          "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_direct_reduct_witness",
+          "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_no_go_iff_nonidentity_extensive_operator",
+          "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_no_go_of_nonidentity_closure",
+          "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.cer_no_go_of_nonidentity_extensive_operator",
+          "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.clSB_fixed_iff_structural_defect_zero",
+          "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.closed_iff_aor",
+          "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.finite_cer_converse_instance",
+          "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.finite_cer_direct_instance",
+          "SixBirdsMetaMath.FoundationsIV.ClosureRealityBoundary.finite_cer_paper_bundle"
+        ]
+      },
+      "closure_modules": 59,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 204,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z19189352-p2cantor",
+      "title": "Strict Theory Extension on a Lawful Continuous Cantor Shell",
+      "claims": {
+        "cantor-growth-blindness": [
+          "§5.2"
+        ],
+        "cantor-reference-zero-gap": [
+          "Supplement, verification index"
+        ],
+        "cantor-strict-extension": [
+          "§12.2",
+          "§5.2"
+        ]
+      },
+      "projects": {
+        "z19189352-p2cantor": [
+          "CantorAudit.bounded_factor_same_pressure",
+          "CantorAudit.common_input_actual_package_zero_gap",
+          "CantorAudit.expected_row_history_bounds",
+          "CantorAudit.expected_row_history_same_pressure",
+          "CantorAudit.twenty_state_real_pressure_blind_extension",
+          "CantorAudit.warm_all_history_norms_equal",
+          "CantorAudit.warm_audit_objects_real_distinct"
+        ]
+      },
+      "closure_modules": 19,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 963,
+        "disk_bytes": 8589934592,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "z19047664-closurelean",
+      "title": "To Classify a Stone with Six Birds: Primitive Activation and Observable Separation of Layer-Birth Classes",
+      "claims": {
+        "classify-qu-idempotence": [
+          "Supplement, verification index"
+        ]
+      },
+      "projects": {
+        "z19047664-closurelean": [
+          "ClosureLean.idempotent_of_retraction_typed",
+          "ClosureLean.q_mul_u_idempotent_of_u_mul_q_eq_one"
+        ]
+      },
+      "closure_modules": 2,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null,
+      "estimate": {
+        "seconds": 52,
+        "disk_bytes": 536870912,
+        "basis": "Not timed alone. Whole-project wall time from one 4-job make verify of v1.0 with a shared cache (8 Lean workers per build, 128-thread Threadripper), plus 50 s start-up and, with Mathlib, 60 s for its cache; a unit that checks part of a project gets the whole-project time. Disk: about 8 GiB with Mathlib, 0.5 GiB without."
+      }
+    },
+    {
+      "id": "written-context",
+      "title": "Written and computational context",
+      "claims": {
+        "born-rerun": [
+          "Ledger only"
+        ],
+        "cosmo-flow": [
+          "Ledger only"
+        ],
+        "cosmo-invariant-prior": [
+          "Ledger only"
+        ],
+        "create-held-out": [
+          "Ledger only"
+        ],
+        "fii-proxy-limits": [
+          "Supplement, verification index"
+        ],
+        "fii-recognition": [
+          "Ledger only"
+        ],
+        "fviii-autonomy-count": [
+          "Supplement, verification index"
+        ],
+        "handedness-minima": [
+          "Ledger only"
+        ],
+        "institutions-exact": [
+          "Ledger only"
+        ],
+        "lev-elimination": [
+          "Ledger only"
+        ],
+        "ng-averaging": [
+          "Supplement, verification index"
+        ],
+        "ng-entropy-budget": [
+          "Supplement, verification index"
+        ],
+        "ng-noisy-channel": [
+          "Supplement, verification index"
+        ],
+        "ng-positive-tolerance": [
+          "Supplement, verification index"
+        ],
+        "ng-stationary-tolerance-ball": [
+          "Supplement, verification index"
+        ],
+        "one-word-complexity": [
+          "Ledger only"
+        ],
+        "one-word-lp": [
+          "Ledger only"
+        ],
+        "protocol-general-decomposition": [
+          "Ledger only"
+        ],
+        "quantum-general-pinching-cp": [
+          "Ledger only"
+        ],
+        "reflexive-ladder": [
+          "Ledger only"
+        ],
+        "three-stones-outcome": [
+          "Ledger only"
+        ],
+        "zfc-infinitary": [
+          "Ledger only"
+        ]
+      },
+      "projects": {},
+      "closure_modules": 0,
+      "cold_seconds": null,
+      "peak_disk_bytes": null,
+      "measurement": null
+    }
+  ]
+}

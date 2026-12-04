@@ -13,46 +13,46 @@
   \foreach \origin/\middleMark in {0/\blacktriangle,5.52/\blacksquare} {
     \begin{scope}[xshift=\origin\unitlength]
       \node[anchor=west] at (0,2.95) {$X$};
-      \node[anchor=west] at (0,2.2) {$q$};
-      \node[anchor=west] at (0,1.58) {$\operatorname{im}q$};
+      \node[anchor=west] at (0,2.2) {$q$}; % L:fviii-descent
+      \node[anchor=west] at (0,1.58) {$\operatorname{im}q$}; % L:fviii-descent
       \foreach \x/\class/\leftmark/\rightmark in
           {1.5/a/\bullet/\bullet,2.93/b/\blacktriangle/\middleMark,4.36/c/\blacksquare/\blacksquare} {
-        \path[sb fibre] (\x-.6,2.56) rectangle (\x+.6,3.35);
+        \path[sb fibre] (\x-.6,2.56) rectangle (\x+.6,3.35); % L:fviii-descent
         \node at (\x,3.65) {$\class$};
-        \node[output] at (\x-.28,2.95) {$\leftmark$};
-        \node[output] at (\x+.28,2.95) {$\rightmark$};
-        \draw[black!55,line width=.4pt] (\x,2.56) -- (\x,1.72);
-        \node[class dot] at (\x,1.58) {};
+        \node[output] at (\x-.28,2.95) {$\leftmark$}; % L:fviii-descent
+        \node[output] at (\x+.28,2.95) {$\rightmark$}; % L:fviii-descent
+        \draw[black!55,line width=.4pt] (\x,2.56) -- (\x,1.72); % L:fviii-descent
+        \node[class dot] at (\x,1.58) {}; % L:fviii-descent
         \node[anchor=north] at (\x,1.42) {$\class$};
       }
     \end{scope}
   }
-  \node[anchor=west] at (0,.72) {$\bar F$};
+  \node[anchor=west] at (0,.72) {$\bar F$}; % L:fviii-descent
   \foreach \x/\glyph in {1.5/\bullet,2.93/\blacktriangle,4.36/\blacksquare} {
-    \draw[sb pack] (\x,.99) -- (\x,.51);
-    \node[output] at (\x,.26) {$\glyph$};
+    \draw[sb pack] (\x,.99) -- (\x,.51); % L:fviii-descent
+    \node[output] at (\x,.26) {$\glyph$}; % L:fviii-descent
   }
-  \draw[double=white,double distance=.65pt,line width=.75pt] (8.18,2.68) -- (8.72,2.68);
-  \node[font=\scriptsize,fill=white,inner sep=.7pt] at (8.45,2.34) {split pair};
-  \node at (8.45,.75) {?};
+  \draw[double=white,double distance=.65pt,line width=.75pt] (8.18,2.68) -- (8.72,2.68); % L:fviii-descent
+  \node[font=\scriptsize,fill=white,inner sep=.7pt] at (8.45,2.34) {split pair}; % L:fviii-descent
+  \node at (8.45,.75) {?}; % L:fviii-descent
 
   \node[anchor=north west,font=\footnotesize\bfseries] at (10.94,4.64) {(c) Descent with tolerance};
   \node[font=\scriptsize] at (12.07,3.75) {fibre's outputs};
   \node[font=\scriptsize] at (14.93,3.75) {allowed centres};
   \path[sb fibre] (11.15,.85) rectangle (12.98,3.43);
-  \node[class dot] (top) at (12.59,3.02) {};
-  \node[class dot] (middle) at (11.78,2.30) {};
-  \node[class dot] (bottom) at (12.36,1.25) {};
-  \node[draw,minimum size=2.3mm,fill=white] (common) at (14.4,2.33) {};
-  \node[draw,minimum size=2.3mm,fill=white] at (15.4,2.95) {};
-  \draw[line width=.5pt] (common) -- (top) (common) -- (middle) (common) -- (bottom);
+  \node[class dot] (top) at (12.59,3.02) {}; % L:verified-iv
+  \node[class dot] (middle) at (11.78,2.30) {}; % L:verified-iv
+  \node[class dot] (bottom) at (12.36,1.25) {}; % L:verified-iv
+  \node[draw,minimum size=2.3mm,fill=white] (common) at (14.4,2.33) {}; % L:verified-iv
+  \node[draw,minimum size=2.3mm,fill=white] at (15.4,2.95) {}; % L:verified-iv
+  \draw[line width=.5pt] (common) -- (top) (common) -- (middle) (common) -- (bottom); % L:verified-iv
   \node[anchor=north west,font=\scriptsize,align=left] at (14.3,2.14)
-    {common\\centre};
-  \node[font=\scriptsize] at (13.55,.47) {line: centre serves output ($\rho$)};
+    {common\\centre}; % L:verified-iv
+  \node[font=\scriptsize] at (13.55,.47) {line: centre serves output ($\rho$)}; % L:verified-iv
 \end{tikzpicture}
 \caption[Descent through a lens]{Descent through a lens.
-(a) If the readout $t$ is constant on every fibre of $q$, a map $\bar F$ on the reached classes satisfies $\bar F\circ q=t$ (Theorem~\ref{st:S3})~\cite{Z23097904}.
-(b) A split pair shares a fibre and has different readouts, so no such map exists.
-(c) When outputs within a fibre disagree, tolerance can still give a map on classes: each class has a catalog of allowed centres, and an approximate factor picks for each reached class one allowed centre that serves, that is, stands in acceptably for, every output in it. The serving relation $\rho$ need not come from a metric~\cite{Z23097916}. Schematic.}
+(a) If the readout $t$ is constant on every fibre of $q$, a map $\bar F$ on the reached classes satisfies $\bar F\circ q=t$ (Theorem~\ref{st:S3})~\cite{Z23097904}. % L:fviii-descent
+(b) A split pair shares a fibre and has different readouts, so no such map exists. % L:fviii-descent
+(c) When outputs within a fibre disagree, tolerance can still give a map on classes: each class has a catalog of allowed centres, and an approximate factor picks for each reached class one allowed centre that serves, that is, stands in acceptably for, every output in it. The serving relation $\rho$ need not come from a metric~\cite{Z23097916}. Schematic.} % L:verified-iv
 \label{fig:descent}
 \end{figure}

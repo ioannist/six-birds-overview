@@ -11,99 +11,99 @@ The theorems below have written proofs, and the marks identify the clauses that 
 \subsection{Purchases, memory and prices}
 \label{sec:purchases}
 
-When a layer comes to have something it lacked, an item that becomes derivable, a capability that becomes enabled or a status that becomes recognized, the change counts as a \emph{purchase} if it passes a set of checks recorded with it: what was supplied, by which source, through which audit and at what price, possibly zero, kept in a history to which entries are only ever added~\cite{Z23097907}.
-Taking the attestations in such a record as given, for instance that the named source supplied the item, the records obey exact laws.
-Compiling a paid purchase, building the item into a later package so that it no longer has to be bought, makes the item free there, while the original purchase, its source and its nonzero historical price stay in the append-only history.\Lf{}
-Relabelling cannot erase a purchase: a declared change of presentation that renames items and identifiers consistently while keeping sources and the content of every receipt carries each verified purchase receipt in the history, with its whole genealogy, so a historically purchased item cannot become an unpurchased one, and there is no purchase laundering.\Lf{}\footnote{Precisely, one bijection of items is used at both endpoints of the receipt, transporting seeds and closures; identifiers are renamed bijectively while the receipt's semantic fields are preserved; and freeness is transported as well.}
-Nor can the history be checked from the present alone: on one fixed package, each of nine record defects, such as deleting the source or setting the price to zero, keeps the current view while altering protected receipt data or deleting a historical occurrence,\Lr{} and an exhaustive count shows that all $511$ nonempty combinations of them look the same now and are unlawful.
+When a layer comes to have something it lacked, an item that becomes derivable, a capability that becomes enabled or a status that becomes recognized, the change counts as a \emph{purchase} if it passes a set of checks recorded with it: what was supplied, by which source, through which audit and at what price, possibly zero, kept in a history to which entries are only ever added~\cite{Z23097907}. % L:verified-i-capitalization L:verified-i
+Taking the attestations in such a record as given, for instance that the named source supplied the item, the records obey exact laws. % L:verified-i
+Compiling a paid purchase, building the item into a later package so that it no longer has to be bought, makes the item free there, while the original purchase, its source and its nonzero historical price stay in the append-only history.\Lf{} % L:verified-i-capitalization
+Relabelling cannot erase a purchase: a declared change of presentation that renames items and identifiers consistently while keeping sources and the content of every receipt carries each verified purchase receipt in the history, with its whole genealogy, so a historically purchased item cannot become an unpurchased one, and there is no purchase laundering.\Lf{}\footnote{Precisely, one bijection of items is used at both endpoints of the receipt, transporting seeds and closures; identifiers are renamed bijectively while the receipt's semantic fields are preserved; and freeness is transported as well.} % L:verified-i
+Nor can the history be checked from the present alone: on one fixed package, each of nine record defects, such as deleting the source or setting the price to zero, keeps the current view while altering protected receipt data or deleting a historical occurrence,\Lr{} and an exhaustive count shows that all $511$ nonempty combinations of them look the same now and are unlawful. % L:verified-i L:verified-i-single-defects
 
-Hidden memory has a finite algebra~\cite{Z23097911}.
-At an interface, the loops that fix every current class act on predictive classes, and these actions form the \emph{memory monoid}.
-On finite carriers, the comparison map from predictive to current classes and the memory monoid together sort every interface into exactly one of five types.
-An interface is \emph{flat} when each current class contains a single predictive class, and \emph{inert} when it is not flat but the memory monoid is trivial.
-Otherwise the monoid acts, and the type records whether and where it permutes states cyclically: \emph{aperiodic-active} when repeating any single action eventually reaches a fixed point; \emph{transiently group-bearing} when some states are permuted cyclically, but not by the most collapsing transformations (those with the fewest distinct values); and \emph{kernel-coherent} when some of those most collapsing transformations permute states cyclically.\Lf{}
-Aperiodicity can be decided fibre by fibre, and the monoid alone does not determine the type.
+Hidden memory has a finite algebra~\cite{Z23097911}. % L:verified-ii-taxonomy
+At an interface, the loops that fix every current class act on predictive classes, and these actions form the \emph{memory monoid}. % L:verified-ii-taxonomy
+On finite carriers, the comparison map from predictive to current classes and the memory monoid together sort every interface into exactly one of five types. % L:verified-ii-taxonomy
+An interface is \emph{flat} when each current class contains a single predictive class, and \emph{inert} when it is not flat but the memory monoid is trivial. % L:verified-ii-taxonomy
+Otherwise the monoid acts, and the type records whether and where it permutes states cyclically: \emph{aperiodic-active} when repeating any single action eventually reaches a fixed point; \emph{transiently group-bearing} when some states are permuted cyclically, but not by the most collapsing transformations (those with the fewest distinct values); and \emph{kernel-coherent} when some of those most collapsing transformations permute states cyclically.\Lf{} % L:verified-ii-taxonomy
+Aperiodicity can be decided fibre by fibre, and the monoid alone does not determine the type. % L:verified-ii-taxonomy
 \input{items/fig04_memory}
-Transformations that are idempotent, unchanged when applied twice, permute nothing, yet two of them can already generate cyclic behaviour: on four states, the maps $e$ and $f$ that send $0,1,2,3$ to $2,3,2,3$ and to $0,1,1,0$ generate a nine-element monoid (Figure~\ref{fig:memory}) in which a two-element group swaps $0$ and $1$,\Lf{} and on fewer than four states no two idempotents generate such cyclic behaviour.
-Conversely, every finite monoid of transformations that preserves the fibres of a surjective comparison map is the memory monoid of some finite package.\Lf{}
+Transformations that are idempotent, unchanged when applied twice, permute nothing, yet two of them can already generate cyclic behaviour: on four states, the maps $e$ and $f$ that send $0,1,2,3$ to $2,3,2,3$ and to $0,1,1,0$ generate a nine-element monoid (Figure~\ref{fig:memory}) in which a two-element group swaps $0$ and $1$,\Lf{} and on fewer than four states no two idempotents generate such cyclic behaviour. % L:verified-ii-generation
+Conversely, every finite monoid of transformations that preserves the fibres of a surjective comparison map is the memory monoid of some finite package.\Lf{} % L:verified-ii-universality
 
-A family of candidate changes of interface has a quote, not a price~\cite{Z23097921}.
-For a finite family of candidate changes aimed at a goal, each candidate has a structural cost with eight coordinates that measure different trade-offs, such as the final width, the observation horizon, the distinctions lost and the residual debt.
-The quote of the family is the set of its Pareto-minimal feasible candidates, and its distinct costs are pairwise incomparable.
-The quote is nonempty when some candidate is feasible, and because the eight-coordinate order has incomparable profiles, no natural-number score preserves and reflects it.\Lf{}
+A family of candidate changes of interface has a quote, not a price~\cite{Z23097921}. % L:verified-vi-front-calculus L:verified-vi-quote-incomparability
+For a finite family of candidate changes aimed at a goal, each candidate has a structural cost with eight coordinates that measure different trade-offs, such as the final width, the observation horizon, the distinctions lost and the residual debt. % L:verified-vi-front-calculus L:verified-vi-quote-incomparability
+The quote of the family is the set of its Pareto-minimal feasible candidates, and its distinct costs are pairwise incomparable. % L:verified-vi-front-calculus L:verified-vi-quote-incomparability
+The quote is nonempty when some candidate is feasible, and because the eight-coordinate order has incomparable profiles, no natural-number score preserves and reflects it.\Lf{} % L:verified-vi-front-calculus L:verified-vi-quote-incomparability
 
 \subsection{Descent with tolerance, cost and partial commands}
 \label{sec:descent-ladder}
 
 Three results extend the descent test of Theorem~\ref{st:S3}, and we read them as one ladder.
 
-With tolerance, the goal is to assign each class one representative value, a \emph{centre}, that stands in acceptably for the output of every state in the class (Figure~\ref{fig:descent}c).
-Fix a relation $\rho$ from centres to outputs, read as ``the centre serves the output'', with a decidable test, and give each class its own finite catalog of allowed centres.
-An \emph{approximate factor} is a map on reached classes that chooses for each class an allowed centre serving the output of every state in it.
-Whether one exists is decided class by class: exactly when every reached class has such a common centre in its catalog, and no metric property of $\rho$ is needed~\cite{Z23097916}.\Lf{}
-When centres and outputs lie in one set, pairwise compatibility, that any two outputs in one class are related by $\rho$, is not enough by itself, but it suffices when the output of some state in each class is itself an allowed centre.\Lf{}
-If $\rho$ is also symmetric, a factor forces pairwise compatibility at $\rho^2$: any two outputs in one class are both related to a common intermediate value, which may be one of the outputs.\Lf{}
-With $\rho$ equality, a factor exists exactly when the readout descends and every reached output is allowed in its class, and the reached factor is then unique.\Lf{}
+With tolerance, the goal is to assign each class one representative value, a \emph{centre}, that stands in acceptably for the output of every state in the class (Figure~\ref{fig:descent}c). % L:verified-iv
+Fix a relation $\rho$ from centres to outputs, read as ``the centre serves the output'', with a decidable test, and give each class its own finite catalog of allowed centres. % L:verified-iv
+An \emph{approximate factor} is a map on reached classes that chooses for each class an allowed centre serving the output of every state in it. % L:verified-iv
+Whether one exists is decided class by class: exactly when every reached class has such a common centre in its catalog, and no metric property of $\rho$ is needed~\cite{Z23097916}.\Lf{} % L:verified-iv
+When centres and outputs lie in one set, pairwise compatibility, that any two outputs in one class are related by $\rho$, is not enough by itself, but it suffices when the output of some state in each class is itself an allowed centre.\Lf{} % L:verified-iv-equality L:verified-iv-representative L:verified-iv-squared-necessity
+If $\rho$ is also symmetric, a factor forces pairwise compatibility at $\rho^2$: any two outputs in one class are both related to a common intermediate value, which may be one of the outputs.\Lf{} % L:verified-iv-equality L:verified-iv-representative L:verified-iv-squared-necessity
+With $\rho$ equality, a factor exists exactly when the readout descends and every reached output is allowed in its class, and the reached factor is then unique.\Lf{} % L:verified-iv-equality L:verified-iv-representative L:verified-iv-squared-necessity
 
-With cost, fix an executable language of programs on the public input, each with a declared cost, and call an implementation of a target finite-cost when it is actual code that returns the correct output on every reached input within a uniform bound on its declared cost.\footnote{Precisely, the code's denotation is total, it has one evaluator trace per reached input, and its operational profile is uniformly bounded.}
-Every finite-cost implementation yields a factor through the public input, and when the language can implement every correct factor on the reached inputs at finite cost, the two are equivalent~\cite{Z23097918}.\Lf{}
+With cost, fix an executable language of programs on the public input, each with a declared cost, and call an implementation of a target finite-cost when it is actual code that returns the correct output on every reached input within a uniform bound on its declared cost.\footnote{Precisely, the code's denotation is total, it has one evaluator trace per reached input, and its operational profile is uniformly bounded.} % L:verified-v
+Every finite-cost implementation yields a factor through the public input, and when the language can implement every correct factor on the reached inputs at finite cost, the two are equivalent~\cite{Z23097918}.\Lf{} % L:verified-v
 Completeness is needed: AND factors through its two public bits, but no affine code on two bits computes it, since every affine truth table has even parity and AND has odd parity.
 
-With partial commands, a system on a finite carrier descends through a lens to a unique system on the reached image exactly when any two states in one fibre agree on whether each command is defined, their results, where defined, lie in one fibre, and each reading is constant on fibres; otherwise two states in one fibre are separated by a command or a reading~\cite{Z23097927}.\Lf{}
-For total commands this is the classical partition test for machines~\cite{stearns1961}.
+With partial commands, a system on a finite carrier descends through a lens to a unique system on the reached image exactly when any two states in one fibre agree on whether each command is defined, their results, where defined, lie in one fibre, and each reading is constant on fibres; otherwise two states in one fibre are separated by a command or a reading~\cite{Z23097927}.\Lf{} % L:verified-vii-descent
+For total commands this is the classical partition test for machines~\cite{stearns1961}. % L:verified-vii-descent
 
-The ladder has a boundary.
-On pairs of bits, the systems $(x,h)\mapsto(\neg x,h)$ and $(x,h)\mapsto(\neg x,\mathrm{false})$, started from states with the same public bit $x$, agree on that reading along every command word, on every formula of the public language, built from statements about which command words are defined and what the reading shows after them, and on every such formula true at all states, yet no bijection conjugates them, so public theory does not determine dynamics.\Lf{}
+The ladder has a boundary. % L:verified-vii-nonidentifiability
+On pairs of bits, the systems $(x,h)\mapsto(\neg x,h)$ and $(x,h)\mapsto(\neg x,\mathrm{false})$, started from states with the same public bit $x$, agree on that reading along every command word, on every formula of the public language, built from statements about which command words are defined and what the reading shows after them, and on every such formula true at all states, yet no bijection conjugates them, so public theory does not determine dynamics.\Lf{} % L:verified-vii-nonidentifiability
 
 \subsection{Growth, enablement and wholes}
 \label{sec:growth}
 
-Growth is not a budget~\cite{Z23097929}.
-Consider an interface that grows by one bit at each stage, with a command to flip each bit and a port to read it, the bits coming from sources released one at a time.
-One fixed program implements every finite stage, using each source once and answering every read correctly; yet for any fixed bound on the size of its stored configurations there is a stage at which no implementation of that kind, with any state type, fits the bound.\Lf{}\footnote{The bound applies to a self-contained encoding of each configuration, from which it can be decoded without consulting its history; the supplement gives the fields and exact hypotheses.}
+Growth is not a budget~\cite{Z23097929}. % L:verified-viii-growth L:verified-viii-host-prefixes
+Consider an interface that grows by one bit at each stage, with a command to flip each bit and a port to read it, the bits coming from sources released one at a time. % L:verified-viii-growth L:verified-viii-host-prefixes
+One fixed program implements every finite stage, using each source once and answering every read correctly; yet for any fixed bound on the size of its stored configurations there is a stage at which no implementation of that kind, with any state type, fits the bound.\Lf{}\footnote{The bound applies to a self-contained encoding of each configuration, from which it can be decoded without consulting its history; the supplement gives the fields and exact hypotheses.} % L:verified-viii-growth L:verified-viii-host-prefixes
 
 \input{items/fig05_enablement}
-Enablement is an order, not a time (Figure~\ref{fig:enablement}).
-Consider a finite model in which modules, such as sensors, are installed in stages before a decision is made.
-The model summarizes the state used at each stage by its stage, its public bit, the sources of data it has consumed and the permissions it holds, and each successful step moves between summaries with a recorded charge.\footnote{Summaries also record the decision at the goal and the operating mode; the supplement gives the exact encoding and hypotheses.}
-Grouping summaries that can reach one another, the groups are partially ordered by which can reach which, so enablement is a matter of what can lead to what.\Lf{}
-History cannot be read off this order.
-In this example the three modules give the same correct decision; when sources are reusable and rollback is permitted, a priced cycle, installing a sensor, deciding and rolling back, leads from the start through the goal and back to the start's summary, so start and goal fall in one group.
-Yet the two differ within that group: at the goal the goal is already reached at zero cost, while from the start reaching it costs budget, and histories of different lengths end in the group.\Lr{}
+Enablement is an order, not a time (Figure~\ref{fig:enablement}). % L:verified-viii-enablement L:verified-viii-cycle L:verified-viii-cycle-charge
+Consider a finite model in which modules, such as sensors, are installed in stages before a decision is made. % L:verified-viii-enablement
+The model summarizes the state used at each stage by its stage, its public bit, the sources of data it has consumed and the permissions it holds, and each successful step moves between summaries with a recorded charge.\footnote{Summaries also record the decision at the goal and the operating mode; the supplement gives the exact encoding and hypotheses.} % L:verified-viii-enablement
+Grouping summaries that can reach one another, the groups are partially ordered by which can reach which, so enablement is a matter of what can lead to what.\Lf{} % L:verified-viii-enablement
+History cannot be read off this order. % L:verified-viii-cycle L:verified-viii-cycle-charge
+In this example the three modules give the same correct decision; when sources are reusable and rollback is permitted, a priced cycle, installing a sensor, deciding and rolling back, leads from the start through the goal and back to the start's summary, so start and goal fall in one group. % L:verified-viii-cycle L:verified-viii-cycle-charge
+Yet the two differ within that group: at the goal the goal is already reached at zero cost, while from the start reaching it costs budget, and histories of different lengths end in the group.\Lr{} % L:verified-viii-cycle L:verified-viii-cycle-charge
 
-A whole made of interacting parts has a law of its own exactly when admission and transitions descend~\cite{Z23097933}.
-Let a finite controlled stochastic system have states $S$, actions $\mathsf{Act}$, an admission predicate $M(s,a)$ and, at each admitted pair, a transition row $K(s,a)$ of nonnegative rationals with total mass one.
-Let $q\colon S\to W$ map onto the reached whole, and let $Q$ be the matrix of $q$, so that $K(s,a)Q$ is the row on $W$ obtained by adding the mass of $K(s,a)$ over each fibre.
+A whole made of interacting parts has a law of its own exactly when admission and transitions descend~\cite{Z23097933}. % L:verified-x-law
+Let a finite controlled stochastic system have states $S$, actions $\mathsf{Act}$, an admission predicate $M(s,a)$ and, at each admitted pair, a transition row $K(s,a)$ of nonnegative rationals with total mass one. % L:verified-x-law
+Let $q\colon S\to W$ map onto the reached whole, and let $Q$ be the matrix of $q$, so that $K(s,a)Q$ is the row on $W$ obtained by adding the mass of $K(s,a)$ over each fibre. % L:verified-x-law
 
 \begin{proposition}[Whole laws~\cite{Z23097933}]\label{st:S12}
-\Lf{} A whole menu $M_W$ and a whole law $K_W$ with $M_W(q(s),a)=M(s,a)$ for every state and action, and $K_W(q(s),a)=K(s,a)Q$ at admitted pairs, exist if and only if, whenever $q(s)=q(t)$, the two states admit the same actions and $K(s,a)Q=K(t,a)Q$ for every action $a$ admitted at both; the constructed admitted rows then have mass one.
-Two states in one fibre obstruct the whole law if their menus differ, or if some action admitted at both has unequal pushed rows.
+\Lf{} A whole menu $M_W$ and a whole law $K_W$ with $M_W(q(s),a)=M(s,a)$ for every state and action, and $K_W(q(s),a)=K(s,a)Q$ at admitted pairs, exist if and only if, whenever $q(s)=q(t)$, the two states admit the same actions and $K(s,a)Q=K(t,a)Q$ for every action $a$ admitted at both; the constructed admitted rows then have mass one. % L:verified-x-law
+Two states in one fibre obstruct the whole law if their menus differ, or if some action admitted at both has unequal pushed rows. % L:verified-x-law
 \end{proposition}
 
-\noindent Without admission, the condition on pushed rows is the classical criterion for lumping a Markov chain~\cite{burke1958,kemeny1960}.
-When the criterion holds, the pushed initial law loses no mass.\Lf{}
-If moreover every step the scheduler selects is admitted at every source state, the law of the projected state agrees with the whole law along every finite sequence of steps chosen by a scheduler that sees only the whole.\Lf{}
+\noindent Without admission, the condition on pushed rows is the classical criterion for lumping a Markov chain~\cite{burke1958,kemeny1960}. % L:verified-x-law
+When the criterion holds, the pushed initial law loses no mass.\Lf{} % L:verified-x-admitted-dynamics
+If moreover every step the scheduler selects is admitted at every source state, the law of the projected state agrees with the whole law along every finite sequence of steps chosen by a scheduler that sees only the whole.\Lf{} % L:verified-x-admitted-dynamics
 An action that is not admitted at a state of positive probability is not conditioned away, by dropping that state and renormalizing: the law is refused.
 
-Nothing comes from nothing~\cite{Z23097935}.
-In finite rule systems in which every rule names the capability that executes it, and fires only when its premises and its executor are present, generation from the empty seed is empty, even when generation that ignores executors yields everything.\Lf{}
-Capabilities also expire: each lasts a declared number of rounds unless it is regenerated, and a capacity bounds how many rules can fire in a round.
-What a seed can sustain indefinitely, with no outside supply after the seed, lies in its \emph{sustainable core}, the largest self-renewing part of what it generates.
-When capacity is unbounded and every seed capability lasts at least one round longer than the time needed to generate everything the seed can generate, every capability in the core is sustained.\Lf{}
-Reachability is governed by \emph{siphons}, sets of capabilities that no rule can produce unless one of its declared premises is already in the set.
-For a fixed target and a pool of admissible capabilities, the inclusion-minimal subsets of the pool that reach the target under the declared premises are exactly the inclusion-minimal subsets of the pool that meet every siphon intersecting the target.\Lf{}
+Nothing comes from nothing~\cite{Z23097935}. % L:verified-xi-empty
+In finite rule systems in which every rule names the capability that executes it, and fires only when its premises and its executor are present, generation from the empty seed is empty, even when generation that ignores executors yields everything.\Lf{} % L:verified-xi-empty
+Capabilities also expire: each lasts a declared number of rounds unless it is regenerated, and a capacity bounds how many rules can fire in a round. % L:verified-xi-core
+What a seed can sustain indefinitely, with no outside supply after the seed, lies in its \emph{sustainable core}, the largest self-renewing part of what it generates. % L:verified-xi-core
+When capacity is unbounded and every seed capability lasts at least one round longer than the time needed to generate everything the seed can generate, every capability in the core is sustained.\Lf{} % L:verified-xi-core
+Reachability is governed by \emph{siphons}, sets of capabilities that no rule can produce unless one of its declared premises is already in the set. % L:verified-xi-realized-siphons L:verified-xi-siphon L:verified-xi-transversal
+For a fixed target and a pool of admissible capabilities, the inclusion-minimal subsets of the pool that reach the target under the declared premises are exactly the inclusion-minimal subsets of the pool that meet every siphon intersecting the target.\Lf{} % L:verified-xi-realized-siphons L:verified-xi-siphon L:verified-xi-transversal
 
 \subsection{Objectivity and quantitative closure}
 \label{sec:objectivity}
 
-Descent also decides what can be known in public.
-Let $W$ be a finite nonempty set of admitted worlds and $F$ a finite set of public tests, each with a calibration, a supplied decoder that turns its raw report into the value it measures, and a lawful export, a way of writing that value into a public record from the raw report alone; let $q_F$ be the pooled readout and $\theta_F$ the equivalence relation of pairs of worlds that every test of $F$ reads alike.
-Because each test is calibrated and lawfully exported, the pooled readout is the tuple of calibrated values the tests publish, so what it determines is fixed by what is published.
+Descent also decides what can be known in public. % L:verified-xiv-identify
+Let $W$ be a finite nonempty set of admitted worlds and $F$ a finite set of public tests, each with a calibration, a supplied decoder that turns its raw report into the value it measures, and a lawful export, a way of writing that value into a public record from the raw report alone; let $q_F$ be the pooled readout and $\theta_F$ the equivalence relation of pairs of worlds that every test of $F$ reads alike. % L:verified-xiv-identify L:verified-xiv-transport
+Because each test is calibrated and lawfully exported, the pooled readout is the tuple of calibrated values the tests publish, so what it determines is fixed by what is published. % L:verified-xiv-identify
 
 \begin{proposition}[Public identifiability~\cite{Z23097944}]\label{st:S13}
-\textbf{(i)}\Lf{} A target $p$ on $W$ factors through $q_F$, that is, is \emph{identifiable} through $F$, if and only if every pair of worlds that $p$ tells apart is separated by some test of $F$; the factor is then unique on the reached image of $q_F$.
+\textbf{(i)}\Lf{} A target $p$ on $W$ factors through $q_F$, that is, is \emph{identifiable} through $F$, if and only if every pair of worlds that $p$ tells apart is separated by some test of $F$; the factor is then unique on the reached image of $q_F$. % L:verified-xiv-identify
 
-\textbf{(ii)}\Lf{} For two such test sets $F$ and $G$ on the same worlds, each test calibrated and lawfully exported, a bijection $\varphi$ of reached images with $\varphi\circ q_F=q_G$ exists if and only if $\theta_F=\theta_G$, and it is then unique.
+\textbf{(ii)}\Lf{} For two such test sets $F$ and $G$ on the same worlds, each test calibrated and lawfully exported, a bijection $\varphi$ of reached images with $\varphi\circ q_F=q_G$ exists if and only if $\theta_F=\theta_G$, and it is then unique. % L:verified-xiv-transport
 \end{proposition}
 
 \noindent Separation is not calibration: relabelling the reports by a bijection separates the same worlds and can defeat a fixed decoder.
@@ -113,8 +113,8 @@ On a Hilbert space of observables, let $P$ be the orthogonal projection onto wha
 The theory certifies four different things, each by an upper bound: the error of predicting through the lens, the closure defect $\|S-P\|$, the retention defect $a=\|PSP-P\|$, and the norm $\|S\|$, which erasure makes small; for reversible dynamics on a carrier these norms are taken on observables of mean zero that respect the declared symmetries, since constants are never erased.\footnote{When a retained unit observable is designated, retention also bounds the real part of its autocorrelation from below.}
 Two relations hold among them: $a\le\|S-P\|$, so closure implies retention, and $\|S\|\ge1-a$ when $P$ has nonzero range, so retention excludes strong erasure.
 \input{items/fig06_erasure}
-Memory costs time (Figure~\ref{fig:erasure}): for a semigroup $S_t=e^{-tL}$ with $L$ positive self-adjoint and $P$ of nonzero range, if $\|PS_{t_0}P-P\|\le a<1$ at some $t_0>0$, then $\|S_t\|\ge(1-a)^{t/t_0}$ for every $t\ge0$, with $\|S_t\|=1$ for every $t$ when $a=0$, so for $0<a<1$ and $0<\rho<1$ erasing to $\|S_t\|\le\rho$ takes at least $t_0\log\rho/\log(1-a)$~\cite{Z23589069}.\Lf{}
-A model of two independent spins on the centred space, functions of mean zero under the uniform measure, with the lens retaining one spin and tuned flip rates, attains the all-time norm bound and the erasure threshold exactly.\Lf{}
+Memory costs time (Figure~\ref{fig:erasure}): for a semigroup $S_t=e^{-tL}$ with $L$ positive self-adjoint and $P$ of nonzero range, if $\|PS_{t_0}P-P\|\le a<1$ at some $t_0>0$, then $\|S_t\|\ge(1-a)^{t/t_0}$ for every $t\ge0$, with $\|S_t\|=1$ for every $t$ when $a=0$, so for $0<a<1$ and $0<\rho<1$ erasing to $\|S_t\|\le\rho$ takes at least $t_0\log\rho/\log(1-a)$~\cite{Z23589069}.\Lf{} % L:verified-xvi-retention
+A model of two independent spins on the centred space, functions of mean zero under the uniform measure, with the lens retaining one spin and tuned flip rates, attains the all-time norm bound and the erasure threshold exactly.\Lf{} % L:verified-xvi-attainment
 
 \subsection{Further results}
 \label{sec:verified-further}
@@ -125,10 +125,10 @@ A survival certificate fixes such a comparison and specifies one of five behavio
 A separate certificate can instead prove that the declared policy admits no comparison at all.
 Under a quotient of an algebra, available distinctions shrink and valid equations grow, and both changes can be strict at once, so these audits have no common direction of improvement~\cite{Z23097913,birkhoff1935}.
 
-When local observers each see a linear part of a finite-dimensional state, a proposed whole comes with a linear map sending each of its states to the family of local states it induces, a family that agrees on overlaps.
-Every family of local states that agree on overlaps then comes from a unique state of the whole if and only if that map is injective and the whole has the same dimension as the space of such families.\Lr{}
-In general, each family of local states falls into one of four cases: it disagrees on an overlap; it agrees on overlaps but comes from no state of the whole; it comes from several; or it comes from exactly one~\cite{Z23097937}.\Lr{}
+When local observers each see a linear part of a finite-dimensional state, a proposed whole comes with a linear map sending each of its states to the family of local states it induces, a family that agrees on overlaps. % L:verified-xii-access
+Every family of local states that agree on overlaps then comes from a unique state of the whole if and only if that map is injective and the whole has the same dimension as the space of such families.\Lr{} % L:verified-xii-access
+In general, each family of local states falls into one of four cases: it disagrees on an overlap; it agrees on overlaps but comes from no state of the whole; it comes from several; or it comes from exactly one~\cite{Z23097937}.\Lr{} % L:verified-xii-access
 
-Finally, accounts. A currency, in this theory, is what crosses a boundary and is booked there, and the simplest exact account is a linear system with ports.
-Take $\dot x=JSx+Bu$ with $S$ symmetric and $J$ skew, storage $H(x)=\tfrac12x^{\top}Sx$ and an input $u$ entering through ports $B$, and step it by the implicit midpoint rule with unit step, booking as supply at each step the input paired with the port output at the step's midpoint.\footnote{The port output is $y_t=B^{\top}S(x_t+x_{t+1})/2$, and the supply booked at step $t$ is $y_t^{\top}u_t$.}
-With rational data this is an exact algebraic identity: each step changes the storage by exactly the booked supply, so over any finite run the change in storage equals the total supply~\cite{Z23097941}.\Lf{}
+Finally, accounts. A currency, in this theory, is what crosses a boundary and is booked there, and the simplest exact account is a linear system with ports. % L:verified-xiii-ledger
+Take $\dot x=JSx+Bu$ with $S$ symmetric and $J$ skew, storage $H(x)=\tfrac12x^{\top}Sx$ and an input $u$ entering through ports $B$, and step it by the implicit midpoint rule with unit step, booking as supply at each step the input paired with the port output at the step's midpoint.\footnote{The port output is $y_t=B^{\top}S(x_t+x_{t+1})/2$, and the supply booked at step $t$ is $y_t^{\top}u_t$.} % L:verified-xiii-ledger
+With rational data this is an exact algebraic identity: each step changes the storage by exactly the booked supply, so over any finite run the change in storage equals the total supply~\cite{Z23097941}.\Lf{} % L:verified-xiii-ledger

@@ -20,13 +20,13 @@
   \node[design step,text width=2.1\unitlength] (choose) at (3.7,1.84)
     {\textbf{Choose} the carrier, the observations and the available operations.};
   \node[design step,fill=black!8,text width=3.82\unitlength] (compute) at (7.2,1.84)
-    {\textbf{Compute} the relevant defects. For total-map descent a failure names the two canonical repairs; other failures expose a missing premise or a blocked obligation.
-     The least source refinement adds the target values themselves, which in general cannot be measured; which measurable change suffices is a result of the domain.};
+    {\textbf{Compute} the relevant defects. For total-map descent a failure names the two canonical repairs; other failures expose a missing premise or a blocked obligation. % L:fviii-repairs
+     The least source refinement adds the target values themselves, which in general cannot be measured; which measurable change suffices is a result of the domain.}; % L:fviii-repairs
   \node[design step,text width=2.1\unitlength] (change) at (10.65,1.84)
     {\textbf{Change} the design and retest.};
   \node[design step,text width=2.6\unitlength] (certify) at (13.58,1.84)
     {\textbf{Certify.} A pass establishes the declared target only with a certificate sound and adequate for it.
-     Accounting for a record is not delivering the target; delivery in a second setting needs a proved bridge.};
+     Accounting for a record is not delivering the target; delivery in a second setting needs a proved bridge.}; % L:aor-budget L:lay-compilation L:verified-vii-realization
   \draw[flow] (state) -- (choose);
   \draw[flow] (choose) -- (compute);
   \draw[flow] (compute) -- (change);
@@ -37,7 +37,7 @@
     node[midway,above,inner sep=1pt] {pass} (certify.north);
 \end{tikzpicture}
 \par\smallskip\scriptsize
-Worked loops: the monotile's contact test (Section~\ref{sec:intro}) and the chiral-molecule and error-correction loops (Section~\ref{sec:design-loop}).
+Worked loops: the monotile's contact test (Section~\ref{sec:intro}) and the chiral-molecule and error-correction loops (Section~\ref{sec:design-loop}). % L:chair-atlas
 This box describes practice across the program; it is not a theorem.
 }}
 \endgroup

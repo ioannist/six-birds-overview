@@ -8,28 +8,28 @@
   \draw[black!50,line width=.4pt] (5.3,.28) -- (5.3,4.4) (10.7,.28) -- (10.7,4.4);
   \foreach \name/\offset/\title in {e/0/{Map $e$},f/5.38/{Map $f$},g/10.76/{First $e$, then $f$}} {
     \begin{scope}[xshift=\offset\unitlength]
-      \node[font=\footnotesize\bfseries] at (2.6,4.06) {\title};
+      \node[font=\footnotesize\bfseries] at (2.6,4.06) {\title}; % L:verified-ii-generation
       \foreach \s in {0,1,2,3} {
-        \node[sb state] (\name-\s) at ({.6+1.33*\s},2.16) {\s};
+        \node[sb state] (\name-\s) at ({.6+1.33*\s},2.16) {\s}; % L:verified-ii-generation
       }
     \end{scope}
   }
   \foreach \name/\s in {e/2,e/3,f/0,f/1}
-    \draw[sb ring] (\name-\s.center) circle[radius=3.1mm];
-  \draw[sb update,shorten >=.9mm] (e-0) to[bend left=39] (e-2);
-  \draw[sb update,shorten >=.9mm] (e-1) to[bend right=39] (e-3);
-  \draw[sb update,shorten >=.9mm] (f-2) to[bend right=44] (f-1);
-  \draw[sb update,shorten >=.9mm] (f-3) to[bend left=42] (f-0);
-  \draw[sb update] (g-0) to[bend left=43] (g-1.north west);
-  \draw[sb update] (g-1) to[bend left=43] (g-0);
-  \draw[sb update] (g-2) to[bend right=43] (g-1.north east);
-  \draw[sb update] (g-3) to[bend left=48] (g-0);
-  \node[font=\scriptsize] at (2.6,.37) {ring: fixed point};
-  \node[font=\scriptsize] at (13.3,.37) {$f\circ e$ swaps $0$ and $1$};
+    \draw[sb ring] (\name-\s.center) circle[radius=3.1mm]; % L:verified-ii-generation
+  \draw[sb update,shorten >=.9mm] (e-0) to[bend left=39] (e-2); % L:verified-ii-generation
+  \draw[sb update,shorten >=.9mm] (e-1) to[bend right=39] (e-3); % L:verified-ii-generation
+  \draw[sb update,shorten >=.9mm] (f-2) to[bend right=44] (f-1); % L:verified-ii-generation
+  \draw[sb update,shorten >=.9mm] (f-3) to[bend left=42] (f-0); % L:verified-ii-generation
+  \draw[sb update] (g-0) to[bend left=43] (g-1.north west); % L:verified-ii-generation
+  \draw[sb update] (g-1) to[bend left=43] (g-0); % L:verified-ii-generation
+  \draw[sb update] (g-2) to[bend right=43] (g-1.north east); % L:verified-ii-generation
+  \draw[sb update] (g-3) to[bend left=48] (g-0); % L:verified-ii-generation
+  \node[font=\scriptsize] at (2.6,.37) {ring: fixed point}; % L:verified-ii-generation
+  \node[font=\scriptsize] at (13.3,.37) {$f\circ e$ swaps $0$ and $1$}; % L:verified-ii-generation
 \end{tikzpicture}
 \caption[Memory from idempotents]{Memory from idempotents.
-Each of $e$ and $f$ is unchanged when applied twice and has only fixed points on its image.
-Applying $e$ and then $f$, written $f\circ e$, swaps $0$ and $1$; the two maps generate a nine-element monoid with a two-element group on $\{0,1\}$~\cite{Z23097911}.\Lf{}
-On fewer than four states, no pair of idempotents generates any nontrivial local group.}
+Each of $e$ and $f$ is unchanged when applied twice and has only fixed points on its image. % L:verified-ii-generation
+Applying $e$ and then $f$, written $f\circ e$, swaps $0$ and $1$; the two maps generate a nine-element monoid with a two-element group on $\{0,1\}$~\cite{Z23097911}.\Lf{} % L:verified-ii-generation
+On fewer than four states, no pair of idempotents generates any nontrivial local group.} % L:verified-ii-generation
 \label{fig:memory}
 \end{figure}
